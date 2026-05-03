@@ -1,0 +1,47 @@
+{
+  "name": "monstech-inc-archive",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "sync:content": "node scripts/sync-monstech-content.mjs",
+    "import:knotes-local": "node scripts/import-knotes-local.mjs",
+    "check:knotes-local-content": "node scripts/check-knotes-local-content.mjs",
+    "diagnose:knotes-book": "node scripts/diagnose-knotes-book.mjs",
+    "fetch:knotes-sync": "node scripts/fetch-knotes-sync.mjs",
+    "export:knotes-sync-md": "node scripts/export-knotes-sync-markdown.mjs",
+    "enrich:knotes-publication": "node scripts/enrich-knotes-publication-metadata.mjs",
+    "queue:knotes-publication": "node scripts/build-knotes-publication-retry-queue.mjs",
+    "prepare:new-book-docx": "node scripts/prepare-new-book-docx-inbox.mjs",
+    "import:rough-book": "node scripts/import-rough-book-excerpts.mjs",
+    "audit:knowledge": "node scripts/audit-monster-knowledge-vault.mjs",
+    "export:knotes-obsidian": "node scripts/export-knotes-obsidian-vault.mjs",
+    "refresh:knowledge": "npm run export:knotes-obsidian && npm run audit:knowledge",
+    "process:new-books": "npm run import:rough-book && npm run export:knotes-obsidian && npm run audit:knowledge",
+    "export:knotes-local-md": "node scripts/export-knotes-local-markdown.mjs",
+    "export:apple-mail": "node scripts/export-apple-mail.mjs",
+    "sync:apple-mail": "npm run export:apple-mail && npm run sync:content"
+  },
+  "dependencies": {
+    "books-com-tw-crawler": "^1.2.4",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.6.2",
+    "lucide-react": "^0.511.0",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2"
+  }
+}

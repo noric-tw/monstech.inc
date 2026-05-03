@@ -1,0 +1,66 @@
+{
+  "seriesFamilies": [
+    {
+      "name": "Statecraft Signal",
+      "description": "國家戰略、小國生存、制度競爭與科技治理相關內容。"
+    },
+    {
+      "name": "AI Power Index",
+      "description": "模型競爭、代理、產品入口與 AI 生態位階。"
+    },
+    {
+      "name": "Supply Chain Signal",
+      "description": "半導體、先進封裝、製造鏈與國家競爭。"
+    },
+    {
+      "name": "Empire of Platforms",
+      "description": "平台權力、控制點、商業模式與策略。"
+    },
+    {
+      "name": "Work Operating System",
+      "description": "工作規則、管理邏輯與 AI 時代的職涯判斷。"
+    },
+    {
+      "name": "Pattern Library",
+      "description": "文化、閱讀、跨領域分析與長期模式辨識。"
+    }
+  ],
+  "taxonomyOverrides": [
+    {
+      "match": ["以色列"],
+      "primaryTopic": "Business Models & Company Strategy",
+      "seriesHint": "Statecraft Signal",
+      "countries": ["Israel"],
+      "concepts": ["Geopolitics"]
+    },
+    {
+      "match": ["新加坡", "李光耀"],
+      "primaryTopic": "Business Models & Company Strategy",
+      "seriesHint": "Statecraft Signal",
+      "countries": ["Singapore"],
+      "people": ["Lee Kuan Yew"],
+      "concepts": ["Geopolitics"]
+    },
+    {
+      "match": ["愛沙尼亞", "數位主權"],
+      "primaryTopic": "Big Tech & Platform Power",
+      "seriesHint": "Statecraft Signal",
+      "countries": ["Estonia"],
+      "concepts": ["Geopolitics", "Knowledge Systems"]
+    },
+    {
+      "match": ["卡達"],
+      "primaryTopic": "Business Models & Company Strategy",
+      "seriesHint": "Statecraft Signal",
+      "countries": ["Qatar"],
+      "concepts": ["Geopolitics"]
+    },
+    {
+      "match": ["阿聯", "阿拉伯聯合大公國", "阿聯酋", "uae"],
+      "primaryTopic": "Business Models & Company Strategy",
+      "seriesHint": "Statecraft Signal",
+      "countries": ["United Arab Emirates"],
+      "concepts": ["Geopolitics"]
+    }
+  ]
+}

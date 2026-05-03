@@ -1,0 +1,1590 @@
+{
+  "generatedAt": "2026-04-17T11:52:47.274Z",
+  "sources": {
+    "vocus": "https://vocus.cc/salon/monstech-inc",
+    "substack": "https://monstech.substack.com/feed",
+    "youtube": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_BlzmotJ7GGPttEJUAx5oA",
+    "email": [
+      "https://script.google.com/macros/s/AKfycbzrUnEI-h2tl6QbnvZR3ibg7F7r5-zwp2MWlKGcJro1QR5Cx3Nh03XmFM0e8XYLh7i6QQ/exec"
+    ]
+  },
+  "items": [
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "很多人根本沒有好，他只是還能跑：《在你燦爛的季節》道出那些把日子活成夏天的人，可能從沒走出冬天",
+      "summary": "《在你燦爛的季節》不只是療癒韓劇，更像一堂Burnout、職業倦怠與技術債的現代課。當一個人或一家公司只想先維持表面穩定，卻不處理底層問題，風險只會延後爆發。怪獸科技公司從鮮于燦與宋嘏爛的創傷與關係出發，拆解那些「看起來很正常」卻早已靠求生模式維持運作的人，如何把未修復的傷口帶進親密關係與組織管理。",
+      "url": "https://vocus.cc/article/69def79afd897800019e7b27",
+      "publishedAt": "2026-04-17T11:00:10.609Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://resize-image.vocus.cc/resize?norotation=true&quality=80&url=https%3A%2F%2Fimages.vocus.cc%2Fea90dfb6-872d-489e-9e20-1ee835c60399.jpg&width=1200&sign=11nrQdg2vmhXDJgATVXeLGBshIA5r9IFogB5NI8dJog",
+      "tags": [
+        "科技公司",
+        "人生",
+        "怪獸",
+        "冬天",
+        "延後"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "很多人根本沒有好-他只是還能跑-在你燦爛的季節-道出那些把日子活成夏天的人-可能從沒走出冬天",
+      "seriesHint": "Empire of Platforms",
+      "relatedIds": [
+        "youtube-0-zSjL-Y9Vp34",
+        "youtube-7-_5NDEHerq0U",
+        "youtube-9-vM1WIvkElY0",
+        "youtube-10-Q9l729ft0bI",
+        "youtube-12-X5JNR4EY7o4",
+        "substack-8-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Business Models & Company Strategy",
+        "secondaryTopics": [
+          "Career, Management & Rules of Work"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "youtube-0-zSjL-Y9Vp34",
+      "platform": "youtube",
+      "title": "你用來活下來的方法，為什麼最後會傷到別人？從《在你燦爛的季節》聊人生技術債",
+      "summary": "《在你燦爛的季節》表面上是一部療癒愛情韓劇，往下看其實也在問：當一個人靠著某套求生模式活下來之後，他會不會也把那套模式，帶進關係、決策與管理裡？這集怪獸科技公司想聊的，不只是創傷，也不是單純的治癒，而是很多現代人都可能背著走的「人生技術債」：那些曾經救過你的方法，後來會不會反過來影響你怎麼愛人、怎麼帶人、怎麼替別人做決定。 劇中，鮮于燦曾經在低谷時被宋嘏爛照",
+      "url": "https://www.youtube.com/watch?v=zSjL-Y9Vp34",
+      "publishedAt": "2026-04-17T01:40:43+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i3.ytimg.com/vi/zSjL-Y9Vp34/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Video"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "你用來活下來的方法-為什麼最後會傷到別人-從-在你燦爛的季節-聊人生技術債",
+      "seriesHint": "Empire of Platforms",
+      "relatedIds": [
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-7-_5NDEHerq0U",
+        "youtube-9-vM1WIvkElY0"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Business Models & Company Strategy",
+        "secondaryTopics": [
+          "Career, Management & Rules of Work"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "youtube-1-M_gFXwrytAQ",
+      "platform": "youtube",
+      "title": "輝達、博通、台積電都押寶！為什麼市場瘋矽光子＋CPO？#半導體 #台積電 #輝達 #博通 #矽光子 #CPO #先進封裝 #晶片 #資料中心 #科技產業 #供應鏈 #台灣半導體 #地緣政治",
+      "summary": "當 AI 資料中心越蓋越大，問題早就不只是哪顆晶片更強，而是資料傳輸、先進封裝、功耗與延遲，能不能一起跟上。台積電將在 2026 年 4 月 16 日舉行第一季法說會，市場正聚焦 AI 晶片需求、3 奈米與先進封裝產能；Reuters 也指出，台積電本季獲利預估將再創新高，背後就是 AI 熱潮推升高階製程與先進封裝需求。另一方面，Broadcom 在 3 月",
+      "url": "https://www.youtube.com/shorts/M_gFXwrytAQ",
+      "publishedAt": "2026-04-15T12:00:44+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i2.ytimg.com/vi/M_gFXwrytAQ/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Shorts"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "輝達-博通-台積電都押寶-為什麼市場瘋矽光子-cpo-半導體-台積電-輝達-博通-矽光子-cpo-先進封裝-晶片-資料中心-科技產業-供應鏈-台灣半導體-地緣政",
+      "seriesHint": "Supply Chain Signal",
+      "relatedIds": [
+        "youtube-2-aQneMzPfKE0",
+        "youtube-3-bYMEUr8NKSg",
+        "youtube-5-QeRZHwlcBbs",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Semiconductors, Supply Chains & National Competition",
+        "secondaryTopics": [
+          "AI & Model Wars"
+        ],
+        "companies": [
+          "NVIDIA",
+          "Broadcom",
+          "TSMC"
+        ],
+        "people": [],
+        "countries": [
+          "Taiwan"
+        ],
+        "concepts": [
+          "Advanced Packaging",
+          "Compute Infrastructure",
+          "Geopolitics"
+        ]
+      }
+    },
+    {
+      "id": "youtube-2-aQneMzPfKE0",
+      "platform": "youtube",
+      "title": "AI 晶片效能拉不起來？問題出在封裝 #CoWoS #AI晶片 #先進封裝 #半導體 #台積電 #HBM #GPU #AI伺服器 #Chiplet #科技趨勢",
+      "summary": "現在卡住 AI 晶片產業的是「封裝」。現在很多 AI 系統不是做不出來，而是做出來之後，無法有效整合與封裝，導致性能無法完全發揮。像 GPU 搭配 HBM（高頻寬記憶體）這種架構，如果資料傳輸跟不上，再強的算力也只是紙上談兵。 CoWoS 正是在這個關鍵節點出現的技術，它不只是把晶片包起來，而是讓高性能晶片與記憶體能夠在極高密度下協同運作，釋放 AI 所需要",
+      "url": "https://www.youtube.com/shorts/aQneMzPfKE0",
+      "publishedAt": "2026-04-14T12:00:02+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i2.ytimg.com/vi/aQneMzPfKE0/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Shorts"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "ai-晶片效能拉不起來-問題出在封裝-cowos-ai晶片-先進封裝-半導體-台積電-hbm-gpu-ai伺服器-chiplet-科技趨勢",
+      "seriesHint": "Supply Chain Signal",
+      "relatedIds": [
+        "youtube-1-M_gFXwrytAQ",
+        "youtube-3-bYMEUr8NKSg",
+        "youtube-5-QeRZHwlcBbs",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-6-YbAkxI6f7ag",
+        "vocus-aHR0cHM6Ly92"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Semiconductors, Supply Chains & National Competition",
+        "secondaryTopics": [
+          "AI & Model Wars"
+        ],
+        "companies": [
+          "TSMC"
+        ],
+        "people": [],
+        "countries": [],
+        "concepts": [
+          "Advanced Packaging",
+          "Compute Infrastructure"
+        ]
+      }
+    },
+    {
+      "id": "youtube-3-bYMEUr8NKSg",
+      "platform": "youtube",
+      "title": "AI 時代能做晶片不稀奇，誰能量產才是真可怕 #台積電 #TSMC #半導體 #AI晶片 #量產 #晶圓代工 #2奈米 #怪獸科技公司",
+      "summary": "為什麼全世界最強的設計公司，最後還是把最關鍵的 AI 晶片交給台積電？因為半導體最難的，從來不是理論上能不能做出來，而是你能不能把它穩穩量產。台積電 2 奈米已經在 2025 年第四季如期進入量產，近期市場又持續被 AI 晶片與先進封裝需求推動，讓「量產能力」比「能不能做出樣品」更成為關鍵決勝點。 你可以把半導體想成頂級餐廳。很多人知道食譜，也買得到設備，但",
+      "url": "https://www.youtube.com/shorts/bYMEUr8NKSg",
+      "publishedAt": "2026-04-13T12:01:07+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i3.ytimg.com/vi/bYMEUr8NKSg/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Shorts"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "ai-時代能做晶片不稀奇-誰能量產才是真可怕-台積電-tsmc-半導體-ai晶片-量產-晶圓代工-2奈米-怪獸科技公司",
+      "seriesHint": "Supply Chain Signal",
+      "relatedIds": [
+        "vocus-aHR0cHM6Ly92",
+        "youtube-1-M_gFXwrytAQ",
+        "youtube-2-aQneMzPfKE0",
+        "youtube-5-QeRZHwlcBbs",
+        "youtube-6-YbAkxI6f7ag",
+        "vocus-aHR0cHM6Ly92"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Semiconductors, Supply Chains & National Competition",
+        "secondaryTopics": [
+          "AI & Model Wars",
+          "Business Models & Company Strategy"
+        ],
+        "companies": [
+          "TSMC"
+        ],
+        "people": [],
+        "countries": [],
+        "concepts": [
+          "Advanced Packaging"
+        ]
+      }
+    },
+    {
+      "id": "youtube-4-zqTVcvhxTEo",
+      "platform": "youtube",
+      "title": "AI真的可信嗎？Anthropic不公開Claude神級模型、Karpathy知識庫背後的人類4個誤判",
+      "summary": "挺你所想！與你一起生活的銀行 2026/6/30 前使用中信銀行ATM 完成指定交易就有機會抽中 10,000 點 OPENPOINT。 了解更多＞ https://fstry.pse.is/8xhcaf 現在把「中信行動銀行 APP」設為桌面小工具 Widget， 出入帳金額不同會顯示不同的插畫圖示，超萌動作或搞怪迷因等你來蒐集！ —— 以上為 First",
+      "url": "https://www.youtube.com/watch?v=zqTVcvhxTEo",
+      "publishedAt": "2026-04-12T13:15:50+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i3.ytimg.com/vi/zqTVcvhxTEo/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Video"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "ai真的可信嗎-anthropic不公開claude神級模型-karpathy知識庫背後的人類4個誤判",
+      "seriesHint": "AI Power Index",
+      "relatedIds": [
+        "substack-0-aHR0cHM6Ly",
+        "youtube-13-2F_mg7ZUWAc",
+        "substack-3-aHR0cHM6Ly",
+        "substack-1-aHR0cHM6Ly",
+        "vocus-aHR0cHM6Ly92",
+        "substack-4-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "AI & Model Wars",
+        "secondaryTopics": [
+          "Books, Culture & Cross-Disciplinary Analysis"
+        ],
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [
+          "Andrej Karpathy"
+        ],
+        "countries": [],
+        "concepts": [
+          "Knowledge Systems"
+        ]
+      }
+    },
+    {
+      "id": "substack-0-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "AI真的可信嗎？Anthropic不公開Claude神級模型、Karpathy知識庫背後的人類4個誤判",
+      "summary": "挺你所想！與你一起生活的銀行",
+      "url": "https://monstech.substack.com/p/aianthropicclaudekarpathy4-224",
+      "publishedAt": "2026-04-12T13:02:00.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "podcast",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "ai真的可信嗎-anthropic不公開claude神級模型-karpathy知識庫背後的人類4個誤判",
+      "seriesHint": "AI Power Index",
+      "relatedIds": [
+        "youtube-4-zqTVcvhxTEo",
+        "substack-1-aHR0cHM6Ly",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-13-2F_mg7ZUWAc",
+        "substack-3-aHR0cHM6Ly",
+        "substack-4-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "AI & Model Wars",
+        "secondaryTopics": [],
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [
+          "Andrej Karpathy"
+        ],
+        "countries": [],
+        "concepts": [
+          "Knowledge Systems"
+        ]
+      }
+    },
+    {
+      "id": "youtube-5-QeRZHwlcBbs",
+      "platform": "youtube",
+      "title": "台積電前面，半導體上游那 3 個最容易被忽略的入口 #AI #人工智慧 #半導體 #晶片 #科技 #產業 #供應鏈 #科技產業 #EDA #ARM架構 #ASML #Shorts",
+      "summary": "世界不是只要有台積電、有晶圓廠、有先進製程，就能把晶片做出來。決定晶片能不能誕生的，往往是更上游的三個關鍵環節：EDA、ARM 與 ASML。 EDA 是晶片設計自動化工具，也是高階晶片設計、模擬、驗證、除錯不可或缺的核心軟體；沒有 EDA，工程師就很難完成 SoC、CPU、GPU、AI 晶片與先進半導體的設計流程。 ARM 代表的是晶片 IP 與 CPU ",
+      "url": "https://www.youtube.com/shorts/QeRZHwlcBbs",
+      "publishedAt": "2026-04-12T12:00:51+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i2.ytimg.com/vi/QeRZHwlcBbs/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Shorts"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "台積電前面-半導體上游那-3-個最容易被忽略的入口-ai-人工智慧-半導體-晶片-科技-產業-供應鏈-科技產業-eda-arm架構-asml-shorts",
+      "seriesHint": "Supply Chain Signal",
+      "relatedIds": [
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-1-M_gFXwrytAQ",
+        "youtube-2-aQneMzPfKE0",
+        "youtube-3-bYMEUr8NKSg",
+        "vocus-aHR0cHM6Ly92"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Semiconductors, Supply Chains & National Competition",
+        "secondaryTopics": [
+          "AI & Model Wars",
+          "Big Tech & Platform Power"
+        ],
+        "companies": [
+          "TSMC",
+          "ARM",
+          "ASML"
+        ],
+        "people": [],
+        "countries": [],
+        "concepts": [
+          "Compute Infrastructure",
+          "Platform Algorithm"
+        ]
+      }
+    },
+    {
+      "id": "youtube-6-YbAkxI6f7ag",
+      "platform": "youtube",
+      "title": "AI 真的卡在晶片，還是整台系統根本組不起來？ #AI #人工智慧 #供應鏈 #晶片 #GPU #科技趨勢 #商業分析 #誰卡住了AI #AI供應鏈",
+      "summary": "很多人以為，AI 現在最大的瓶頸是晶片不夠強，或者 GPU 不夠多，但真正卡住整個產業的，是整台系統根本還沒辦法完整組起來。你可以把 GPU 想成一台賽車的引擎，確實很關鍵，但如果沒有底盤、沒有輪胎、沒有冷卻系統、沒有油路，再強的引擎也無法讓車子上路。現在的 AI 就正處在這樣的狀態，看起來算力在狂飆，實際上卻被整體基礎設施拖住。 更關鍵的是，這些最容易被忽",
+      "url": "https://www.youtube.com/shorts/YbAkxI6f7ag",
+      "publishedAt": "2026-04-11T12:18:36+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i2.ytimg.com/vi/YbAkxI6f7ag/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Shorts"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "ai-真的卡在晶片-還是整台系統根本組不起來-ai-人工智慧-供應鏈-晶片-gpu-科技趨勢-商業分析-誰卡住了ai-ai供應鏈",
+      "seriesHint": "Supply Chain Signal",
+      "relatedIds": [
+        "youtube-3-bYMEUr8NKSg",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-1-M_gFXwrytAQ",
+        "youtube-2-aQneMzPfKE0",
+        "youtube-5-QeRZHwlcBbs",
+        "substack-7-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Semiconductors, Supply Chains & National Competition",
+        "secondaryTopics": [
+          "AI & Model Wars",
+          "Business Models & Company Strategy"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": [
+          "Compute Infrastructure"
+        ]
+      }
+    },
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "明明知道現在不快樂，為什麼還是硬撐？《努力是癮》揭開我們寧願痛苦，也不敢改變背後的矛盾",
+      "summary": "明明不喜歡現在的生活，為什麼多數人還是不敢停下來、繼續努力硬撐？《努力是癮》作者、前 Google 工程師寺尾哲也指出，很多人拚命努力，不過是害怕失去價值、認同與安全感，讓努力變成逃避焦慮的生存模式。但困住我們的，往往不是外在環境，而是對自己到底想過什麼樣的人生，始終說不清楚。",
+      "url": "https://vocus.cc/article/692a98a9fd89780001f475d6",
+      "publishedAt": "2026-04-10T11:00:38.27Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://resize-image.vocus.cc/resize?norotation=true&quality=80&url=https%3A%2F%2Fimages.vocus.cc%2F61ed1849-4131-404a-b43f-e6b3800dbf51.jpg&width=1200&sign=0oPHtKMlbHoPsImFBrA_JaxJLAk7QOnPXW66c1vdWzY",
+      "tags": [
+        "科技公司",
+        "人生",
+        "Google",
+        "怪獸",
+        "3C"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "明明知道現在不快樂-為什麼還是硬撐-努力是癮-揭開我們寧願痛苦-也不敢改變背後的矛盾",
+      "seriesHint": "Empire of Platforms",
+      "relatedIds": [
+        "youtube-8-kTQmaGPDeM4",
+        "substack-2-aHR0cHM6Ly",
+        "youtube-14-2Zxng6iC8J4",
+        "substack-5-aHR0cHM6Ly",
+        "substack-9-aHR0cHM6Ly",
+        "youtube-11-JDRoNJjeWF4"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Big Tech & Platform Power",
+        "secondaryTopics": [
+          "Business Models & Company Strategy"
+        ],
+        "companies": [
+          "Google"
+        ],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "substack-1-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "【怪獸雙週快報#39】如何讓 AI 幫你累積知識而不是每次重來、簡立峰揭台灣 AI 盛世下的隱憂與機會",
+      "summary": "從 RAG 到 LLM 知識庫｜Gemini Notebook｜台灣 AI 大未來",
+      "url": "https://monstech.substack.com/p/39-ai-ai",
+      "publishedAt": "2026-04-09T08:02:14.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://substackcdn.com/image/youtube/w_728,c_limit/77n5aFbs9ow",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "newsletter",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "怪獸雙週快報-39-如何讓-ai-幫你累積知識而不是每次重來-簡立峰揭台灣-ai-盛世下的隱憂與機會",
+      "seriesHint": "AI Power Index",
+      "relatedIds": [
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-4-zqTVcvhxTEo",
+        "substack-0-aHR0cHM6Ly",
+        "youtube-13-2F_mg7ZUWAc",
+        "substack-4-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "AI & Model Wars",
+        "secondaryTopics": [],
+        "companies": [
+          "Google"
+        ],
+        "people": [
+          "簡立峰"
+        ],
+        "countries": [
+          "Taiwan"
+        ],
+        "concepts": [
+          "Knowledge Systems"
+        ]
+      }
+    },
+    {
+      "id": "youtube-7-_5NDEHerq0U",
+      "platform": "youtube",
+      "title": "AI 開始當公務員了？從可能性部到 AI 大學 #阿聯 #阿拉伯聯合大公國 #科技趨勢 #未來趨勢 #國家戰略 #商業思維 #科技轉型 #小國策略",
+      "summary": "講到阿聯（阿拉伯聯合大公國），我們可能只知道杜拜（或是首都阿布達比要蓋迪士尼😆）。在成為阿聯之前，波斯灣沿岸只是由 7 個彼此獨立的酋長國組成的鬆散聯盟，19 世紀起，英國以「停戰諸國」條約掌控其外交，直到 1960 年代帝國衰落、準備撤離中東。這些沙漠中的部落國家必須自己決定命運，是要團結成國家，還是各自為政？ 阿布達比的扎耶德酋長與杜拜的拉希德酋長在沙",
+      "url": "https://www.youtube.com/shorts/_5NDEHerq0U",
+      "publishedAt": "2026-04-06T12:01:05+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i4.ytimg.com/vi/_5NDEHerq0U/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Shorts"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "ai-開始當公務員了-從可能性部到-ai-大學-阿聯-阿拉伯聯合大公國-科技趨勢-未來趨勢-國家戰略-商業思維-科技轉型-小國策略",
+      "seriesHint": "Statecraft Signal",
+      "relatedIds": [
+        "youtube-9-vM1WIvkElY0",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-10-Q9l729ft0bI",
+        "youtube-12-X5JNR4EY7o4",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Business Models & Company Strategy",
+        "secondaryTopics": [
+          "AI & Model Wars"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [
+          "United Arab Emirates"
+        ],
+        "concepts": [
+          "Geopolitics"
+        ]
+      }
+    },
+    {
+      "id": "youtube-8-kTQmaGPDeM4",
+      "platform": "youtube",
+      "title": "為什麼社群演算法總在放大憤怒？從迷因到《咒術迴戰》，看科技如何失控",
+      "summary": "只投資美債，足夠應對接下來的市場變化嗎？野村愛爾蘭多元債聚焦金融債、新興債、可轉債，透過動態調整與靈活配置，提供投資人更多元的債券配置思路。 投資一定有風險，基金投資有賺有賠，申購前應詳閱開說明書。 *債市先鋒看這裡： https://fstry.pse.is/8xapzl ——以上廣告由 Firstory 與【月城南廣告】共同執行—— 為什麼社群平台總是放",
+      "url": "https://www.youtube.com/watch?v=kTQmaGPDeM4",
+      "publishedAt": "2026-04-05T13:20:13+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i4.ytimg.com/vi/kTQmaGPDeM4/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Video"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "為什麼社群演算法總在放大憤怒-從迷因到-咒術迴戰-看科技如何失控",
+      "seriesHint": "Empire of Platforms",
+      "relatedIds": [
+        "substack-2-aHR0cHM6Ly",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-14-2Zxng6iC8J4",
+        "substack-9-aHR0cHM6Ly",
+        "substack-5-aHR0cHM6Ly",
+        "youtube-11-JDRoNJjeWF4"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Big Tech & Platform Power",
+        "secondaryTopics": [
+          "Business Models & Company Strategy",
+          "Books, Culture & Cross-Disciplinary Analysis"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": [
+          "Platform Algorithm"
+        ]
+      }
+    },
+    {
+      "id": "substack-2-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "為什麼社群演算法總在放大憤怒？從迷因到《咒術迴戰》，看科技如何失控",
+      "summary": "只投資美債，足夠應對接下來的市場變化嗎？野村愛爾蘭多元債聚焦金融債、新興債、可轉債，透過動態調整與靈活配置，提供投資人更多元的債券配置思路。",
+      "url": "https://monstech.substack.com/p/b2e",
+      "publishedAt": "2026-04-05T13:02:07.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "podcast",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "為什麼社群演算法總在放大憤怒-從迷因到-咒術迴戰-看科技如何失控",
+      "seriesHint": "Empire of Platforms",
+      "relatedIds": [
+        "youtube-8-kTQmaGPDeM4",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-14-2Zxng6iC8J4",
+        "substack-9-aHR0cHM6Ly",
+        "substack-5-aHR0cHM6Ly",
+        "youtube-11-JDRoNJjeWF4"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Big Tech & Platform Power",
+        "secondaryTopics": [
+          "Business Models & Company Strategy",
+          "Books, Culture & Cross-Disciplinary Analysis"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": [
+          "Platform Algorithm"
+        ]
+      }
+    },
+    {
+      "id": "youtube-9-vM1WIvkElY0",
+      "platform": "youtube",
+      "title": "一個天天被威脅滅國的國家，如何成為科技強國？ #以色列 #科技強國 #科技創新 #地緣政治 #商業思維 #怪獸科技公司 #護城河",
+      "summary": "以色列之所以能在充滿威脅的中東脫穎而出，核心力量不是資源，而是驚人的「國家意志」。面對王國分裂、外族統治、聖殿被毀、2000 年流散，猶太人沒有被同化，而是把信仰、律法、教育整理成行動準則，《塔木德》成了維繫民族的「文化國家」。國家雖然不存在，但民族先有了完整的認同。 到了 19 世紀，啟蒙與民族主義讓歐洲猶太人受到教育、形成知識階層，於是從宗教共同體轉型成",
+      "url": "https://www.youtube.com/shorts/vM1WIvkElY0",
+      "publishedAt": "2026-04-05T12:01:33+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i3.ytimg.com/vi/vM1WIvkElY0/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Shorts"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "一個天天被威脅滅國的國家-如何成為科技強國-以色列-科技強國-科技創新-地緣政治-商業思維-怪獸科技公司-護城河",
+      "seriesHint": "Statecraft Signal",
+      "relatedIds": [
+        "youtube-10-Q9l729ft0bI",
+        "youtube-7-_5NDEHerq0U",
+        "youtube-12-X5JNR4EY7o4",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-0-zSjL-Y9Vp34"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Business Models & Company Strategy",
+        "secondaryTopics": [
+          "Books, Culture & Cross-Disciplinary Analysis"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [
+          "Israel"
+        ],
+        "concepts": [
+          "Geopolitics"
+        ]
+      }
+    },
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "看得最早的人也可能輸最慘！OpenAI最大金主，軟銀掌門人孫正義、願景基金背後的AI資本豪賭",
+      "summary": "當軟銀成為 OpenAI 最大金主，孫正義押的不只是 AI 模型，而是晶片、算力與資料中心的「基礎設施權力」。但《金錢陷阱》揭露更關鍵的一件事：當資本規模過大，連「看對」都可能輸。從 WeWork 到輝達，再到安謀與星門計畫，這場 AI 豪賭，其實是一台正在扭曲遠見的資本機器。",
+      "url": "https://vocus.cc/article/69cf72f4fd897800016dfc35",
+      "publishedAt": "2026-04-05T09:38:19.653Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://resize-image.vocus.cc/resize?compression=6&norotation=true&url=https%3A%2F%2Fimages.vocus.cc%2F04e78f0a-2aae-4f07-bdde-779666ea7d3a.png&width=1200&sign=tulm3BfmQZ-hSzat81vXloGlTKz59sBedER63kzMOlo",
+      "tags": [
+        "孫正義",
+        "科技公司",
+        "OpenAI",
+        "願景",
+        "軟銀"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "看得最早的人也可能輸最慘-openai最大金主-軟銀掌門人孫正義-願景基金背後的ai資本豪賭",
+      "seriesHint": "Empire of Platforms",
+      "relatedIds": [
+        "youtube-1-M_gFXwrytAQ",
+        "youtube-7-_5NDEHerq0U",
+        "youtube-0-zSjL-Y9Vp34",
+        "youtube-2-aQneMzPfKE0",
+        "youtube-5-QeRZHwlcBbs",
+        "youtube-6-YbAkxI6f7ag"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Business Models & Company Strategy",
+        "secondaryTopics": [
+          "Semiconductors, Supply Chains & National Competition",
+          "AI & Model Wars"
+        ],
+        "companies": [
+          "OpenAI",
+          "NVIDIA",
+          "SoftBank"
+        ],
+        "people": [
+          "孫正義"
+        ],
+        "countries": [],
+        "concepts": [
+          "Compute Infrastructure"
+        ]
+      }
+    },
+    {
+      "id": "youtube-10-Q9l729ft0bI",
+      "platform": "youtube",
+      "title": "1965 年被迫獨立，新加坡憑什麼活成亞洲傳奇？ #新加坡 #李光耀 #國家崛起 #商業思維 #國際局勢 #歷史故事",
+      "summary": "走進新加坡，你會發現他們的樟宜機場很特別，從下飛機到進入市中心飯店，不用半小時；道路乾淨到幾乎看不見垃圾，如果有坑洞，市府會在 48 小時內修好。 但這樣的秩序並非天生，而是被逼出來的。1965 年，新加坡被馬來西亞「逐出聯邦」，一夜之間從依附大國的城邦變成孤立的島國。沒有資源、沒有腹地、沒有水源，也沒有安全保障。總理李光耀在電視上哽咽落淚，因為沒人相信這個",
+      "url": "https://www.youtube.com/shorts/Q9l729ft0bI",
+      "publishedAt": "2026-04-04T12:00:46+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i2.ytimg.com/vi/Q9l729ft0bI/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Shorts"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "1965-年被迫獨立-新加坡憑什麼活成亞洲傳奇-新加坡-李光耀-國家崛起-商業思維-國際局勢-歷史故事",
+      "seriesHint": "Statecraft Signal",
+      "relatedIds": [
+        "youtube-9-vM1WIvkElY0",
+        "youtube-7-_5NDEHerq0U",
+        "youtube-12-X5JNR4EY7o4",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-0-zSjL-Y9Vp34"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Business Models & Company Strategy",
+        "secondaryTopics": [
+          "Books, Culture & Cross-Disciplinary Analysis"
+        ],
+        "companies": [],
+        "people": [
+          "Lee Kuan Yew"
+        ],
+        "countries": [
+          "Singapore"
+        ],
+        "concepts": [
+          "Geopolitics"
+        ]
+      }
+    },
+    {
+      "id": "youtube-11-JDRoNJjeWF4",
+      "platform": "youtube",
+      "title": "小國也能選邊站！愛沙尼亞如何用數位化守住國家主權？ #愛沙尼亞 #數位國家 #數位主權 #小國生存 #制度創新 #地緣政治",
+      "summary": "愛沙尼亞這個國家，在脫離蘇聯獨立時，繼承的是一個經濟幾近破產的體制，沒有私營企業、商品短缺、貨幣貶值、儲蓄無意義，甚至存在著「不生產也能保障」的工作制度。 但愛沙尼亞的「幸運」，是從破產起點出發，迫使它建立分散式架構、避開集權式系統的弊病，選擇了激進的改革路線，價格自由化、自創貨幣、嚴格財政紀律，並迅速開放貿易、吸引外資、私有化企業，1992 年推出克朗（k",
+      "url": "https://www.youtube.com/shorts/JDRoNJjeWF4",
+      "publishedAt": "2026-04-03T12:00:35+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i3.ytimg.com/vi/JDRoNJjeWF4/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Shorts"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "小國也能選邊站-愛沙尼亞如何用數位化守住國家主權-愛沙尼亞-數位國家-數位主權-小國生存-制度創新-地緣政治",
+      "seriesHint": "Statecraft Signal",
+      "relatedIds": [
+        "youtube-14-2Zxng6iC8J4",
+        "substack-5-aHR0cHM6Ly",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-8-kTQmaGPDeM4",
+        "substack-2-aHR0cHM6Ly",
+        "substack-9-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Big Tech & Platform Power",
+        "secondaryTopics": [],
+        "companies": [],
+        "people": [],
+        "countries": [
+          "Estonia"
+        ],
+        "concepts": [
+          "Geopolitics",
+          "Knowledge Systems"
+        ]
+      }
+    },
+    {
+      "id": "youtube-12-X5JNR4EY7o4",
+      "platform": "youtube",
+      "title": "卡達被四國聯手封鎖，如何活下來？ #卡達 #國際政治 #供應鏈 #小國思維 #外交封鎖 #乳牛 #糧食危機 #地緣政治",
+      "summary": "在西亞的卡達面積不到台灣三分之一、人口只有 300 萬，一度被《星期日泰晤士報》稱為「上帝遺忘的土地」。但幾百年後，它卻成為全球天然氣巨頭、阿拉伯世界的外交樞紐。 卡達崛起的關鍵在於，它學會了如何在巨人之間求生。1990 年代，卡達目睹科威特被入侵、沙烏地阿拉伯的霸權壓力，深知自己隨時可能被吞噬。 因此，當年僅 40 歲的領導人哈馬德．阿勒薩尼（Hamad ",
+      "url": "https://www.youtube.com/shorts/X5JNR4EY7o4",
+      "publishedAt": "2026-03-30T12:00:44+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i1.ytimg.com/vi/X5JNR4EY7o4/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Shorts"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "卡達被四國聯手封鎖-如何活下來-卡達-國際政治-供應鏈-小國思維-外交封鎖-乳牛-糧食危機-地緣政治",
+      "seriesHint": "Statecraft Signal",
+      "relatedIds": [
+        "youtube-7-_5NDEHerq0U",
+        "youtube-9-vM1WIvkElY0",
+        "youtube-10-Q9l729ft0bI",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-0-zSjL-Y9Vp34",
+        "vocus-aHR0cHM6Ly92"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Business Models & Company Strategy",
+        "secondaryTopics": [],
+        "companies": [],
+        "people": [],
+        "countries": [
+          "Qatar"
+        ],
+        "concepts": [
+          "Geopolitics"
+        ]
+      }
+    },
+    {
+      "id": "youtube-13-2F_mg7ZUWAc",
+      "platform": "youtube",
+      "title": "AI該讓死去的人繼續「活著」嗎？《葬送的芙莉蓮》告訴我們：人為什麼必須學會失去",
+      "summary": "掌握台灣與國際間時事的脈動 累積出實用的，股票期貨選擇權，操盤技巧 每天多學一點，生活好一點 邀請你加入股票王的訂閱方案 每天盤前盤中，了解最新類股輪動與飆股變化 讓你不知不覺，邁向財富自由的道路 https://fstry.pse.is/8xy5qa —— 以上為 Firstory Podcast 廣告 —— AI 能讓死去的人繼續存在嗎？技術上，現在的確",
+      "url": "https://www.youtube.com/watch?v=2F_mg7ZUWAc",
+      "publishedAt": "2026-03-29T13:17:05+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i3.ytimg.com/vi/2F_mg7ZUWAc/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Video"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "ai該讓死去的人繼續-活著-嗎-葬送的芙莉蓮-告訴我們-人為什麼必須學會失去",
+      "seriesHint": "AI Power Index",
+      "relatedIds": [
+        "substack-3-aHR0cHM6Ly",
+        "substack-4-aHR0cHM6Ly",
+        "youtube-4-zqTVcvhxTEo",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "substack-1-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "AI & Model Wars",
+        "secondaryTopics": [
+          "Big Tech & Platform Power",
+          "Books, Culture & Cross-Disciplinary Analysis"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [
+          "Taiwan"
+        ],
+        "concepts": []
+      }
+    },
+    {
+      "id": "substack-3-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "AI該讓死去的人繼續「活著」嗎？《葬送的芙莉蓮》告訴我們：人為什麼必須學會失去",
+      "summary": "AI 能讓死去的人繼續存在嗎？技術上，現在的確已經能用聲音模型、影像生成與對話系統，重建一個人的聲音、語氣，甚至模擬他還在和你說話。",
+      "url": "https://monstech.substack.com/p/ai-863",
+      "publishedAt": "2026-03-29T13:02:09.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "podcast",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "ai該讓死去的人繼續-活著-嗎-葬送的芙莉蓮-告訴我們-人為什麼必須學會失去",
+      "seriesHint": "AI Power Index",
+      "relatedIds": [
+        "youtube-13-2F_mg7ZUWAc",
+        "youtube-4-zqTVcvhxTEo",
+        "substack-0-aHR0cHM6Ly",
+        "substack-1-aHR0cHM6Ly",
+        "substack-4-aHR0cHM6Ly",
+        "vocus-aHR0cHM6Ly92"
+      ],
+      "taxonomy": {
+        "primaryTopic": "AI & Model Wars",
+        "secondaryTopics": [
+          "Books, Culture & Cross-Disciplinary Analysis"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "AI爆發性成長，但虧損也是真的！從《科技泡沫》看OpenAI虧損、護城河幻覺與下一個投資陷阱",
+      "summary": "AI 需求爆發是真的，但泡沫也可能是真的。這篇文章從《科技泡沫》出發，拆解 OpenAI 虧損、護城河幻覺、創投制度與廉價資金如何共同推高估值神話。當技術、規模與品牌都未必能變成長期優勢，真正值得追問的不是誰最會講故事，而是誰真的把成長變成可持續的現金流。",
+      "url": "https://vocus.cc/article/69c8b383fd897800018d55de",
+      "publishedAt": "2026-03-29T11:04:44.249Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://images.vocus.cc/72365fa8-a029-4878-bcc7-30b303660a28.gif",
+      "tags": [
+        "護城河",
+        "科技公司",
+        "OpenAI",
+        "市場",
+        "創投"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "ai爆發性成長-但虧損也是真的-從-科技泡沫-看openai虧損-護城河幻覺與下一個投資陷阱",
+      "seriesHint": "Empire of Platforms",
+      "relatedIds": [
+        "youtube-7-_5NDEHerq0U",
+        "youtube-9-vM1WIvkElY0",
+        "youtube-10-Q9l729ft0bI",
+        "substack-9-aHR0cHM6Ly",
+        "youtube-0-zSjL-Y9Vp34",
+        "youtube-8-kTQmaGPDeM4"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Business Models & Company Strategy",
+        "secondaryTopics": [
+          "AI & Model Wars",
+          "Books, Culture & Cross-Disciplinary Analysis"
+        ],
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "substack-4-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "【怪獸雙週快報#38】韓國 AI、台灣矽盾、蘋果中國困局：新的競爭規則已經開始",
+      "summary": "AI EXPO Taiwan 2026 ｜《科技造浪者》｜《蘋果在中國》｜《經濟戰爭時代》",
+      "url": "https://monstech.substack.com/p/38-ai",
+      "publishedAt": "2026-03-24T09:18:25.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://substackcdn.com/image/youtube/w_728,c_limit/pGvqWSsKbyA",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "newsletter",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "怪獸雙週快報-38-韓國-ai-台灣矽盾-蘋果中國困局-新的競爭規則已經開始",
+      "seriesHint": "AI Power Index",
+      "relatedIds": [
+        "youtube-13-2F_mg7ZUWAc",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "substack-1-aHR0cHM6Ly",
+        "vocus-aHR0cHM6Ly92"
+      ],
+      "taxonomy": {
+        "primaryTopic": "AI & Model Wars",
+        "secondaryTopics": [
+          "Big Tech & Platform Power"
+        ],
+        "companies": [
+          "Apple"
+        ],
+        "people": [],
+        "countries": [
+          "Taiwan",
+          "China",
+          "South Korea"
+        ],
+        "concepts": [
+          "Geopolitics"
+        ]
+      }
+    },
+    {
+      "id": "youtube-14-2Zxng6iC8J4",
+      "platform": "youtube",
+      "title": "敢對全球強硬，卻對中國讓步！從《進擊的巨人》看懂蘋果帝國背後的商戰與地緣政治",
+      "summary": "【本集由 天下雜誌 邀請製作】 為什麼蘋果可以對 Epic、Spotify、馬斯克都很強硬，唯獨在中國市場展現妥協？App Store 從來不只是商業規則問題，而是一場同時牽涉平台權力、數位治理與地緣政治的戰爭。蘋果能在多數市場扮演制定規則的國王，卻不代表它在每個地方都擁有同樣的主權。 用《進擊的巨人》來比喻，蘋果就像牆內秩序的建立者。多數人願意接受它的規則",
+      "url": "https://www.youtube.com/watch?v=2Zxng6iC8J4",
+      "publishedAt": "2026-03-22T13:19:36+00:00",
+      "author": "怪獸科技公司🤖",
+      "thumbnail": "https://i3.ytimg.com/vi/2Zxng6iC8J4/hqdefault.jpg",
+      "tags": [
+        "YouTube",
+        "Video"
+      ],
+      "contentType": "video",
+      "sourceLabel": "YouTube",
+      "canonicalSlug": "敢對全球強硬-卻對中國讓步-從-進擊的巨人-看懂蘋果帝國背後的商戰與地緣政治",
+      "seriesHint": "Empire of Platforms",
+      "relatedIds": [
+        "substack-5-aHR0cHM6Ly",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-8-kTQmaGPDeM4",
+        "substack-2-aHR0cHM6Ly",
+        "substack-9-aHR0cHM6Ly",
+        "youtube-11-JDRoNJjeWF4"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Big Tech & Platform Power",
+        "secondaryTopics": [
+          "Business Models & Company Strategy"
+        ],
+        "companies": [
+          "Apple"
+        ],
+        "people": [],
+        "countries": [
+          "China"
+        ],
+        "concepts": [
+          "Geopolitics"
+        ]
+      }
+    },
+    {
+      "id": "substack-5-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "敢對全球強硬，卻對中國讓步！從《進擊的巨人》看懂蘋果帝國背後的商戰與地緣政治",
+      "summary": "【本集由 天下雜誌 邀請製作】",
+      "url": "https://monstech.substack.com/p/cf0",
+      "publishedAt": "2026-03-22T13:02:07.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "podcast",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "敢對全球強硬-卻對中國讓步-從-進擊的巨人-看懂蘋果帝國背後的商戰與地緣政治",
+      "seriesHint": "Empire of Platforms",
+      "relatedIds": [
+        "youtube-14-2Zxng6iC8J4",
+        "substack-9-aHR0cHM6Ly",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-8-kTQmaGPDeM4",
+        "substack-2-aHR0cHM6Ly",
+        "youtube-11-JDRoNJjeWF4"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Big Tech & Platform Power",
+        "secondaryTopics": [],
+        "companies": [
+          "Apple"
+        ],
+        "people": [],
+        "countries": [
+          "China"
+        ],
+        "concepts": [
+          "Geopolitics"
+        ]
+      }
+    },
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "AI讓大家都更會寫，為什麼有些人還是強很多？VK科技閱讀時間：差距，永遠來自非共識",
+      "summary": "「產出不等於理解。」當 AI 能秒出報告、整理書摘，知識工作者的核心價值還剩下什麼？本篇專訪《VK 科技閱讀時間》創辦人 Vicky，拆解如何透過 Google NotebookLM 進行「魚骨協作」，建立跨領域連結，在演算法集體模仿的時代，找回「承認不知道」的勇氣與非共識價值。",
+      "url": "https://vocus.cc/article/69901471fd89780001282626",
+      "publishedAt": "2026-03-22T08:16:12.6Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://resize-image.vocus.cc/resize?norotation=true&quality=80&url=https%3A%2F%2Fimages.vocus.cc%2F897481f1-28a0-4c19-bcf3-29afbe17e4ba.jpg&width=1200&sign=Hu6g6stvAmdvgfDjnh9KEhi1BKzp6ZQE8F0qsooPM7s",
+      "tags": [
+        "科技公司",
+        "創辦人",
+        "Palantir",
+        "怪獸",
+        "閱讀"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "ai讓大家都更會寫-為什麼有些人還是強很多-vk科技閱讀時間-差距-永遠來自非共識",
+      "seriesHint": "AI Power Index",
+      "relatedIds": [
+        "substack-1-aHR0cHM6Ly",
+        "youtube-13-2F_mg7ZUWAc",
+        "substack-4-aHR0cHM6Ly",
+        "youtube-4-zqTVcvhxTEo",
+        "substack-0-aHR0cHM6Ly",
+        "substack-3-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "AI & Model Wars",
+        "secondaryTopics": [
+          "Big Tech & Platform Power",
+          "Business Models & Company Strategy"
+        ],
+        "companies": [
+          "Google"
+        ],
+        "people": [],
+        "countries": [],
+        "concepts": [
+          "Platform Algorithm",
+          "Knowledge Systems"
+        ]
+      }
+    },
+    {
+      "id": "substack-6-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "AI讓所有人變強，但真正差距才剛開始：微軟CEO揭示agent boss時代新工作邏輯",
+      "summary": "AI 正在讓每個人變強，但真正的差距才剛開始。微軟 CEO Satya Nadella 指出，我們正處在 PC 普及以來最大的知識工作變革，過去 AI 只是幫你加速完成任務的工具，但現在開始出現另一種模式：企業有 Full-Stack Builder、AI 不只是助手，而是能持續執行工作的數位同事。",
+      "url": "https://monstech.substack.com/p/aiceoagent-boss-302",
+      "publishedAt": "2026-03-15T13:01:56.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "podcast",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "ai讓所有人變強-但真正差距才剛開始-微軟ceo揭示agent-boss時代新工作邏輯",
+      "seriesHint": "AI Power Index",
+      "relatedIds": [
+        "youtube-4-zqTVcvhxTEo",
+        "substack-0-aHR0cHM6Ly",
+        "substack-1-aHR0cHM6Ly",
+        "youtube-13-2F_mg7ZUWAc",
+        "substack-3-aHR0cHM6Ly",
+        "substack-4-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "AI & Model Wars",
+        "secondaryTopics": [
+          "Career, Management & Rules of Work"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "AI會取代人類嗎？Google未來學家Ray Kurzweil預言的「科技奇點」，可能比你想的更近",
+      "summary": "Google 未來學家 Ray Kurzweil 預測，科技奇點可能在 2045 年前後出現，而 2030 年代人類將開始透過腦機介面與 AI 融合。我們正在逼近一個前所未有的臨界點：當 AI 能做到人類幾乎所有智力工作，人類還要如何定義自己的價值與存在意義？",
+      "url": "https://vocus.cc/article/69ad1dd4fd89780001254af1",
+      "publishedAt": "2026-03-14T07:10:07.309Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://resize-image.vocus.cc/resize?norotation=true&quality=80&url=https%3A%2F%2Fimages.vocus.cc%2F24adfc16-050c-4ad4-a782-1e27f1895c50.jpg&width=1200&sign=UaUzFnwsZMvIpvryXmL9VcGdMHLHmf4TNVm4EXxa1Ac",
+      "tags": [
+        "Ray",
+        "人類",
+        "Google",
+        "3C",
+        "科技公司"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "ai會取代人類嗎-google未來學家ray-kurzweil預言的-科技奇點-可能比你想的更近",
+      "seriesHint": "AI Power Index",
+      "relatedIds": [
+        "substack-1-aHR0cHM6Ly",
+        "youtube-13-2F_mg7ZUWAc",
+        "substack-4-aHR0cHM6Ly",
+        "youtube-4-zqTVcvhxTEo",
+        "substack-0-aHR0cHM6Ly",
+        "substack-3-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "AI & Model Wars",
+        "secondaryTopics": [
+          "Big Tech & Platform Power",
+          "Business Models & Company Strategy"
+        ],
+        "companies": [
+          "Google"
+        ],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "substack-7-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "【怪獸雙週快報#37】ARK Invest《Big Ideas 2026》：當 Agent 可能接管一半的人類數位行為，護城河在哪裡？",
+      "summary": "科技巨頭、半導體供應鏈與知識工作者，誰能在新系統中保住自己的位置？",
+      "url": "https://monstech.substack.com/p/37ark-investbig-ideas-2026-agent",
+      "publishedAt": "2026-03-12T06:01:08.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://substackcdn.com/image/youtube/w_728,c_limit/0l3d5dwY3TQ",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "newsletter",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "怪獸雙週快報-37-ark-invest-big-ideas-2026-當-agent-可能接管一半的人類數位行為-護城河在哪裡",
+      "seriesHint": "Supply Chain Signal",
+      "relatedIds": [
+        "vocus-aHR0cHM6Ly92",
+        "youtube-3-bYMEUr8NKSg",
+        "youtube-6-YbAkxI6f7ag",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-1-M_gFXwrytAQ"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Semiconductors, Supply Chains & National Competition",
+        "secondaryTopics": [
+          "Business Models & Company Strategy",
+          "Career, Management & Rules of Work"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "substack-8-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "為什麼有些遊戲第一眼不好玩，卻讓你停不下來？任天堂、瑪利歐與俄羅斯方塊的心理設計",
+      "summary": "為什麼有些遊戲第一眼看起來不好玩，卻反而讓人停不下來？因為最厲害的設計，常常不是一開始就讓你覺得超刺激，而是讓你很快理解下一步、持續感到驚喜，最後不知不覺一直玩下去。",
+      "url": "https://monstech.substack.com/p/81d",
+      "publishedAt": "2026-03-08T13:02:06.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "podcast",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "為什麼有些遊戲第一眼不好玩-卻讓你停不下來-任天堂-瑪利歐與俄羅斯方塊的心理設計",
+      "seriesHint": "Monstech Dispatch",
+      "relatedIds": [
+        "vocus-aHR0cHM6Ly92",
+        "youtube-0-zSjL-Y9Vp34",
+        "youtube-7-_5NDEHerq0U",
+        "youtube-9-vM1WIvkElY0",
+        "vocus-aHR0cHM6Ly92",
+        "youtube-10-Q9l729ft0bI"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Business Models & Company Strategy",
+        "secondaryTopics": [],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "AI時代，台灣還能站在全球核心嗎？簡立峰《台灣AI大未來》觀點解析：台灣從半導體核心到AI時代的生存戰略",
+      "summary": "AI 重塑全球產業與國家競爭格局，Google 台灣前董事總經理簡立峰指出，算力、模型與資本集中將決定未來核心地位。本文解析台灣 AI 產業機會、Edge AI 與軟硬整合策略，台灣能否持續站穩全球科技關鍵節點？",
+      "url": "https://vocus.cc/article/69a19ea8fd89780001c2af58",
+      "publishedAt": "2026-03-06T11:00:18.124Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://resize-image.vocus.cc/resize?norotation=true&quality=80&url=https%3A%2F%2Fimages.vocus.cc%2F48789bed-0748-4efe-892b-ff063393cb26.jpg&width=1200&sign=8FsA9gxaZ-Rq5PFSPTql4g5OHKdTNhNs9MmAIuu_TKA",
+      "tags": [
+        "核心",
+        "3C",
+        "科技公司",
+        "產業",
+        "Google"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "ai時代-台灣還能站在全球核心嗎-簡立峰-台灣ai大未來-觀點解析-台灣從半導體核心到ai時代的生存戰略",
+      "seriesHint": "Empire of Platforms",
+      "relatedIds": [
+        "substack-1-aHR0cHM6Ly",
+        "youtube-7-_5NDEHerq0U",
+        "youtube-0-zSjL-Y9Vp34",
+        "youtube-1-M_gFXwrytAQ",
+        "youtube-2-aQneMzPfKE0",
+        "youtube-5-QeRZHwlcBbs"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Business Models & Company Strategy",
+        "secondaryTopics": [
+          "Semiconductors, Supply Chains & National Competition",
+          "AI & Model Wars"
+        ],
+        "companies": [
+          "Google"
+        ],
+        "people": [
+          "簡立峰"
+        ],
+        "countries": [
+          "Taiwan"
+        ],
+        "concepts": [
+          "Compute Infrastructure"
+        ]
+      }
+    },
+    {
+      "id": "substack-9-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "蘋果AI為什麼卡住了？因為蘋果最強的控制文化，讓它必然慢",
+      "summary": "為什麼蘋果在 AI 時代反而慢了？問題可能不只是 Siri，也不只是 Apple Intelligence 推進不如預期，而是蘋果過去最成功的那套產品與組織模式，到了 AI 時代開始遇到結構性衝突。",
+      "url": "https://monstech.substack.com/p/ai-d93",
+      "publishedAt": "2026-03-01T13:02:13.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "podcast",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "蘋果ai為什麼卡住了-因為蘋果最強的控制文化-讓它必然慢",
+      "seriesHint": "Empire of Platforms",
+      "relatedIds": [
+        "youtube-8-kTQmaGPDeM4",
+        "substack-2-aHR0cHM6Ly",
+        "youtube-14-2Zxng6iC8J4",
+        "substack-5-aHR0cHM6Ly",
+        "vocus-aHR0cHM6Ly92",
+        "vocus-aHR0cHM6Ly92"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Big Tech & Platform Power",
+        "secondaryTopics": [
+          "AI & Model Wars",
+          "Books, Culture & Cross-Disciplinary Analysis"
+        ],
+        "companies": [
+          "Apple"
+        ],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "台灣憑什麼是半導體強國？從山寨王國到矽島，台灣半導體與科技產業崛起的60年關鍵演化",
+      "summary": "台灣為何能從代工島成為全球半導體核心？本篇完整解析台灣科技產業 60 年崛起歷程，從冷戰技術援助、宏碁與 PC 產業，到台積電建立晶圓代工模式與矽盾形成，理解台灣如何成為全球最重要的晶片供應鏈。",
+      "url": "https://vocus.cc/article/6991812ffd897800017f308d",
+      "publishedAt": "2026-02-27T11:00:06.505Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://resize-image.vocus.cc/resize?norotation=true&quality=80&url=https%3A%2F%2Fimages.vocus.cc%2F03f66078-1c4d-4f4f-95c7-86aa4fbe56a0.jpg&width=1200&sign=S0V7tutK_pOjhityyh9-zbNt37M-Q-HRTOJ5zV7AsYM",
+      "tags": [
+        "科技公司",
+        "3C",
+        "半導體",
+        "產業",
+        "科技"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "台灣憑什麼是半導體強國-從山寨王國到矽島-台灣半導體與科技產業崛起的60年關鍵演化",
+      "seriesHint": "Supply Chain Signal",
+      "relatedIds": [
+        "youtube-1-M_gFXwrytAQ",
+        "youtube-3-bYMEUr8NKSg",
+        "youtube-2-aQneMzPfKE0",
+        "youtube-5-QeRZHwlcBbs",
+        "youtube-6-YbAkxI6f7ag",
+        "substack-7-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Semiconductors, Supply Chains & National Competition",
+        "secondaryTopics": [
+          "Business Models & Company Strategy"
+        ],
+        "companies": [
+          "TSMC"
+        ],
+        "people": [],
+        "countries": [
+          "Taiwan"
+        ],
+        "concepts": [
+          "Geopolitics"
+        ]
+      }
+    },
+    {
+      "id": "substack-10-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "【怪獸雙週快報#36】從美元到 AI，這是一場沒有人能置身事外的戰爭",
+      "summary": "經濟戰爭時代｜科技共和國｜極客之道",
+      "url": "https://monstech.substack.com/p/36-ai",
+      "publishedAt": "2026-02-26T06:00:38.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!0XeI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c96242f-00a2-4406-9e66-6e1eb62dd02f_1640x924.png",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "newsletter",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "怪獸雙週快報-36-從美元到-ai-這是一場沒有人能置身事外的戰爭",
+      "seriesHint": "AI Power Index",
+      "relatedIds": [
+        "youtube-4-zqTVcvhxTEo",
+        "substack-0-aHR0cHM6Ly",
+        "substack-1-aHR0cHM6Ly",
+        "youtube-13-2F_mg7ZUWAc",
+        "substack-3-aHR0cHM6Ly",
+        "substack-4-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "AI & Model Wars",
+        "secondaryTopics": [],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "substack-11-aHR0cHM6Ly",
+      "platform": "substack",
+      "title": "當市場都說錯，你還敢押注未來嗎？從一位工程師轉職看矽谷最真實的職涯賽局",
+      "summary": "【一家旅遊不卡卡，就找富邦旅平卡！】",
+      "url": "https://monstech.substack.com/p/e3e",
+      "publishedAt": "2026-02-22T13:02:05.000Z",
+      "author": "王政皓｜怪獸科技公司",
+      "tags": [
+        "Substack",
+        "Newsletter"
+      ],
+      "contentType": "podcast",
+      "sourceLabel": "Substack",
+      "canonicalSlug": "當市場都說錯-你還敢押注未來嗎-從一位工程師轉職看矽谷最真實的職涯賽局",
+      "seriesHint": "Work Operating System",
+      "relatedIds": [],
+      "taxonomy": {
+        "primaryTopic": "Career, Management & Rules of Work",
+        "secondaryTopics": [],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "經濟戰爭時代來了：美元制裁、晶片管制與 FDPR，如何重新定價企業、產業與你的職涯？",
+      "summary": "在經濟戰爭時代，美元制裁、晶片出口管制與 FDPR，如何成為大國的新型武器，重塑企業競爭、全球供應鏈與個人職涯風險？透過伊朗、英國、華為與俄羅斯案例，本文說明經濟鎖喉點如何迫使企業與國家選邊站，同時揭露制裁在大型能源國家面前的極限，解釋為何經濟戰正重新定價產業、投資與你的未來。",
+      "url": "https://vocus.cc/article/6974ba45fd89780001f15f2e",
+      "publishedAt": "2026-02-20T11:00:06.288Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://resize-image.vocus.cc/resize?compression=6&norotation=true&url=https%3A%2F%2Fimages.vocus.cc%2Fbecef2c7-95f5-43c2-a07a-923bd9c59b8e.png&width=1200&sign=ZTSUCmz0tY5I8iBKO9Pnr-Sz_lsWLrR1MgJd6x0zAqU",
+      "tags": [
+        "3C",
+        "供應鏈",
+        "出口管制",
+        "科技公司",
+        "制裁"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "經濟戰爭時代來了-美元制裁-晶片管制與-fdpr-如何重新定價企業-產業與你的職涯",
+      "seriesHint": "Supply Chain Signal",
+      "relatedIds": [
+        "substack-7-aHR0cHM6Ly",
+        "youtube-3-bYMEUr8NKSg",
+        "youtube-6-YbAkxI6f7ag",
+        "youtube-1-M_gFXwrytAQ",
+        "youtube-2-aQneMzPfKE0",
+        "youtube-5-QeRZHwlcBbs"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Semiconductors, Supply Chains & National Competition",
+        "secondaryTopics": [
+          "Business Models & Company Strategy",
+          "Career, Management & Rules of Work"
+        ],
+        "companies": [],
+        "people": [],
+        "countries": [],
+        "concepts": []
+      }
+    },
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "沒有蘋果，就沒有今天的中國！紅色供應鏈與台灣風險全解析：蘋果如何親手養大中國供應鏈？",
+      "summary": "《蘋果在中國》表面上談的是一家美國科技公司，如何在中國成功，又如何被中國體制反過來制約，但真正要回答的，其實是更大的問題：在一個把製造能力視為國家權力的體制下，跨國企業是否還能只用效率與市場邏輯來設計供應鏈？蘋果的困境，並不是經營失誤，而是一種在地緣政治時代下，企業模型與國家模型正面碰撞的結果。\n",
+      "url": "https://vocus.cc/article/6986d02afd89780001787c4b",
+      "publishedAt": "2026-02-13T11:07:03.877Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://vocus.cc/api/createOgImage.png?type=article&width=1200&height=630&avatarUrl=https%3A%2F%2Fresize-image.vocus.cc%2Fresize%3Fcompression%3D6%26norotation%3Dtrue%26url%3Dhttps%253A%252F%252Fimages.vocus.cc%252F2c10c220-d250-4c00-956a-8f51cd0cd299.png%26width%3D300%26sign%3D7LlC4Lg5WgoFw43Mji5Oit6xOwiUvk19vLhKcLzwkqU&authorName=%E7%8E%8B%E6%94%BF%E7%9A%93%EF%BD%9C%E6%80%AA%E7%8D%B8%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8&publishFrom=%E6%80%AA%E7%8D%B8%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8%E2%9C%96%EF%B8%8F%E6%B2%99%E9%BE%8D&title=%E6%B2%92%E6%9C%89%E8%98%8B%E6%9E%9C%EF%BC%8C%E5%B0%B1%E6%B2%92%E6%9C%89%E4%BB%8A%E5%A4%A9%E7%9A%84%E4%B8%AD%E5%9C%8B%EF%BC%81%E7%B4%85%E8%89%B2%E4%BE%9B%E6%87%89%E9%8F%88%E8%88%87%E5%8F%B0%E7%81%A3%E9%A2%A8%E9%9A%AA%E5%85%A8%E8%A7%A3%E6%9E%90%EF%BC%9A%E8%98%8B%E6%9E%9C%E5%A6%82%E4%BD%95%E8%A6%AA%E6%89%8B%E9%A4%8A%E5%A4%A7%E4%B8%AD%E5%9C%8B%E4%BE%9B%E6%87%89%E9%8F%88%EF%BC%9F%EF%BD%9C%E6%80%AA%E7%8D%B8%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8&description=%E3%80%8A%E8%98%8B%E6%9E%9C%E5%9C%A8%E4%B8%AD%E5%9C%8B%E3%80%8B%E8%A1%A8%E9%9D%A2%E4%B8%8A%E8%AB%87%E7%9A%84%E6%98%AF%E4%B8%80%E5%AE%B6%E7%BE%8E%E5%9C%8B%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%A6%82%E4%BD%95%E5%9C%A8%E4%B8%AD%E5%9C%8B%E6%88%90%E5%8A%9F%EF%BC%8C%E5%8F%88%E5%A6%82%E4%BD%95%E8%A2%AB%E4%B8%AD%E5%9C%8B%E9%AB%94%E5%88%B6%E5%8F%8D%E9%81%8E%E4%BE%86%E5%88%B6%E7%B4%84%EF%BC%8C%E4%BD%86%E7%9C%9F%E6%AD%A3%E8%A6%81%E5%9B%9E%E7%AD%94%E7%9A%84%EF%BC%8C%E5%85%B6%E5%AF%A6%E6%98%AF%E6%9B%B4%E5%A4%A7%E7%9A%84%E5%95%8F%E9%A1%8C%EF%BC%9A%E5%9C%A8%E4%B8%80%E5%80%8B%E6%8A%8A%E8%A3%BD%E9%80%A0%E8%83%BD%E5%8A%9B%E8%A6%96%E7%82%BA%E5%9C%8B%E5%AE%B6%E6%AC%8A%E5%8A%9B%E7%9A%84%E9%AB%94%E5%88%B6%E4%B8%8B%EF%BC%8C%E8%B7%A8%E5%9C%8B%E4%BC%81%E6%A5%AD%E6%98%AF%E5%90%A6%E9%82%84%E8%83%BD%E5%8F%AA%E7%94%A8%E6%95%88%E7%8E%87%E8%88%87%E5%B8%82%E5%A0%B4%E9%82%8F%E8%BC%AF%E4%BE%86%E8%A8%AD%E8%A8%88%E4%BE%9B%E6%87%89%E9%8F%88%EF%BC%9F%E8%98%8B%E6%9E%9C%E7%9A%84%E5%9B%B0%E5%A2%83%EF%BC%8C%E4%B8%A6%E4%B8%8D%E6%98%AF%E7%B6%93%E7%87%9F%E5%A4%B1%E8%AA%A4%EF%BC%8C%E8%80%8C%E6%98%AF%E4%B8%80%E7%A8%AE%E5%9C%A8%E5%9C%B0%E7%B7%A3%E6%94%BF%E6%B2%BB%E6%99%82%E4%BB%A3%E4%B8%8B%EF%BC%8C%E4%BC%81%E6%A5%AD%E6%A8%A1%E5%9E%8B%E8%88%87%E5%9C%8B%E5%AE%B6%E6%A8%A1%E5%9E%8B%E6%AD%A3%E9%9D%A2%E7%A2%B0%E6%92%9E%E7%9A%84%E7%B5%90%E6%9E%9C%E3%80%82%0A",
+      "tags": [
+        "科技公司",
+        "紅色供應鏈",
+        "3C",
+        "中國",
+        "風險"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "沒有蘋果-就沒有今天的中國-紅色供應鏈與台灣風險全解析-蘋果如何親手養大中國供應鏈",
+      "seriesHint": "Supply Chain Signal",
+      "relatedIds": [
+        "youtube-1-M_gFXwrytAQ",
+        "youtube-5-QeRZHwlcBbs",
+        "substack-4-aHR0cHM6Ly",
+        "youtube-2-aQneMzPfKE0",
+        "youtube-3-bYMEUr8NKSg",
+        "youtube-6-YbAkxI6f7ag"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Semiconductors, Supply Chains & National Competition",
+        "secondaryTopics": [
+          "AI & Model Wars",
+          "Big Tech & Platform Power"
+        ],
+        "companies": [
+          "Apple"
+        ],
+        "people": [],
+        "countries": [
+          "Taiwan",
+          "United States",
+          "China"
+        ],
+        "concepts": [
+          "Geopolitics"
+        ]
+      }
+    },
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "【造光者】全世界先進晶片，都卡在ASML？台積電2nm、AI晶片背後的真正霸主",
+      "summary": "對台灣科技產業有一定了解的人，絕對聽過 ASML 這間公司。它，是台積電最貴機台的設備商、是全球唯一能製造極紫外光（EUV）微影設備的公司，全世界 90% 的晶片製造仰賴它們家的機台，重達數百噸、需動用七架波音 747 運送；倘若停工，台積電、三星、Intel 的先進製程生產線將全面癱瘓。",
+      "url": "https://vocus.cc/article/69621662fd8978000184c482",
+      "publishedAt": "2026-02-06T11:00:20.455Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://resize-image.vocus.cc/resize?norotation=true&quality=80&url=https%3A%2F%2Fimages.vocus.cc%2F23e1e4ab-c4b2-4e67-9020-f94740953e87.jpg&width=1200&sign=7IPOFMXxHO9Ys7uddq70UvLEolIoWUVj85j_MPGXU-s",
+      "tags": [
+        "ASML",
+        "先進製程",
+        "3C",
+        "Intel",
+        "設備"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "造光者-全世界先進晶片-都卡在asml-台積電2nm-ai晶片背後的真正霸主",
+      "seriesHint": "Supply Chain Signal",
+      "relatedIds": [
+        "youtube-3-bYMEUr8NKSg",
+        "youtube-5-QeRZHwlcBbs",
+        "youtube-1-M_gFXwrytAQ",
+        "youtube-2-aQneMzPfKE0",
+        "youtube-6-YbAkxI6f7ag",
+        "substack-7-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Semiconductors, Supply Chains & National Competition",
+        "secondaryTopics": [
+          "AI & Model Wars",
+          "Business Models & Company Strategy"
+        ],
+        "companies": [
+          "TSMC",
+          "ASML",
+          "Samsung"
+        ],
+        "people": [],
+        "countries": [
+          "Taiwan"
+        ],
+        "concepts": []
+      }
+    },
+    {
+      "id": "vocus-aHR0cHM6Ly92",
+      "platform": "vocus",
+      "title": "【萬物藍圖】安謀（ARM）如何成為AI與半導體世界的「規則制定者」",
+      "summary": "本文解析安謀（ARM）如何透過指令集架構（ISA）與 IP 授權模式，成為 AI 與半導體世界的規則制定者，並從歷史、商業模式、蘋果合作、Intel 失誤、地緣政治與 RISC-V 挑戰，全面理解「萬物藍圖」背後的權力結構。",
+      "url": "https://vocus.cc/article/69590a51fd897800010ae538",
+      "publishedAt": "2026-01-30T11:00:12.244Z",
+      "author": "王政皓｜怪獸科技公司",
+      "thumbnail": "https://vocus.cc/api/createOgImage.png?type=article&width=1200&height=630&avatarUrl=https%3A%2F%2Fresize-image.vocus.cc%2Fresize%3Fcompression%3D6%26norotation%3Dtrue%26url%3Dhttps%253A%252F%252Fimages.vocus.cc%252F2c10c220-d250-4c00-956a-8f51cd0cd299.png%26width%3D300%26sign%3D7LlC4Lg5WgoFw43Mji5Oit6xOwiUvk19vLhKcLzwkqU&authorName=%E7%8E%8B%E6%94%BF%E7%9A%93%EF%BD%9C%E6%80%AA%E7%8D%B8%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8&publishFrom=%E6%80%AA%E7%8D%B8%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8%E2%9C%96%EF%B8%8F%E6%B2%99%E9%BE%8D&title=%E3%80%90%E8%90%AC%E7%89%A9%E8%97%8D%E5%9C%96%E3%80%91%E5%AE%89%E8%AC%80%EF%BC%88ARM%EF%BC%89%E5%A6%82%E4%BD%95%E6%88%90%E7%82%BAAI%E8%88%87%E5%8D%8A%E5%B0%8E%E9%AB%94%E4%B8%96%E7%95%8C%E7%9A%84%E3%80%8C%E8%A6%8F%E5%89%87%E5%88%B6%E5%AE%9A%E8%80%85%E3%80%8D%EF%BD%9C%E6%80%AA%E7%8D%B8%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8&description=%E6%9C%AC%E6%96%87%E8%A7%A3%E6%9E%90%E5%AE%89%E8%AC%80%EF%BC%88ARM%EF%BC%89%E5%A6%82%E4%BD%95%E9%80%8F%E9%81%8E%E6%8C%87%E4%BB%A4%E9%9B%86%E6%9E%B6%E6%A7%8B%EF%BC%88ISA%EF%BC%89%E8%88%87%20IP%20%E6%8E%88%E6%AC%8A%E6%A8%A1%E5%BC%8F%EF%BC%8C%E6%88%90%E7%82%BA%20AI%20%E8%88%87%E5%8D%8A%E5%B0%8E%E9%AB%94%E4%B8%96%E7%95%8C%E7%9A%84%E8%A6%8F%E5%89%87%E5%88%B6%E5%AE%9A%E8%80%85%EF%BC%8C%E4%B8%A6%E5%BE%9E%E6%AD%B7%E5%8F%B2%E3%80%81%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E3%80%81%E8%98%8B%E6%9E%9C%E5%90%88%E4%BD%9C%E3%80%81Intel%20%E5%A4%B1%E8%AA%A4%E3%80%81%E5%9C%B0%E7%B7%A3%E6%94%BF%E6%B2%BB%E8%88%87%20RISC-V%20%E6%8C%91%E6%88%B0%EF%BC%8C%E5%85%A8%E9%9D%A2%E7%90%86%E8%A7%A3%E3%80%8C%E8%90%AC%E7%89%A9%E8%97%8D%E5%9C%96%E3%80%8D%E8%83%8C%E5%BE%8C%E7%9A%84%E6%AC%8A%E5%8A%9B%E7%B5%90%E6%A7%8B%E3%80%82",
+      "tags": [
+        "3C",
+        "科技公司",
+        "安謀",
+        "半導體",
+        "Intel"
+      ],
+      "contentType": "article",
+      "sourceLabel": "Vocus",
+      "canonicalSlug": "萬物藍圖-安謀-arm-如何成為ai與半導體世界的-規則制定者",
+      "seriesHint": "Supply Chain Signal",
+      "relatedIds": [
+        "youtube-5-QeRZHwlcBbs",
+        "youtube-1-M_gFXwrytAQ",
+        "youtube-2-aQneMzPfKE0",
+        "youtube-3-bYMEUr8NKSg",
+        "youtube-6-YbAkxI6f7ag",
+        "substack-4-aHR0cHM6Ly"
+      ],
+      "taxonomy": {
+        "primaryTopic": "Semiconductors, Supply Chains & National Competition",
+        "secondaryTopics": [
+          "AI & Model Wars",
+          "Big Tech & Platform Power"
+        ],
+        "companies": [
+          "ARM",
+          "Apple"
+        ],
+        "people": [],
+        "countries": [],
+        "concepts": [
+          "Geopolitics"
+        ]
+      }
+    }
+  ]
+}

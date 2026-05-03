@@ -1,0 +1,124 @@
+{
+  "updatedAt": "2026-04-28T11:55:00+08:00",
+  "source": "knotes-local-login-sync-api",
+  "rawPayloadDir": "/Users/noricwang/Downloads/llm-knowledge-base-main/imports/knotes2-local/sync-api",
+  "markdownOutputDir": "/Users/noricwang/Downloads/llm-knowledge-base-main/imports/knotes2-complete-md-2026-04-28",
+  "desktopOutput": {
+    "attemptedDir": "/Users/noricwang/Desktop/knotes2-sync-md",
+    "status": "blocked",
+    "blocker": "Codex sandbox denied mkdir with EPERM. Run the export command locally to write to Desktop."
+  },
+  "counts": {
+    "rawBooks": 1242,
+    "rawClippings": 11721,
+    "rawNotes": 7197,
+    "activeBooks": 1189,
+    "activeClippings": 11565,
+    "activeNotes": 7095,
+    "activeLogicalBooks": 1188,
+    "mergedSameTitleAuthorGroups": 1,
+    "booksWithContent": 1159,
+    "booksWithoutContent": 29,
+    "exportedMarkdown": 1188,
+    "exportedWithContent": 1159,
+    "exportedWithoutContent": 29,
+    "duplicateTitleGroups": 2
+  },
+  "mergedDuplicates": [
+    {
+      "title": "原子技巧",
+      "author": "Adaira Landry MD , Resa E. Lewiss MD",
+      "mergedBookIds": [
+        "6773596a45bbc28ed89b518b",
+        "677358dc61c3b650e534d300"
+      ],
+      "fileName": "原子技巧.md",
+      "clippingCount": 2,
+      "noteCount": 0,
+      "safeToDeleteDuplicateRecord": true,
+      "reason": "Same title and same author; one record had no active content, so export merged both Book IDs into one Markdown file."
+    }
+  ],
+  "duplicates": [
+    {
+      "title": "沉思錄",
+      "safeToDelete": false,
+      "reason": "Same title but different authors and different clipping/note sets.",
+      "books": [
+        {
+          "id": "668924377a1ee583195b7031",
+          "author": "Marcus Aurelius",
+          "fileName": "沉思錄 - Marcus Aurelius.md",
+          "clippingCount": 7,
+          "noteCount": 1
+        },
+        {
+          "id": "662236ded1bae552dd82d60c",
+          "author": "Blaise Pascal",
+          "fileName": "沉思錄 - Blaise Pascal.md",
+          "clippingCount": 4,
+          "noteCount": 0
+        }
+      ]
+    },
+    {
+      "title": "策略思考",
+      "safeToDelete": false,
+      "reason": "Same title but different authors and different clipping/note sets.",
+      "books": [
+        {
+          "id": "66d7346df7eb93822ac86443",
+          "author": "Greg Githens",
+          "fileName": "策略思考 - Greg Githens.md",
+          "clippingCount": 5,
+          "noteCount": 3
+        },
+        {
+          "id": "672c586a3d15c5594fd74bf1",
+          "author": "御立尚資",
+          "fileName": "策略思考 - 御立尚資.md",
+          "clippingCount": 9,
+          "noteCount": 2
+        }
+      ]
+    }
+  ],
+  "spotChecks": {
+    "黑馬思維": {
+      "fileName": "黑馬思維.md",
+      "clippingCount": 16,
+      "noteCount": 16,
+      "status": "matches expected app-internal count"
+    }
+  },
+  "fitStatusBreakdown": {
+    "status": "unavailable",
+    "reason": "Knotes sync payload does not include previous Yinxiang fit-status fields."
+  },
+  "categoryBreakdown": {
+    "status": "unavailable",
+    "reason": "Knotes sync payload does not include previous Yinxiang category fields."
+  },
+  "latestImportedTitles": [
+    "當客戶說不",
+    "如何讓人聽你的",
+    "如何過你想要的生活？",
+    "如何改變一個人",
+    "認知破局",
+    "如何避免下一場大流行病",
+    "日本頂尖知識YouTuber資訊彙整術",
+    "人生沒有理所當然",
+    "人生算法",
+    "人生有限，你要玩出無限",
+    "人生路引",
+    "人文學科的逆襲",
+    "人生賽道，勇敢試也要勇敢放棄",
+    "人生成為",
+    "人慈",
+    "讓人一搜尋就找到你",
+    "人際的法則",
+    "讓人3秒窩心、10分鐘信賴的50個說話技巧",
+    "讓你一下筆就能變現",
+    "全球頂尖領袖親授的17堂課"
+  ]
+}

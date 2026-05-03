@@ -1,0 +1,6405 @@
+{
+  "65b78abc284192d8c1666bb4": {
+    "title": "好策略壞策略",
+    "author": "Richard P. Rumelt",
+    "attemptedAt": "2026-04-28T09:45:54.222Z"
+  },
+  "64cc89683725fd15293b3917": {
+    "title": "如何避免下一場大流行病",
+    "author": "Bill Gates",
+    "attemptedAt": "2026-04-28T09:46:09.450Z"
+  },
+  "65f93fc9be3ac55a68c26b35": {
+    "title": "如何避免氣候災難",
+    "author": "Bill Gates",
+    "attemptedAt": "2026-04-28T09:46:11.164Z"
+  },
+  "65cc246b2789d12277609d17": {
+    "title": "宇宙教我們的人生課",
+    "author": "Neil deGrasse Tyson",
+    "attemptedAt": "2026-04-28T09:46:18.861Z"
+  },
+  "67cdb0fad8f37f8447b672a2": {
+    "title": "安靜，就是力量",
+    "author": "Susan Cain",
+    "attemptedAt": "2026-04-28T09:46:21.298Z"
+  },
+  "65fe5237a5aae075598606e8": {
+    "title": "年輕，不打安全牌",
+    "author": "許峰源",
+    "attemptedAt": "2026-04-28T09:46:23.062Z"
+  },
+  "6687e84e4d05eb2084357a5f": {
+    "title": "成人世界生存邏輯",
+    "author": "武敬凱",
+    "attemptedAt": "2026-04-28T09:46:24.699Z"
+  },
+  "674d1cba1a74cf2bcba8b0e1": {
+    "title": "成功與運氣",
+    "author": "Michael J. Mauboussin",
+    "attemptedAt": "2026-04-28T09:46:30.990Z"
+  },
+  "6507c4c16f0bea0515dee061": {
+    "title": "成長勢能",
+    "author": "任康磊",
+    "attemptedAt": "2026-04-28T09:46:33.295Z"
+  },
+  "66dc3a9982186fecc36e66c1": {
+    "title": "成為企劃人",
+    "author": "李惠貞",
+    "attemptedAt": "2026-04-28T09:46:36.204Z"
+  },
+  "65dddf63d6de4d3486b3992a": {
+    "title": "有溫度的溝通課",
+    "author": "羅鈞鴻（小虎老師）",
+    "attemptedAt": "2026-04-28T09:46:51.734Z"
+  },
+  "64d43f57e79197398d640f76": {
+    "title": "10分鐘入禪休息法",
+    "author": "Owen O’kane",
+    "attemptedAt": "2026-04-28T10:02:48.399Z",
+    "candidates": 0
+  },
+  "61171c2e3a8a3f7d20a22636": {
+    "title": "10分鐘完成每件工作",
+    "author": "森川亮",
+    "attemptedAt": "2026-04-28T10:02:50.196Z",
+    "candidates": 0
+  },
+  "66542aa7fa1de75e02bb42fe": {
+    "title": "10倍成長思維",
+    "author": "Dan Sullivan, Dr. Benjamin Hardy",
+    "attemptedAt": "2026-04-28T10:02:51.398Z",
+    "candidates": 1
+  },
+  "685cedc02811e79a91596b6d": {
+    "title": "10倍速時代",
+    "author": "Andrew S. Grove",
+    "attemptedAt": "2026-04-28T10:02:52.601Z",
+    "candidates": 1
+  },
+  "61d55dade9c4caa3e82606d3": {
+    "title": "1小時做完1天工作，亞馬遜怎麼辦到的？",
+    "author": "佐藤將之",
+    "attemptedAt": "2026-04-28T10:02:54.861Z",
+    "candidates": 0
+  },
+  "662dfb25057da510d3f4d0c4": {
+    "title": "2028",
+    "author": "岡田 斗司夫",
+    "attemptedAt": "2026-04-28T10:02:56.063Z",
+    "candidates": 1
+  },
+  "62fddebb6e069c08468b962b": {
+    "title": "2030科技趨勢全解讀",
+    "author": "김지현",
+    "attemptedAt": "2026-04-28T10:02:57.640Z",
+    "candidates": 0
+  },
+  "64d752fed1de9a0bca852be9": {
+    "title": "2030轉職地圖",
+    "author": "Sandy Su（蘇盈如）",
+    "attemptedAt": "2026-04-28T10:03:00.006Z",
+    "candidates": 0
+  },
+  "6075261eab9f8e187d21a7bd": {
+    "title": "25歲存到100萬",
+    "author": "李勛",
+    "attemptedAt": "2026-04-28T10:03:02.417Z",
+    "candidates": 0
+  },
+  "669de8861c245948746c5073": {
+    "title": "30歲之後，才是你大腦的全盛期",
+    "author": "加藤俊德",
+    "attemptedAt": "2026-04-28T10:03:04.773Z",
+    "candidates": 0
+  },
+  "666017edef65527e361019f7": {
+    "title": "5000天後的世界",
+    "author": "Kevin Kelly, Kazumoto Ohno, Katsura Hattori",
+    "attemptedAt": "2026-04-28T10:03:06.446Z",
+    "candidates": 0
+  },
+  "65c736e64ad92a147d39277f": {
+    "title": "5個選擇",
+    "author": "Kory Kogon",
+    "attemptedAt": "2026-04-28T10:03:07.647Z",
+    "candidates": 1
+  },
+  "641a5c27aafa1357409b0e30": {
+    "title": "7大市場力量",
+    "author": "Hamilton Helmer",
+    "attemptedAt": "2026-04-28T10:03:08.848Z",
+    "candidates": 2
+  },
+  "6492ef6975757f6867de223f": {
+    "title": "一人公司",
+    "author": "Paul Jarvis",
+    "attemptedAt": "2026-04-28T10:03:11.262Z",
+    "candidates": 0
+  },
+  "652577ff94b10c51698a4ca0": {
+    "title": "一千零一個點子之後",
+    "author": "Marc Randolph",
+    "attemptedAt": "2026-04-28T10:03:12.464Z",
+    "candidates": 1
+  },
+  "66b0d7272dac42b2f503f6b0": {
+    "title": "一日一頁圖解生活科學",
+    "author": "千葉義和",
+    "attemptedAt": "2026-04-28T10:03:14.930Z",
+    "candidates": 0
+  },
+  "65147bf58e0c2fb012c72391": {
+    "title": "一本書看懂晶片產業",
+    "author": "謝志峰, 陳大明",
+    "attemptedAt": "2026-04-28T10:03:16.131Z",
+    "candidates": 1
+  },
+  "66a7a9c93fc235a4cbacf574": {
+    "title": "一本書讀懂科技趨勢關鍵詞",
+    "author": "金敏九",
+    "attemptedAt": "2026-04-28T10:03:17.780Z",
+    "candidates": 0
+  },
+  "68a2a10b537cefd11b4d975d": {
+    "title": "一言逆轉",
+    "author": "川上徹也",
+    "attemptedAt": "2026-04-28T10:03:20.289Z",
+    "candidates": 0
+  },
+  "68b551a1a9f66afead8bcdf5": {
+    "title": "一流自雇者的時間管理術",
+    "author": "Damon Zahariades",
+    "attemptedAt": "2026-04-28T10:03:22.541Z",
+    "candidates": 0
+  },
+  "66d733f7f7eb93822ac8643d": {
+    "title": "一流的人讀書，都在哪裡畫線？",
+    "author": "土井英司",
+    "attemptedAt": "2026-04-28T10:03:24.119Z",
+    "candidates": 0
+  },
+  "650c010d2a371c11c861fce6": {
+    "title": "一個人的獲利模式",
+    "author": "Tim Clark, Alexander Osterwalder, Yves Pigneur",
+    "attemptedAt": "2026-04-28T10:03:25.320Z",
+    "candidates": 1
+  },
+  "65cc23dc2789d12277609d0e": {
+    "title": "一週工作4小時",
+    "author": "Timothy Ferriss",
+    "attemptedAt": "2026-04-28T10:03:26.522Z",
+    "candidates": 2
+  },
+  "665c4fc0812b7f52bd2dec27": {
+    "title": "七堂簡單物理課",
+    "author": "Carlo Rovelli",
+    "attemptedAt": "2026-04-28T10:03:27.723Z",
+    "candidates": 1
+  },
+  "66a054199aff272e71393d32": {
+    "title": "了不起的我",
+    "author": "陳海賢",
+    "attemptedAt": "2026-04-28T10:03:29.414Z",
+    "candidates": 0
+  },
+  "66cee5211124e0e8910a3e2f": {
+    "title": "人文學科的逆襲",
+    "author": "George Anders",
+    "attemptedAt": "2026-04-28T10:03:31.712Z",
+    "candidates": 0
+  },
+  "6501d4683510b14db0bf44f5": {
+    "title": "人生不是單選題",
+    "author": "少女凱倫",
+    "attemptedAt": "2026-04-28T10:03:33.363Z",
+    "candidates": 0
+  },
+  "658bb17832b44908e3a94c14": {
+    "title": "人生有限，你要玩出無限",
+    "author": "歐陽立中",
+    "attemptedAt": "2026-04-28T10:03:34.995Z",
+    "candidates": 0
+  },
+  "686b63c7bc31d0b3dc2fb0ff": {
+    "title": "人生的五種財富",
+    "author": "Sahil Bloom",
+    "attemptedAt": "2026-04-28T10:03:36.195Z",
+    "candidates": 1
+  },
+  "65b350840afd8b41c6848f28": {
+    "title": "人生準備40%就先衝",
+    "author": "謝文憲",
+    "attemptedAt": "2026-04-28T10:03:37.397Z",
+    "candidates": 2
+  },
+  "671ded88e572a24aac7b548f": {
+    "title": "人生算法",
+    "author": "喻穎正",
+    "attemptedAt": "2026-04-28T10:03:38.598Z",
+    "candidates": 1
+  },
+  "68cba4aadef13fc16dada80f": {
+    "title": "人性中的良善天使",
+    "author": "Steven Arthur Pinker",
+    "attemptedAt": "2026-04-28T10:03:40.140Z",
+    "candidates": 0
+  },
+  "671b83df2fe0f360132ac790": {
+    "title": "人性煉金術",
+    "author": "Rory Sutherland",
+    "attemptedAt": "2026-04-28T10:03:41.684Z",
+    "candidates": 0
+  },
+  "63cf95410e85525db2dc2eda": {
+    "title": "人脈變現",
+    "author": "Richard Koch, Greg Lockwood",
+    "attemptedAt": "2026-04-28T10:03:42.885Z",
+    "candidates": 1
+  },
+  "66d7315ef7eb93822ac86424": {
+    "title": "人慈",
+    "author": "Rutger Bregman",
+    "attemptedAt": "2026-04-28T10:03:44.086Z",
+    "candidates": 2
+  },
+  "663afb9149e412d1657175cf": {
+    "title": "人際的法則",
+    "author": "Richard Templar",
+    "attemptedAt": "2026-04-28T10:03:45.286Z",
+    "candidates": 1
+  },
+  "65aa389a27c0775482c46f50": {
+    "title": "人類大命運",
+    "author": "Yuval Noah Harari",
+    "attemptedAt": "2026-04-28T10:03:46.487Z",
+    "candidates": 1
+  },
+  "63dd1dbfb9384c37b618d409": {
+    "title": "三年後，你的工作還在嗎？",
+    "author": "姚詩豪、張國洋",
+    "attemptedAt": "2026-04-28T10:03:47.689Z",
+    "candidates": 1
+  },
+  "65cce39991f4f08bacdfda9e": {
+    "title": "三個朋友的人生智慧大哉問",
+    "author": "Alexandre Jollien, Christophe André, Matthieu Ricard",
+    "attemptedAt": "2026-04-28T10:03:48.890Z",
+    "candidates": 1
+  },
+  "671b84d02fe0f360132ac798": {
+    "title": "上台的技術",
+    "author": "王永福",
+    "attemptedAt": "2026-04-28T10:03:51.133Z",
+    "candidates": 0
+  },
+  "65d8c7d0319ebec4ad4e7545": {
+    "title": "上游思維",
+    "author": "Dan Heath",
+    "attemptedAt": "2026-04-28T10:03:52.724Z",
+    "candidates": 0
+  },
+  "68182408eb413590f290e2fd": {
+    "title": "上線時間管理術",
+    "author": "Laura Mae Martin",
+    "attemptedAt": "2026-04-28T10:03:55.309Z",
+    "candidates": 0
+  },
+  "65059a5bcc3b4967bf2feee4": {
+    "title": "大人學破局思考",
+    "author": "姚詩豪, 張國洋",
+    "attemptedAt": "2026-04-28T10:03:56.510Z",
+    "candidates": 1
+  },
+  "67b32d3c3b4c2c0d63a18ea6": {
+    "title": "大人學做事做人",
+    "author": "張國洋, 姚詩豪",
+    "attemptedAt": "2026-04-28T10:03:57.711Z",
+    "candidates": 1
+  },
+  "63c20d55d202538d5f7430cd": {
+    "title": "大人學選擇",
+    "author": "張國洋, 姚詩豪",
+    "attemptedAt": "2026-04-28T10:03:58.912Z",
+    "candidates": 1
+  },
+  "67ae8e199c6fa22ca3a6edf3": {
+    "title": "大局觀",
+    "author": "何帆",
+    "attemptedAt": "2026-04-28T10:04:00.114Z",
+    "candidates": 1
+  },
+  "660d0156b78cd325199d287c": {
+    "title": "大師的小說強迫症",
+    "author": "John Gardner",
+    "attemptedAt": "2026-04-28T10:04:02.493Z",
+    "candidates": 0
+  },
+  "658d60f496cfd53b7e860955": {
+    "title": "大開眼界！超好讀人類科技史",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T10:04:03.694Z",
+    "candidates": 1
+  },
+  "670dddff3bcf7654d600f6d0": {
+    "title": "大腦喜歡這樣學．強效教學版",
+    "author": "Barbara Oakley",
+    "attemptedAt": "2026-04-28T10:04:04.895Z",
+    "candidates": 1
+  },
+  "68a2a055537cefd11b4d9754": {
+    "title": "大腦減壓的子彈筆記術",
+    "author": "電腦玩物站長(Esor)",
+    "attemptedAt": "2026-04-28T10:04:06.669Z",
+    "candidates": 0
+  },
+  "65d005dd2b02cc8043f07fca": {
+    "title": "小島經濟學",
+    "author": "Peter D. Schiff, Andrew J. Schiff",
+    "attemptedAt": "2026-04-28T10:04:08.406Z",
+    "candidates": 0
+  },
+  "64d7537dd1de9a0bca852beb": {
+    "title": "工作必須有錢有愛有意義！",
+    "author": "佐依Zoey",
+    "attemptedAt": "2026-04-28T10:04:09.607Z",
+    "candidates": 1
+  },
+  "664aaeba34f0e71365b02843": {
+    "title": "工作的法則",
+    "author": "Richard Templar",
+    "attemptedAt": "2026-04-28T10:04:11.593Z",
+    "candidates": 0
+  },
+  "65cc235c2789d12277609d09": {
+    "title": "工作美學",
+    "author": "江振誠",
+    "attemptedAt": "2026-04-28T10:04:13.181Z",
+    "candidates": 0
+  },
+  "62aabbb709beeff3d8d38ede": {
+    "title": "工作速度快的人，都是怎麼做事的？",
+    "author": "中谷彰宏",
+    "attemptedAt": "2026-04-28T10:04:15.447Z",
+    "candidates": 0
+  },
+  "65f13b81a365bf43ee14dd27": {
+    "title": "工作就是在打怪",
+    "author": "公關溫拿（Winner）",
+    "attemptedAt": "2026-04-28T10:04:17.873Z",
+    "candidates": 0
+  },
+  "664cc24c61f4e433a63add99": {
+    "title": "工程師的思考法則",
+    "author": "John Kuprenas",
+    "attemptedAt": "2026-04-28T10:04:19.074Z",
+    "candidates": 1
+  },
+  "682804689ebc5e3f6f158740": {
+    "title": "不上班咖啡館",
+    "author": "古典",
+    "attemptedAt": "2026-04-28T10:04:20.276Z",
+    "candidates": 1
+  },
+  "6603b227a5d6f136e3d44110": {
+    "title": "不必成為別人，只要當最好的自己",
+    "author": "Mike Bayer",
+    "attemptedAt": "2026-04-28T10:04:22.559Z",
+    "candidates": 0
+  },
+  "604db726e2337c1c304b2a31": {
+    "title": "不生病的人際關係",
+    "author": "自凝心平",
+    "attemptedAt": "2026-04-28T10:04:24.794Z",
+    "candidates": 0
+  },
+  "663d9b75a96dbb379e00a109": {
+    "title": "不乖勝出",
+    "author": "洪雪珍",
+    "attemptedAt": "2026-04-28T10:04:25.995Z",
+    "candidates": 1
+  },
+  "66b4e14f267ca908d7cb3b3b": {
+    "title": "不花錢讀名校MBA",
+    "author": "Josh Kaufman",
+    "attemptedAt": "2026-04-28T10:04:27.196Z",
+    "candidates": 1
+  },
+  "62879ed26df938b3a0a2ce26": {
+    "title": "不是我人脈廣，只是我對人好",
+    "author": "吳家德",
+    "attemptedAt": "2026-04-28T10:04:28.397Z",
+    "candidates": 3
+  },
+  "65c73653e2f9c24aa733c2a3": {
+    "title": "不當好人，把善良留給值得的人",
+    "author": "中川晶",
+    "attemptedAt": "2026-04-28T10:04:31.307Z",
+    "candidates": 0
+  },
+  "65c7870ca10416fc4ee0f80c": {
+    "title": "不對稱陷阱",
+    "author": "Nassim Nicholas Taleb",
+    "attemptedAt": "2026-04-28T10:04:32.509Z",
+    "candidates": 1
+  },
+  "62d75a6a5098674012b58d2d": {
+    "title": "不懂帶人，你就做到死又留不住人！",
+    "author": "石田淳",
+    "attemptedAt": "2026-04-28T10:04:34.189Z",
+    "candidates": 0
+  },
+  "662dfaf0057da510d3f4d0c1": {
+    "title": "不懂權謀的人，無法做大事",
+    "author": "Mark Powell, Jonathan Gifford",
+    "attemptedAt": "2026-04-28T10:04:35.390Z",
+    "candidates": 2
+  },
+  "604db816e2337c1c304b2a38": {
+    "title": "什麼才是經營最難的事？",
+    "author": "Ben Horowitz",
+    "attemptedAt": "2026-04-28T10:04:36.945Z",
+    "candidates": 0
+  },
+  "677ce2c31005f360c1c45a46": {
+    "title": "今天不會都是壞事",
+    "author": "Charles M. Schulz",
+    "attemptedAt": "2026-04-28T10:04:38.538Z",
+    "candidates": 0
+  },
+  "65b3a95c763dc8ed698f493f": {
+    "title": "元智慧",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T10:04:39.740Z",
+    "candidates": 1
+  },
+  "65c354afbbdde3eb17ac506b": {
+    "title": "內向又怎樣，不刷存在感也能成交！",
+    "author": "渡瀨謙",
+    "attemptedAt": "2026-04-28T10:04:42.014Z",
+    "candidates": 0
+  },
+  "66ed322efc08b30809aaf36e": {
+    "title": "內在獲勝",
+    "author": "Pippa Grange",
+    "attemptedAt": "2026-04-28T10:04:44.334Z",
+    "candidates": 0
+  },
+  "62c2479dcfc4c3600e3030de": {
+    "title": "內容感動行銷",
+    "author": "鄭緯筌（Vista Cheng）",
+    "attemptedAt": "2026-04-28T10:04:46.754Z",
+    "candidates": 0
+  },
+  "65cc229d2789d12277609d00": {
+    "title": "內容電力公司",
+    "author": "Joe Pulizzi",
+    "attemptedAt": "2026-04-28T10:04:47.956Z",
+    "candidates": 1
+  },
+  "658540b587600514ba01b5fb": {
+    "title": "公司賺錢有這麼難嗎",
+    "author": "John Warrillow",
+    "attemptedAt": "2026-04-28T10:04:49.157Z",
+    "candidates": 2
+  },
+  "66cdc512605166271d9ed1f6": {
+    "title": "反時間管理",
+    "author": "Richie Norton",
+    "attemptedAt": "2026-04-28T10:04:51.481Z",
+    "candidates": 0
+  },
+  "61fe228530927d5371865201": {
+    "title": "反脆弱",
+    "author": "Nassim Nicholas Taleb",
+    "attemptedAt": "2026-04-28T10:04:52.683Z",
+    "candidates": 2
+  },
+  "604db793e2337c1c304b2a34": {
+    "title": "反智",
+    "author": "David Robert Grimes",
+    "attemptedAt": "2026-04-28T10:04:54.238Z",
+    "candidates": 0
+  },
+  "6749b34c476d3d25abd0c251": {
+    "title": "天才密碼",
+    "author": "Daniel Coyle",
+    "attemptedAt": "2026-04-28T10:04:55.439Z",
+    "candidates": 1
+  },
+  "67da946e4535c71208104d02": {
+    "title": "天選．矽島",
+    "author": "黃欽勇",
+    "attemptedAt": "2026-04-28T10:04:57.162Z",
+    "candidates": 0
+  },
+  "6116895ad0045b18657e1263": {
+    "title": "少才是力量",
+    "author": "Leo Babauta",
+    "attemptedAt": "2026-04-28T10:04:58.363Z",
+    "candidates": 1
+  },
+  "65fd6b804152ca2b8f0bccd8": {
+    "title": "巴比倫致富聖經",
+    "author": "George Samuel Clason",
+    "attemptedAt": "2026-04-28T10:05:00.711Z",
+    "candidates": 0
+  },
+  "665c4f37812b7f52bd2dec21": {
+    "title": "巴菲特寫給股東的信",
+    "author": "Warren E. Buffett, Lawrence A. Cunningham",
+    "attemptedAt": "2026-04-28T10:05:01.912Z",
+    "candidates": 3
+  },
+  "66ed329dfc08b30809aaf371": {
+    "title": "引爆瘋潮",
+    "author": "Derek Thompson",
+    "attemptedAt": "2026-04-28T10:05:03.113Z",
+    "candidates": 1
+  },
+  "67153976290b1d8595fccada": {
+    "title": "引爆趨勢",
+    "author": "Malcolm Gladwell",
+    "attemptedAt": "2026-04-28T10:05:04.315Z",
+    "candidates": 1
+  },
+  "638ef3abec5c01343679e391": {
+    "title": "引爆趨勢8大巨頭未來策略",
+    "author": "田中道昭",
+    "attemptedAt": "2026-04-28T10:05:07.354Z",
+    "candidates": 0
+  },
+  "64ba166da6830e62ed8f5be5": {
+    "title": "心流",
+    "author": "Mihaly Csikszentmihalyi",
+    "attemptedAt": "2026-04-28T10:05:08.556Z",
+    "candidates": 4
+  },
+  "6565d98f9b763afd77f44cd0": {
+    "title": "心情舒暢到不可思議的斷捨離",
+    "author": "山下英子",
+    "attemptedAt": "2026-04-28T10:05:10.359Z",
+    "candidates": 0
+  },
+  "67a199f1aeed2e2760ad03a1": {
+    "title": "心富",
+    "author": "Manisha Thakor",
+    "attemptedAt": "2026-04-28T10:05:11.561Z",
+    "candidates": 1
+  },
+  "689b47d0dc017e1db3694ccd": {
+    "title": "心態致富",
+    "author": "Franklyn Hobbs",
+    "attemptedAt": "2026-04-28T10:05:13.941Z",
+    "candidates": 0
+  },
+  "67b5db8a3f0a5f1e6ecfdeee": {
+    "title": "文案力",
+    "author": "盧建彰Kurt Lu",
+    "attemptedAt": "2026-04-28T10:05:15.566Z",
+    "candidates": 0
+  },
+  "68a00b950814496a4f4b1fb1": {
+    "title": "文案的基本修養",
+    "author": "東東槍",
+    "attemptedAt": "2026-04-28T10:05:16.768Z",
+    "candidates": 1
+  },
+  "669481ac380397d982a2ee52": {
+    "title": "文章寫得又快又好，九宮格寫作術",
+    "author": "山口拓朗",
+    "attemptedAt": "2026-04-28T10:05:18.368Z",
+    "candidates": 0
+  },
+  "64c891701f9732383cad18f2": {
+    "title": "文藝少女的矽谷進擊",
+    "author": "王文珮Vanessa Wang",
+    "attemptedAt": "2026-04-28T10:05:19.569Z",
+    "candidates": 1
+  },
+  "65f6680d4a67eac360724997": {
+    "title": "月入23K無痛買房投資術",
+    "author": "Dr. Selena 楊倩琳",
+    "attemptedAt": "2026-04-28T10:05:21.316Z",
+    "candidates": 0
+  },
+  "686b4afec3482d039e38877b": {
+    "title": "比特幣投資金律",
+    "author": "黃文逸",
+    "attemptedAt": "2026-04-28T10:05:22.518Z",
+    "candidates": 1
+  },
+  "6669b282636f3b4b4abf5b2f": {
+    "title": "世界，沒你想的那麼糟",
+    "author": "Matt Ridley",
+    "attemptedAt": "2026-04-28T10:05:23.718Z",
+    "candidates": 1
+  },
+  "65ccdf6291f4f08bacdfda8a": {
+    "title": "世界一流菁英絕對達成的高效溝通術",
+    "author": "姜朝川",
+    "attemptedAt": "2026-04-28T10:05:24.920Z",
+    "candidates": 1
+  },
+  "6687e81e4d05eb2084357a5c": {
+    "title": "世界上有多少隻貓？",
+    "author": "Rob Eastaway",
+    "attemptedAt": "2026-04-28T10:05:26.121Z",
+    "candidates": 1
+  },
+  "68b55006a9f66afead8bcde7": {
+    "title": "世界不再是平的",
+    "author": "Peter Zeihan",
+    "attemptedAt": "2026-04-28T10:05:27.321Z",
+    "candidates": 1
+  },
+  "6669b2dc636f3b4b4abf5b32": {
+    "title": "世界是平的",
+    "author": "Thomas Friedman",
+    "attemptedAt": "2026-04-28T10:05:28.523Z",
+    "candidates": 5
+  },
+  "654af973b9974bfc3d9f5125": {
+    "title": "世界經濟未來在亞洲",
+    "author": "Jim Rogers",
+    "attemptedAt": "2026-04-28T10:05:31.761Z",
+    "candidates": 0
+  },
+  "666c3036b7994aa361b71462": {
+    "title": "主管就要懂管理",
+    "author": "Richard Templar",
+    "attemptedAt": "2026-04-28T10:05:32.962Z",
+    "candidates": 1
+  },
+  "6807657136ad10131aa40c4a": {
+    "title": "以太思維",
+    "author": "Vitalik Buterin",
+    "attemptedAt": "2026-04-28T10:05:34.164Z",
+    "candidates": 1
+  },
+  "606bd1477789f4239eb9617a": {
+    "title": "以少創多",
+    "author": "Andrew McAfee",
+    "attemptedAt": "2026-04-28T10:05:35.845Z",
+    "candidates": 0
+  },
+  "67b49a3668dbf64347942f5a": {
+    "title": "加密貨幣的真相",
+    "author": "曲建仲（曲博）",
+    "attemptedAt": "2026-04-28T10:05:37.047Z",
+    "candidates": 1
+  },
+  "664d80ecfd83fadc9b8923a1": {
+    "title": "卡內基教你跟誰都能做朋友",
+    "author": "Dale Carnegie",
+    "attemptedAt": "2026-04-28T10:05:38.249Z",
+    "candidates": 1
+  },
+  "6667bc1df3d5518d514362f5": {
+    "title": "卡內基溝通與人際關係",
+    "author": "Dale Carnegie",
+    "attemptedAt": "2026-04-28T10:05:39.449Z",
+    "candidates": 1
+  },
+  "68182462eb413590f290e300": {
+    "title": "只工作不上班的媽媽，都這樣賺錢",
+    "author": "凱若 Carol",
+    "attemptedAt": "2026-04-28T10:05:40.651Z",
+    "candidates": 1
+  },
+  "65cce14791f4f08bacdfda96": {
+    "title": "只要調換用詞順序，99%的人都會聽你的",
+    "author": "金子敦子",
+    "attemptedAt": "2026-04-28T10:05:41.852Z",
+    "candidates": 1
+  },
+  "65c7842aa10416fc4ee0f80a": {
+    "title": "可以柔軟，不代表你必須一再退讓",
+    "author": "Justin Bariso",
+    "attemptedAt": "2026-04-28T10:05:43.054Z",
+    "candidates": 1
+  },
+  "65c735d9e2f9c24aa733c29d": {
+    "title": "台積電為什麼神？",
+    "author": "王百祿",
+    "attemptedAt": "2026-04-28T10:05:44.256Z",
+    "candidates": 1
+  },
+  "687ef728864f3809455350a5": {
+    "title": "史上最強哲學入門（西方）",
+    "author": "飲茶",
+    "attemptedAt": "2026-04-28T10:05:45.457Z",
+    "candidates": 2
+  },
+  "687ef5ca864f38094553509c": {
+    "title": "史上最強哲學入門（東方）",
+    "author": "飲茶",
+    "attemptedAt": "2026-04-28T10:05:46.658Z",
+    "candidates": 1
+  },
+  "61d2c4081302c1f02fe53b01": {
+    "title": "史上極惡「心靈陷阱」的暗黑心機操控心理學",
+    "author": "樺旦純",
+    "attemptedAt": "2026-04-28T10:05:47.860Z",
+    "candidates": 1
+  },
+  "64f306a94639231206ec738e": {
+    "title": "史丹佛大學 最強身心鍛鍊術",
+    "author": "Tomoo Yamada",
+    "attemptedAt": "2026-04-28T10:05:51.159Z",
+    "candidates": 0
+  },
+  "671a78d787cffe570ef23475": {
+    "title": "右腦思考",
+    "author": "內田和成",
+    "attemptedAt": "2026-04-28T10:05:53.373Z",
+    "candidates": 0
+  },
+  "62dd271c2da8382c788042dd": {
+    "title": "四騎士主宰的未來",
+    "author": "Scott Galloway",
+    "attemptedAt": "2026-04-28T10:05:55.112Z",
+    "candidates": 0
+  },
+  "653b5d24ce889f201a54a0b7": {
+    "title": "外商公司都在用的49個邏輯思維",
+    "author": "速溶綜合研究所",
+    "attemptedAt": "2026-04-28T10:05:57.455Z",
+    "candidates": 0
+  },
+  "674a7b418dab1e580353283a": {
+    "title": "失控的同理心",
+    "author": "Paul Bloom",
+    "attemptedAt": "2026-04-28T10:05:58.657Z",
+    "candidates": 1
+  },
+  "60c0538f19503a07e419e69d": {
+    "title": "失控的自信",
+    "author": "Ryan Holiday",
+    "attemptedAt": "2026-04-28T10:05:59.858Z",
+    "candidates": 1
+  },
+  "650ed49a63888c8275674645": {
+    "title": "失業教我們的事",
+    "author": "洪雪珍",
+    "attemptedAt": "2026-04-28T10:06:01.059Z",
+    "candidates": 1
+  },
+  "65b78b76284192d8c1666bbb": {
+    "title": "巧借東風",
+    "author": "黃欽勇",
+    "attemptedAt": "2026-04-28T10:06:02.261Z",
+    "candidates": 1
+  },
+  "67496aaf60ba5912abb00db3": {
+    "title": "平面國",
+    "author": "Edwin Abbott Abbott",
+    "attemptedAt": "2026-04-28T10:06:03.462Z",
+    "candidates": 3
+  },
+  "63f192201fb56a82820f5f2a": {
+    "title": "必然",
+    "author": "Kevin Kelly",
+    "attemptedAt": "2026-04-28T10:06:04.664Z",
+    "candidates": 1
+  },
+  "64f68de32126082ca9bd980a": {
+    "title": "打不死的戰狼",
+    "author": "鄧為中",
+    "attemptedAt": "2026-04-28T10:06:07.010Z",
+    "candidates": 0
+  },
+  "64c62aba9bb88302137ad444": {
+    "title": "打動人心的巧妙說話技巧",
+    "author": "子陽",
+    "attemptedAt": "2026-04-28T10:06:08.689Z",
+    "candidates": 0
+  },
+  "67749e48aa27817c1edf9ed9": {
+    "title": "打造你要的人生",
+    "author": "Oprah Winfrey, Arthur C. Brooks",
+    "attemptedAt": "2026-04-28T10:06:09.890Z",
+    "candidates": 1
+  },
+  "6527882a0c2e5e384ab35f78": {
+    "title": "打造第二大腦",
+    "author": "Tiago Forte",
+    "attemptedAt": "2026-04-28T10:06:11.090Z",
+    "candidates": 1
+  },
+  "66b3460d445aca53fec90dc2": {
+    "title": "打造第二大腦實踐手冊",
+    "author": "Tiago Forte",
+    "attemptedAt": "2026-04-28T10:06:12.292Z",
+    "candidates": 2
+  },
+  "66d733caf7eb93822ac8643a": {
+    "title": "打造超人大腦",
+    "author": "Xdite 鄭伊廷",
+    "attemptedAt": "2026-04-28T10:06:14.021Z",
+    "candidates": 0
+  },
+  "60b31e662f2ac03c30a93916": {
+    "title": "打造戀愛腦",
+    "author": "黑川伊保子",
+    "attemptedAt": "2026-04-28T10:06:15.830Z",
+    "candidates": 0
+  },
+  "65c73622e2f9c24aa733c2a0": {
+    "title": "未來，工作，你？",
+    "author": "Rahaf Harfoush",
+    "attemptedAt": "2026-04-28T10:06:17.032Z",
+    "candidates": 1
+  },
+  "64f9b858c1d009916d63e64d": {
+    "title": "未來十年微趨勢",
+    "author": "Mark Penn, Meredith Fineman",
+    "attemptedAt": "2026-04-28T10:06:18.233Z",
+    "candidates": 1
+  },
+  "6667be03f3d5518d51436307": {
+    "title": "未來在等待的人才",
+    "author": "Daniel H. Pink",
+    "attemptedAt": "2026-04-28T10:06:19.435Z",
+    "candidates": 2
+  },
+  "68b55160a9f66afead8bcdf3": {
+    "title": "未來的賺錢方式",
+    "author": "坂口孝則",
+    "attemptedAt": "2026-04-28T10:06:21.692Z",
+    "candidates": 0
+  },
+  "63e5e16e5f8e439f6bfef7c3": {
+    "title": "未來科技的15道難題",
+    "author": "Brad Smith, Carol Ann Browne",
+    "attemptedAt": "2026-04-28T10:06:23.937Z",
+    "candidates": 0
+  },
+  "689da3cc6d2c42ffb09a5968": {
+    "title": "未來最需要的新人才",
+    "author": "Piotr Feliks Grzywacz",
+    "attemptedAt": "2026-04-28T10:06:26.181Z",
+    "candidates": 0
+  },
+  "64f854b0f875bd6698d3a132": {
+    "title": "未來履歷書",
+    "author": "高橋恭介, 田中道昭",
+    "attemptedAt": "2026-04-28T10:06:28.420Z",
+    "candidates": 0
+  },
+  "67a4bd478ae64795f34bfbbb": {
+    "title": "正面迎擊人生大魔王",
+    "author": "黃昭瑛",
+    "attemptedAt": "2026-04-28T10:06:29.621Z",
+    "candidates": 2
+  },
+  "604dbbb783b3140754f2de6a": {
+    "title": "正義",
+    "author": "Michael J. Sandel",
+    "attemptedAt": "2026-04-28T10:06:30.823Z",
+    "candidates": 2
+  },
+  "657fac6c7edef605b9055c44": {
+    "title": "生存的12條法則",
+    "author": "Jordan B. Peterson",
+    "attemptedAt": "2026-04-28T10:06:32.024Z",
+    "candidates": 1
+  },
+  "67e4031468873831d4ec54e6": {
+    "title": "生命中最大的寶藏就是你自己",
+    "author": "曾寶儀",
+    "attemptedAt": "2026-04-28T10:06:33.226Z",
+    "candidates": 2
+  },
+  "65fe643545aa7b1f24ff1596": {
+    "title": "生命之書",
+    "author": "J. Krishnamurti",
+    "attemptedAt": "2026-04-28T10:06:35.935Z",
+    "candidates": 0
+  },
+  "68b552ada9f66afead8bce04": {
+    "title": "生命之鑰",
+    "author": "Sir Paul Nurse",
+    "attemptedAt": "2026-04-28T10:06:37.556Z",
+    "candidates": 0
+  },
+  "66496e53b96c09f92c6e5887": {
+    "title": "生活就是要快樂",
+    "author": "Richard Templar",
+    "attemptedAt": "2026-04-28T10:06:39.813Z",
+    "candidates": 0
+  },
+  "663afdc249e412d1657175da": {
+    "title": "生時間",
+    "author": "Jake Knapp, John Zeratsky",
+    "attemptedAt": "2026-04-28T10:06:41.014Z",
+    "candidates": 1
+  },
+  "62149656772bef001b16453d": {
+    "title": "生理時鐘決定一切！",
+    "author": "Michael Breus",
+    "attemptedAt": "2026-04-28T10:06:42.214Z",
+    "candidates": 1
+  },
+  "6661c7965edabb5ea9d29a53": {
+    "title": "用你的不平等優勢創業",
+    "author": "Ash Ali, Hasan Kubba",
+    "attemptedAt": "2026-04-28T10:06:43.416Z",
+    "candidates": 1
+  },
+  "6667bcaef3d5518d514362fa": {
+    "title": "任何人都會有的思考盲點",
+    "author": "David McRaney",
+    "attemptedAt": "2026-04-28T10:06:44.617Z",
+    "candidates": 1
+  },
+  "67e4de1ff1f701782b2e3d68": {
+    "title": "先降噪，再聚焦",
+    "author": "洪瀞",
+    "attemptedAt": "2026-04-28T10:06:45.819Z",
+    "candidates": 1
+  },
+  "6517cc6a25b95d1b3756ae54": {
+    "title": "先問，為什麼？",
+    "author": "Simon Sinek",
+    "attemptedAt": "2026-04-28T10:06:47.020Z",
+    "candidates": 1
+  },
+  "608f551233ba680e13dd8053": {
+    "title": "全球800CEO必備的應變智商",
+    "author": "Tiffani Bova",
+    "attemptedAt": "2026-04-28T10:06:49.376Z",
+    "candidates": 0
+  },
+  "64d22e91b632850b2ccc9687": {
+    "title": "全球科技八巨頭GAFA ╳ BATH",
+    "author": "田中道昭",
+    "attemptedAt": "2026-04-28T10:06:51.643Z",
+    "candidates": 0
+  },
+  "658fbda6adf4f22dfa680d68": {
+    "title": "全球科技大歷史",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T10:06:52.844Z",
+    "candidates": 1
+  },
+  "64be3a118a725c0c93f5d0b7": {
+    "title": "全球商學院必修決策思維術",
+    "author": "Mikael Krogerus, Roman Tschäppeler",
+    "attemptedAt": "2026-04-28T10:06:54.045Z",
+    "candidates": 1
+  },
+  "61ca7f80b0f98ed9baf69b12": {
+    "title": "全球頂尖領袖親授的17堂課",
+    "author": "朱楚文",
+    "attemptedAt": "2026-04-28T10:06:55.246Z",
+    "candidates": 1
+  },
+  "65fe64b045aa7b1f24ff1599": {
+    "title": "全然的自由",
+    "author": "Jiddu Krishnamurti",
+    "attemptedAt": "2026-04-28T10:06:57.581Z",
+    "candidates": 0
+  },
+  "67374d291f358be80de29299": {
+    "title": "共感簡報",
+    "author": "三輪開人",
+    "attemptedAt": "2026-04-28T10:06:59.842Z",
+    "candidates": 0
+  },
+  "64e03af16a0b14364911448b": {
+    "title": "再忙也不會出錯的完美工作執行力",
+    "author": "鳥原隆志",
+    "attemptedAt": "2026-04-28T10:07:01.413Z",
+    "candidates": 0
+  },
+  "6669b319636f3b4b4abf5b35": {
+    "title": "合作的競化",
+    "author": "Robert Axelrod",
+    "attemptedAt": "2026-04-28T10:07:02.615Z",
+    "candidates": 1
+  },
+  "64ccfc88eb14e62bcd7481ad": {
+    "title": "向世界投履歷",
+    "author": "李欣澄",
+    "attemptedAt": "2026-04-28T10:07:03.817Z",
+    "candidates": 1
+  },
+  "66deda6bb282f2c26cbfca4c": {
+    "title": "向矽谷學敏捷創新",
+    "author": "Behnam Tabrizi",
+    "attemptedAt": "2026-04-28T10:07:05.018Z",
+    "candidates": 1
+  },
+  "65e67bb5e5d4504b9e057a29": {
+    "title": "在一起孤獨",
+    "author": "Sherry Turkle",
+    "attemptedAt": "2026-04-28T10:07:06.219Z",
+    "candidates": 1
+  },
+  "66dc3a0382186fecc36e66b9": {
+    "title": "多元獲利模式大全",
+    "author": "川上昌直",
+    "attemptedAt": "2026-04-28T10:07:08.665Z",
+    "candidates": 0
+  },
+  "65cc25322789d12277609d23": {
+    "title": "多巴胺國度",
+    "author": "Dr. Anna Lembke",
+    "attemptedAt": "2026-04-28T10:07:09.866Z",
+    "candidates": 2
+  },
+  "6285d56ec629d54ef406be68": {
+    "title": "好主管一定要學會責罵的技術",
+    "author": "嶋田有孝",
+    "attemptedAt": "2026-04-28T10:07:11.565Z",
+    "candidates": 0
+  },
+  "673601034f111444e3100397": {
+    "title": "好主管不必是全才",
+    "author": "Wanda T. Wallace",
+    "attemptedAt": "2026-04-28T10:07:12.766Z",
+    "candidates": 1
+  },
+  "65cce2a391f4f08bacdfda9b": {
+    "title": "好好說話",
+    "author": "馬東出品",
+    "attemptedAt": "2026-04-28T10:07:14.404Z",
+    "candidates": 0
+  },
+  "65890e52d25efe074500da49": {
+    "title": "好策略的關鍵",
+    "author": "Richard P. Rumelt",
+    "attemptedAt": "2026-04-28T10:07:16.945Z",
+    "candidates": 0
+  },
+  "62c242363013c50fb868f67a": {
+    "title": "好懂秒懂的財務思維課",
+    "author": "郝旭烈",
+    "attemptedAt": "2026-04-28T10:07:19.313Z",
+    "candidates": 0
+  },
+  "65fc17ce026f3100d3b4a942": {
+    "title": "好懂秒懂的商業獲利思維課",
+    "author": "郝旭烈",
+    "attemptedAt": "2026-04-28T10:07:20.514Z",
+    "candidates": 1
+  },
+  "65b09f4c7fe855e29a42b2e0": {
+    "title": "好關係是麻煩出來的",
+    "author": "格子珊",
+    "attemptedAt": "2026-04-28T10:07:21.716Z",
+    "candidates": 1
+  },
+  "64b50aa9266493aecddb6362": {
+    "title": "如何改變一個人",
+    "author": "Jonah Berger",
+    "attemptedAt": "2026-04-28T10:07:22.917Z",
+    "candidates": 1
+  },
+  "63b6f7e5b9f4b8fb6a049595": {
+    "title": "如何過你想要的生活？",
+    "author": "Stewart D. Friedman",
+    "attemptedAt": "2026-04-28T10:07:24.118Z",
+    "candidates": 1
+  },
+  "661e2e5d0074a7f957b2ecf7": {
+    "title": "如何閱讀一本書",
+    "author": "Mortimer J. Adler, Charles Van Doren",
+    "attemptedAt": "2026-04-28T10:07:25.320Z",
+    "candidates": 2
+  },
+  "65cc24062789d12277609d11": {
+    "title": "如何讓人改變想法",
+    "author": "David McRaney",
+    "attemptedAt": "2026-04-28T10:07:26.520Z",
+    "candidates": 1
+  },
+  "65967cb54834061f2c147170": {
+    "title": "如何讓人聽你的",
+    "author": "Jonah Berger",
+    "attemptedAt": "2026-04-28T10:07:28.676Z",
+    "candidates": 0
+  },
+  "67483ad760a0ed7054dd37e3": {
+    "title": "宇宙必修課",
+    "author": "Neil deGrasse Tyson",
+    "attemptedAt": "2026-04-28T10:07:30.278Z",
+    "candidates": 0
+  },
+  "674a7b868dab1e580353283c": {
+    "title": "成大事者不糾結",
+    "author": "羅振宇",
+    "attemptedAt": "2026-04-28T10:07:31.480Z",
+    "candidates": 1
+  },
+  "63e883ac054eae156fd8a21c": {
+    "title": "成功竟然有公式",
+    "author": "Albert-László Barabási",
+    "attemptedAt": "2026-04-28T10:07:33.107Z",
+    "candidates": 0
+  },
+  "64145776e952b2adffb7c11e": {
+    "title": "成為自己的執行長",
+    "author": "詹文明",
+    "attemptedAt": "2026-04-28T10:07:35.488Z",
+    "candidates": 0
+  },
+  "62de593cbb884f850c2373e0": {
+    "title": "成為臉書",
+    "author": "Mike Hoefflinger",
+    "attemptedAt": "2026-04-28T10:07:36.690Z",
+    "candidates": 1
+  },
+  "650599e0cc3b4967bf2feee1": {
+    "title": "成就未來的你",
+    "author": "何則文",
+    "attemptedAt": "2026-04-28T10:07:38.379Z",
+    "candidates": 0
+  },
+  "664eb52a74ede3ddf606cfab": {
+    "title": "成熟大人該有的生活方式",
+    "author": "Richard Templar",
+    "attemptedAt": "2026-04-28T10:07:40.733Z",
+    "candidates": 0
+  },
+  "6575f044851ed127669e3010": {
+    "title": "曲棍球桿效應",
+    "author": "Martin Hirt, Sven Smit, Chris Bradley",
+    "attemptedAt": "2026-04-28T10:07:41.934Z",
+    "candidates": 1
+  },
+  "6783414e3c1c085cc25c3c7e": {
+    "title": "有限與無限的遊戲",
+    "author": "James P. Carse",
+    "attemptedAt": "2026-04-28T10:07:43.136Z",
+    "candidates": 2
+  },
+  "60eea5f050b70f8669b5c885": {
+    "title": "有效到令人中毒的心理學",
+    "author": "神岡真司",
+    "attemptedAt": "2026-04-28T10:07:45.452Z",
+    "candidates": 0
+  },
+  "6736280a7be4744785a13b77": {
+    "title": "有錢人的習慣和你不一樣",
+    "author": "Keith Cameron Smith",
+    "attemptedAt": "2026-04-28T10:07:50.873Z",
+    "candidates": 0
+  },
+  "62c574d20f20f63bf7649002": {
+    "title": "有錢人都在用的人生時薪思考",
+    "author": "田路和也",
+    "attemptedAt": "2026-04-28T10:07:53.728Z",
+    "candidates": 0
+  },
+  "62e661629cfb95846fc503ae": {
+    "title": "有錢人想的和你不一樣",
+    "author": "T. Harv Eker",
+    "attemptedAt": "2026-04-28T10:07:55.449Z",
+    "candidates": 1
+  },
+  "65e6dcaa7ccb9cc4388f1ffc": {
+    "title": "灰犀牛",
+    "author": "Michele Wucker",
+    "attemptedAt": "2026-04-28T10:07:57.840Z",
+    "candidates": 4
+  },
+  "60801c44b12f493c7ba63c80": {
+    "title": "灰階思考",
+    "author": "謝孟恭",
+    "attemptedAt": "2026-04-28T10:07:59.494Z",
+    "candidates": 1
+  },
+  "6618ab0d97b4ebae012deb25": {
+    "title": "百年企業策略轉折點",
+    "author": "蔡鴻青",
+    "attemptedAt": "2026-04-28T10:08:01.806Z",
+    "candidates": 1
+  },
+  "648fdfe73e32a8a47c114e0d": {
+    "title": "百萬粉絲經營法則",
+    "author": "Brendan Kane",
+    "attemptedAt": "2026-04-28T10:08:03.908Z",
+    "candidates": 1
+  },
+  "681823bceb413590f290e2fa": {
+    "title": "百萬職業講師的商業策略",
+    "author": "孫治華",
+    "attemptedAt": "2026-04-28T10:08:05.585Z",
+    "candidates": 2
+  },
+  "67d9a3ea7ad017481bc60d75": {
+    "title": "老闆把你當心腹，部屬一路跟隨的「主管假面思維」",
+    "author": "安藤廣大",
+    "attemptedAt": "2026-04-28T10:08:07.999Z",
+    "candidates": 1
+  },
+  "63ef6dc75b9c86f44cd0334b": {
+    "title": "臣服實驗",
+    "author": "Michael A. Singer",
+    "attemptedAt": "2026-04-28T10:08:09.646Z",
+    "candidates": 2
+  },
+  "682099161bf8f949026f700d": {
+    "title": "自己的力學",
+    "author": "洪瀞",
+    "attemptedAt": "2026-04-28T10:08:11.988Z",
+    "candidates": 1
+  },
+  "68182282eb413590f290e2f4": {
+    "title": "自宅創業聖經",
+    "author": "佐藤傳",
+    "attemptedAt": "2026-04-28T10:08:14.288Z",
+    "candidates": 0
+  },
+  "64d49deafb0c1b477c490c63": {
+    "title": "自我時代優勢練習",
+    "author": "帥健翔",
+    "attemptedAt": "2026-04-28T10:08:15.859Z",
+    "candidates": 0
+  },
+  "686b4a6cc3482d039e388778": {
+    "title": "自私的基因",
+    "author": "Richard Dawkins",
+    "attemptedAt": "2026-04-28T10:08:18.203Z",
+    "candidates": 2
+  },
+  "66d266b666c1892d684d09de": {
+    "title": "自律學習力",
+    "author": "陳怡嘉",
+    "attemptedAt": "2026-04-28T10:08:20.580Z",
+    "candidates": 1
+  },
+  "68cce378a9efbb1b8203f202": {
+    "title": "自媒體行銷",
+    "author": "Gary Vaynerchuk",
+    "attemptedAt": "2026-04-28T10:08:22.919Z",
+    "candidates": 2
+  },
+  "685605c898c0080d7417c51e": {
+    "title": "自媒體斜槓一年，我多存了250萬",
+    "author": "亨利溫",
+    "attemptedAt": "2026-04-28T10:08:25.316Z",
+    "candidates": 2
+  },
+  "679a204c7c424f63dc26d53b": {
+    "title": "至死不渝的高速閱讀法",
+    "author": "上岡正明",
+    "attemptedAt": "2026-04-28T10:08:27.077Z",
+    "candidates": 1
+  },
+  "6603b372a5d6f136e3d44115": {
+    "title": "艾蜜莉會計師的10堂創業必修課",
+    "author": "鄭惠方",
+    "attemptedAt": "2026-04-28T10:08:28.966Z",
+    "candidates": 1
+  },
+  "67496b3b60ba5912abb00db6": {
+    "title": "行為投資金律",
+    "author": "Dr. Daniel Crosby",
+    "attemptedAt": "2026-04-28T10:08:30.827Z",
+    "candidates": 0
+  },
+  "66da9ee8e2b45e2dd6d5a921": {
+    "title": "行銷前必修的購物心理學",
+    "author": "Phil Barde",
+    "attemptedAt": "2026-04-28T10:08:33.233Z",
+    "candidates": 1
+  },
+  "675930f2e35746d262f36b9d": {
+    "title": "串流音樂為何能精準推薦「你可能喜歡」",
+    "author": "Glenn McDonald",
+    "attemptedAt": "2026-04-28T10:08:35.656Z",
+    "candidates": 1
+  },
+  "6568a07e283ffc053c584467": {
+    "title": "低風險創業",
+    "author": "樊登",
+    "attemptedAt": "2026-04-28T10:08:38.039Z",
+    "candidates": 1
+  },
+  "65c354efbbdde3eb17ac506e": {
+    "title": "低潮不會死",
+    "author": "Laura Moreno",
+    "attemptedAt": "2026-04-28T10:08:40.313Z",
+    "candidates": 0
+  },
+  "65cce07791f4f08bacdfda90": {
+    "title": "低調創業",
+    "author": "田中祐一",
+    "attemptedAt": "2026-04-28T10:08:42.624Z",
+    "candidates": 0
+  },
+  "66e6a889aa767df76cad1164": {
+    "title": "佛畏系統",
+    "author": "萬維鋼",
+    "attemptedAt": "2026-04-28T10:08:44.311Z",
+    "candidates": 2
+  },
+  "66d7312df7eb93822ac86421": {
+    "title": "作家生存攻略",
+    "author": "朱宥勳",
+    "attemptedAt": "2026-04-28T10:08:46.641Z",
+    "candidates": 1
+  },
+  "666c30edb7994aa361b7146b": {
+    "title": "你也可以成為股市天才",
+    "author": "Joel Greenblatt",
+    "attemptedAt": "2026-04-28T10:08:50.003Z",
+    "candidates": 1
+  },
+  "6704813dbc5c3f111f44a88d": {
+    "title": "你不必走得快，但一定要走得遠",
+    "author": "丁菱娟",
+    "attemptedAt": "2026-04-28T10:08:52.461Z",
+    "candidates": 2
+  },
+  "65f11d189d70ac237eb3eeb3": {
+    "title": "你不是在當主管，你在當你自己",
+    "author": "Patrick Lencioni",
+    "attemptedAt": "2026-04-28T10:08:54.849Z",
+    "candidates": 2
+  },
+  "67374d6a1f358be80de2929c": {
+    "title": "你不是懶，而是能量低",
+    "author": "林揚程",
+    "attemptedAt": "2026-04-28T10:08:57.178Z",
+    "candidates": 2
+  },
+  "65b1ba7cfaf6de0a2b9f8b7b": {
+    "title": "你不爽為什麼不明說？",
+    "author": "Andrea Brandt",
+    "attemptedAt": "2026-04-28T10:08:58.884Z",
+    "candidates": 3
+  },
+  "678f14859686183da81a1a14": {
+    "title": "你可以不只是上班族",
+    "author": "Chris Guillebeau",
+    "attemptedAt": "2026-04-28T10:09:02.217Z",
+    "candidates": 0
+  },
+  "66d734e4f7eb93822ac86449": {
+    "title": "你可以自私自利，同時當個好人",
+    "author": "Russ Roberts",
+    "attemptedAt": "2026-04-28T10:09:03.877Z",
+    "candidates": 0
+  },
+  "671df3dc7bb9af955d1de5e8": {
+    "title": "你可以沒實力，但要懂戰略",
+    "author": "羅振宇",
+    "attemptedAt": "2026-04-28T10:09:05.668Z",
+    "candidates": 1
+  },
+  "664cc1c361f4e433a63add96": {
+    "title": "你有選擇，悲劇不會真實上演",
+    "author": "Tamar E. Chansky",
+    "attemptedAt": "2026-04-28T10:09:07.591Z",
+    "candidates": 0
+  },
+  "674e529e223739511e4ddecb": {
+    "title": "你快樂，所以你成功",
+    "author": "Emma Seppala",
+    "attemptedAt": "2026-04-28T10:09:09.525Z",
+    "candidates": 1
+  },
+  "66212415ee3c8147961fda67": {
+    "title": "你沒問題，只欠缺找到自己強項",
+    "author": "中村泰彥",
+    "attemptedAt": "2026-04-28T10:09:11.761Z",
+    "candidates": 0
+  },
+  "6795a3deafbc5ec4101bac59": {
+    "title": "你的人生難關，三國都發生過！",
+    "author": "說書人柳豫",
+    "attemptedAt": "2026-04-28T10:09:13.818Z",
+    "candidates": 1
+  },
+  "60c0d3936f1ea21225607ae4": {
+    "title": "你的努力要配得上你的野心",
+    "author": "李尚龍",
+    "attemptedAt": "2026-04-28T10:09:16.750Z",
+    "candidates": 1
+  },
+  "65e42e6b6fa723974cf6b062": {
+    "title": "你的座標有多大，見識就有多高",
+    "author": "羅振宇",
+    "attemptedAt": "2026-04-28T10:09:18.528Z",
+    "candidates": 1
+  },
+  "65cce18791f4f08bacdfda98": {
+    "title": "你的強大，就是你的自由",
+    "author": "洪雪珍",
+    "attemptedAt": "2026-04-28T10:09:20.389Z",
+    "candidates": 1
+  },
+  "613707c044ea0f005d6b7b05": {
+    "title": "你的善良必須有點鋒芒",
+    "author": "慕顏歌",
+    "attemptedAt": "2026-04-28T10:09:22.068Z",
+    "candidates": 2
+  },
+  "63a808b0ef681afd487a28a9": {
+    "title": "你的溝通必須更有心機",
+    "author": "陳雪如",
+    "attemptedAt": "2026-04-28T10:09:24.019Z",
+    "candidates": 1
+  },
+  "65ceb76b64129150c07ba018": {
+    "title": "你的團隊需要一個會說故事的人",
+    "author": "Annette Simmons",
+    "attemptedAt": "2026-04-28T10:09:26.333Z",
+    "candidates": 1
+  },
+  "6668328a737c58b0ab9de0cc": {
+    "title": "你的夢想可能有點風險",
+    "author": "六指淵（陸子淵）",
+    "attemptedAt": "2026-04-28T10:09:28.211Z",
+    "candidates": 2
+  },
+  "60c0d4336f1ea21225607aeb": {
+    "title": "你的點子需要牙籤",
+    "author": "Dave Trott",
+    "attemptedAt": "2026-04-28T10:09:30.448Z",
+    "candidates": 0
+  },
+  "66b616d2b5a84b0a82d0c98c": {
+    "title": "你知道的太多了",
+    "author": "施宇宸",
+    "attemptedAt": "2026-04-28T10:09:32.061Z",
+    "candidates": 1
+  },
+  "650bdd32e76c3cda37ced93c": {
+    "title": "你怎麼賺科技業的錢",
+    "author": "曲建仲, 葉芷娟",
+    "attemptedAt": "2026-04-28T10:09:35.026Z",
+    "candidates": 1
+  },
+  "670688798ec22b862eb76eb2": {
+    "title": "你怎樣過一天，就怎樣過一生",
+    "author": "梁爽",
+    "attemptedAt": "2026-04-28T10:09:36.790Z",
+    "candidates": 2
+  },
+  "60bd7f5de9c202031fffbce9": {
+    "title": "你是你，笨蛋是笨蛋",
+    "author": "西村博之",
+    "attemptedAt": "2026-04-28T10:09:38.313Z",
+    "candidates": 0
+  },
+  "64d752c8d1de9a0bca852be7": {
+    "title": "你是誰，比你做什麼更重要",
+    "author": "Charles Handy",
+    "attemptedAt": "2026-04-28T10:09:40.011Z",
+    "candidates": 0
+  },
+  "6118d0d11beb6964879dbb49": {
+    "title": "你要如何衡量你的人生？",
+    "author": "Clayton Christensen/ James Allworth/ Karen Dillon",
+    "attemptedAt": "2026-04-28T10:09:42.371Z",
+    "candidates": 2
+  },
+  "671debf7e572a24aac7b548c": {
+    "title": "你要當刺蝟，還是狐狸？",
+    "author": "羅振宇",
+    "attemptedAt": "2026-04-28T10:09:44.017Z",
+    "candidates": 1
+  },
+  "669b4322dc238fc701721146": {
+    "title": "你值得更好的夢想",
+    "author": "思葒（S編）",
+    "attemptedAt": "2026-04-28T10:09:47.613Z",
+    "candidates": 1
+  },
+  "65c7828ca10416fc4ee0f801": {
+    "title": "你拿什麼定義自己？",
+    "author": "Charles Handy",
+    "attemptedAt": "2026-04-28T10:09:53.132Z",
+    "candidates": 1
+  },
+  "684fd43b2d0f8e1020656b40": {
+    "title": "你就是困住自己的那座山",
+    "author": "Brianna Wiest",
+    "attemptedAt": "2026-04-28T10:09:55.479Z",
+    "candidates": 1
+  },
+  "67b005d03c1a2ec7ff50e0d9": {
+    "title": "你該信任誰",
+    "author": "Robin Dreeke, Cameron Stauth",
+    "attemptedAt": "2026-04-28T10:09:57.708Z",
+    "candidates": 0
+  },
+  "65cce0d391f4f08bacdfda93": {
+    "title": "你過的，是誰的人生？",
+    "author": "蘇絢慧",
+    "attemptedAt": "2026-04-28T10:09:59.359Z",
+    "candidates": 1
+  },
+  "6843ee45c3dc895b71b25a9c": {
+    "title": "你願意，人生就會值得",
+    "author": "蔡康永",
+    "attemptedAt": "2026-04-28T10:10:01.774Z",
+    "candidates": 3
+  },
+  "65028176630c92587620c853": {
+    "title": "冷知識背後的熱思考",
+    "author": "啾啾鞋",
+    "attemptedAt": "2026-04-28T10:10:03.408Z",
+    "candidates": 1
+  },
+  "688cbea358e4da4d67ab014f": {
+    "title": "判斷的基本",
+    "author": "鳥原隆志",
+    "attemptedAt": "2026-04-28T10:10:04.977Z",
+    "candidates": 0
+  },
+  "671df3fb7bb9af955d1de5ea": {
+    "title": "別人迷茫的時候，你前進！",
+    "author": "羅振宇",
+    "attemptedAt": "2026-04-28T10:10:07.388Z",
+    "candidates": 1
+  },
+  "679a1fa57c424f63dc26d538": {
+    "title": "別生氣，這就是人性！你非懂不可的54個心理學法則",
+    "author": "馮國濤",
+    "attemptedAt": "2026-04-28T10:10:09.871Z",
+    "candidates": 1
+  },
+  "65cc21c32789d12277609cf8": {
+    "title": "別因渴望你沒有的，糟蹋了你已經擁有的",
+    "author": "Massimo Pigliucci",
+    "attemptedAt": "2026-04-28T10:10:11.534Z",
+    "candidates": 2
+  },
+  "65fbfffb69e8b4fff373f8f1": {
+    "title": "別把你的錢留到死",
+    "author": "Bill Perkins",
+    "attemptedAt": "2026-04-28T10:10:14.013Z",
+    "candidates": 0
+  },
+  "649556e1bcb30612c1c2d367": {
+    "title": "別做熱愛的事，要做真實的自己",
+    "author": "Ashley Stahl",
+    "attemptedAt": "2026-04-28T10:10:16.452Z",
+    "candidates": 3
+  },
+  "6788f65e214ce7795aeca202": {
+    "title": "別對每件事都有反應",
+    "author": "枡野俊明",
+    "attemptedAt": "2026-04-28T10:10:18.081Z",
+    "candidates": 0
+  },
+  "6506e7469d71d4599c8c7313": {
+    "title": "別輸在只知道努力",
+    "author": "許詮",
+    "attemptedAt": "2026-04-28T10:10:19.690Z",
+    "candidates": 1
+  },
+  "64ef31f3b1d87416cc07a055": {
+    "title": "別讓世界定義你",
+    "author": "何則文",
+    "attemptedAt": "2026-04-28T10:10:22.218Z",
+    "candidates": 0
+  },
+  "61137c972baa2ed3ed0ad567": {
+    "title": "別讓好脾氣害了你",
+    "author": "周維麗",
+    "attemptedAt": "2026-04-28T10:10:23.792Z",
+    "candidates": 0
+  },
+  "65c5976fc3b81d374fa70b2b": {
+    "title": "別讓無效努力害了你",
+    "author": "瓊華",
+    "attemptedAt": "2026-04-28T10:10:25.448Z",
+    "candidates": 0
+  },
+  "66dc3ac682186fecc36e66c3": {
+    "title": "努力，但不費力",
+    "author": "Greg McKeown",
+    "attemptedAt": "2026-04-28T10:10:27.102Z",
+    "candidates": 3
+  },
+  "677c86b13412da4ee8202ae9": {
+    "title": "努力是癮",
+    "author": "寺尾哲也",
+    "attemptedAt": "2026-04-28T10:10:29.454Z",
+    "candidates": 1
+  },
+  "6829d64d44da19a675814e64": {
+    "title": "完全求職、轉職指南",
+    "author": "Irene Chang　艾琳",
+    "attemptedAt": "2026-04-28T10:10:31.809Z",
+    "candidates": 0
+  },
+  "687eefaf864f380945535099": {
+    "title": "完全沉浸LIT",
+    "author": "Jeff Karp, Teresa Barker",
+    "attemptedAt": "2026-04-28T10:10:33.334Z",
+    "candidates": 0
+  },
+  "65c962d8d037344a5c28ee28": {
+    "title": "完成",
+    "author": "Jon Acuff",
+    "attemptedAt": "2026-04-28T10:10:34.974Z",
+    "candidates": 1
+  },
+  "6566ceff3b6863c119850c10": {
+    "title": "完美練習",
+    "author": "Doug Lemov",
+    "attemptedAt": "2026-04-28T10:10:36.588Z",
+    "candidates": 1
+  },
+  "66700344f532abc0a562c865": {
+    "title": "快思慢想",
+    "author": "Daniel Kahneman",
+    "attemptedAt": "2026-04-28T10:10:38.998Z",
+    "candidates": 1
+  },
+  "66d73322f7eb93822ac86433": {
+    "title": "快速致富",
+    "author": "MJ DeMarco",
+    "attemptedAt": "2026-04-28T10:10:41.626Z",
+    "candidates": 1
+  },
+  "6778d5f0fc2934ef932c2910": {
+    "title": "我，刀槍不入",
+    "author": "David Goggins",
+    "attemptedAt": "2026-04-28T10:10:43.955Z",
+    "candidates": 1
+  },
+  "6272aa12906ab335f42df844": {
+    "title": "我，為什麼會這樣？",
+    "author": "Bill Sullivan",
+    "attemptedAt": "2026-04-28T10:10:46.605Z",
+    "candidates": 3
+  },
+  "6826d7e02d3dfd78e076c9b3": {
+    "title": "我28歲，領世界級薪水",
+    "author": "曾韻如",
+    "attemptedAt": "2026-04-28T10:10:49.888Z",
+    "candidates": 2
+  },
+  "674a7c838dab1e5803532842": {
+    "title": "我比別人更認真",
+    "author": "Geoff Colvin",
+    "attemptedAt": "2026-04-28T10:10:54.035Z",
+    "candidates": 1
+  },
+  "65b3a67f763dc8ed698f4936": {
+    "title": "我可能錯了",
+    "author": "Björn Natthiko Lindeblad, Caroline Bankler, Navid Modiri",
+    "attemptedAt": "2026-04-28T10:10:56.478Z",
+    "candidates": 0
+  },
+  "65d43e487398715bc5a8534e": {
+    "title": "我生命中的一段歷險",
+    "author": "Robert Iger",
+    "attemptedAt": "2026-04-28T10:10:58.157Z",
+    "candidates": 0
+  },
+  "679446e62221c35a7efcbc4d": {
+    "title": "我在微軟學到的模組簡報技術",
+    "author": "蘇書平",
+    "attemptedAt": "2026-04-28T10:11:05.235Z",
+    "candidates": 0
+  },
+  "62b3bbe9dc816e5c9cf3ca9f": {
+    "title": "我如何真確理解世界",
+    "author": "Hans Rosling, Fanny Härgestam",
+    "attemptedAt": "2026-04-28T10:11:06.936Z",
+    "candidates": 0
+  },
+  "6285d528c629d54ef406be65": {
+    "title": "我的人生 就是我的事業",
+    "author": "Larry Smith",
+    "attemptedAt": "2026-04-28T10:11:09.178Z",
+    "candidates": 0
+  },
+  "65c5972cc3b81d374fa70b28": {
+    "title": "我們都曾不堪一擊，我們終將刀槍不入",
+    "author": "老張",
+    "attemptedAt": "2026-04-28T10:11:11.766Z",
+    "candidates": 1
+  },
+  "64f935d04a3eac10ffad0154": {
+    "title": "我做了什麼會產生職業倦怠",
+    "author": "안주연",
+    "attemptedAt": "2026-04-28T10:11:14.127Z",
+    "candidates": 1
+  },
+  "68120661c92ea763bc7657cd": {
+    "title": "我得了不想上班的病",
+    "author": "Emily Ballesteros",
+    "attemptedAt": "2026-04-28T10:11:15.809Z",
+    "candidates": 1
+  },
+  "666c34a4ac4af4797431d885": {
+    "title": "我教你變成有錢人",
+    "author": "Ramit Sethi",
+    "attemptedAt": "2026-04-28T10:11:17.438Z",
+    "candidates": 1
+  },
+  "687b5f23d08fa3780d39b6bb": {
+    "title": "我畢業五年，用ETF賺到400萬",
+    "author": "PG財經筆記",
+    "attemptedAt": "2026-04-28T10:11:19.893Z",
+    "candidates": 1
+  },
+  "67aaf64326c7677d1f551f9b": {
+    "title": "我這麼幸福，為什麼還需要灌醉自己？",
+    "author": "郭艾珊",
+    "attemptedAt": "2026-04-28T10:11:21.737Z",
+    "candidates": 2
+  },
+  "6222dbab0e99b54161dfc317": {
+    "title": "我最喜歡上班了",
+    "author": "文子文雄",
+    "attemptedAt": "2026-04-28T10:11:23.562Z",
+    "candidates": 1
+  },
+  "61da9bcc94f60a10a3f05d30": {
+    "title": "我就是要教你玩陰的",
+    "author": "章岩",
+    "attemptedAt": "2026-04-28T10:11:25.891Z",
+    "candidates": 3
+  },
+  "627155ff5d336f17e2000c6c": {
+    "title": "我簡單豐富的生活提案",
+    "author": "澀谷直人",
+    "attemptedAt": "2026-04-28T10:11:28.282Z",
+    "candidates": 0
+  },
+  "63ddf8c306f35a9e4af1d61d": {
+    "title": "找出生活中的灰犀牛",
+    "author": "Michele Wucker",
+    "attemptedAt": "2026-04-28T10:11:29.945Z",
+    "candidates": 1
+  },
+  "662dfbb1584637a4f242c48d": {
+    "title": "找到人生中最重要的7個人",
+    "author": "李維文",
+    "attemptedAt": "2026-04-28T10:11:32.298Z",
+    "candidates": 1
+  },
+  "6622373ed1bae552dd82d60f": {
+    "title": "找到你的為什麼",
+    "author": "Simon Sinek, David Mead, Peter Docker",
+    "attemptedAt": "2026-04-28T10:11:34.677Z",
+    "candidates": 1
+  },
+  "6728cddf708da9b8cdb1c510": {
+    "title": "把時間買回來",
+    "author": "Dan Martell",
+    "attemptedAt": "2026-04-28T10:11:36.989Z",
+    "candidates": 2
+  },
+  "6614dfd1f59ec0d184ccb606": {
+    "title": "把時間當作朋友",
+    "author": "李笑來",
+    "attemptedAt": "2026-04-28T10:11:38.676Z",
+    "candidates": 4
+  },
+  "68b55217a9f66afead8bcdfb": {
+    "title": "投資心理戰",
+    "author": "James Montier",
+    "attemptedAt": "2026-04-28T10:11:40.341Z",
+    "candidates": 0
+  },
+  "666c356dac4af4797431d88d": {
+    "title": "投資金律",
+    "author": "William J. Bernstein",
+    "attemptedAt": "2026-04-28T10:11:42.686Z",
+    "candidates": 4
+  },
+  "666c3221b7994aa361b71473": {
+    "title": "投資終極戰",
+    "author": "Charles D. Ellis",
+    "attemptedAt": "2026-04-28T10:11:44.317Z",
+    "candidates": 2
+  },
+  "63391dd1de8987e8d3e95438": {
+    "title": "投資最重要的事",
+    "author": "Howard Marks",
+    "attemptedAt": "2026-04-28T10:11:46.388Z",
+    "candidates": 2
+  },
+  "64e03a2d6a0b143649114485": {
+    "title": "折疊者思維",
+    "author": "設樂悠介",
+    "attemptedAt": "2026-04-28T10:11:48.104Z",
+    "candidates": 0
+  },
+  "687d18ad4514df8e8baf3b2b": {
+    "title": "攸關貧富與生死的數學",
+    "author": "Kit Yates",
+    "attemptedAt": "2026-04-28T10:11:50.363Z",
+    "candidates": 0
+  },
+  "663d9b5ca96dbb379e00a107": {
+    "title": "改變的力量",
+    "author": "鈴木敏文",
+    "attemptedAt": "2026-04-28T10:11:52.671Z",
+    "candidates": 1
+  },
+  "678b5fd95fd31b4cc76fa503": {
+    "title": "改變現在的你，迎向未來的你",
+    "author": "Hal Hershfield",
+    "attemptedAt": "2026-04-28T10:11:55.058Z",
+    "candidates": 2
+  },
+  "68182369eb413590f290e2f7": {
+    "title": "更快樂的1小時",
+    "author": "Cassie Holmes",
+    "attemptedAt": "2026-04-28T10:11:57.365Z",
+    "candidates": 1
+  },
+  "671b74adf989295404a304a3": {
+    "title": "李開復給青年的12封信",
+    "author": "李開復",
+    "attemptedAt": "2026-04-28T12:16:06.113Z",
+    "candidates": 1
+  },
+  "68aff8843e4661069d0d7d72": {
+    "title": "杜拉克談高效能的5個習慣",
+    "author": "Peter F. Drucker",
+    "attemptedAt": "2026-04-28T12:16:07.732Z",
+    "candidates": 0
+  },
+  "65b350440afd8b41c6848f25": {
+    "title": "決勝矽紀元",
+    "author": "黃欽勇",
+    "attemptedAt": "2026-04-28T12:16:10.232Z",
+    "candidates": 1
+  },
+  "67833b86baaa9ef586429e64": {
+    "title": "決策的藝術",
+    "author": "Trey Gowdy",
+    "attemptedAt": "2026-04-28T12:16:11.959Z",
+    "candidates": 1
+  },
+  "66c9392e9ca46d9263758137": {
+    "title": "決斷2秒間",
+    "author": "Malcolm Gladwell",
+    "attemptedAt": "2026-04-28T12:16:14.493Z",
+    "candidates": 0
+  },
+  "689b46b5dc017e1db3694cc8": {
+    "title": "決斷的演算",
+    "author": "Brian Christian, Tom Griffiths",
+    "attemptedAt": "2026-04-28T12:16:17.260Z",
+    "candidates": 3
+  },
+  "668924377a1ee583195b7031": {
+    "title": "沉思錄",
+    "author": "Marcus Aurelius",
+    "attemptedAt": "2026-04-28T12:16:19.691Z",
+    "candidates": 2
+  },
+  "662236ded1bae552dd82d60c": {
+    "title": "沉思錄",
+    "author": "Blaise Pascal",
+    "attemptedAt": "2026-04-28T12:16:21.632Z",
+    "candidates": 3
+  },
+  "6415611f0e9d0c32189b3f99": {
+    "title": "沒了名片，你還剩下什麼？",
+    "author": "張國洋, 姚詩豪",
+    "attemptedAt": "2026-04-28T12:16:24.027Z",
+    "candidates": 1
+  },
+  "6687e7ab4d05eb2084357a57": {
+    "title": "沒名片，你就是招牌",
+    "author": "葛捷思（陳昭文）",
+    "attemptedAt": "2026-04-28T12:16:25.830Z",
+    "candidates": 1
+  },
+  "64d6396b5242352d1d1b9d7a": {
+    "title": "沒有人天生勇敢，而勇氣是可以練習的",
+    "author": "Franziska Iseli",
+    "attemptedAt": "2026-04-28T12:16:27.467Z",
+    "candidates": 0
+  },
+  "679ac5e3330ec1c67ec1e558": {
+    "title": "沒有門檻的幸福",
+    "author": "楊士毅",
+    "attemptedAt": "2026-04-28T12:16:29.141Z",
+    "candidates": 1
+  },
+  "653b5d83ce889f201a54a0ba": {
+    "title": "沒有數字腦，也能輕鬆解析數據",
+    "author": "木田浩理, 伊藤豪, 高階勇人, 山田紘史",
+    "attemptedAt": "2026-04-28T12:16:31.509Z",
+    "candidates": 0
+  },
+  "667b896aa3314fd3e767bc25": {
+    "title": "沒有Email的世界",
+    "author": "Cal Newport",
+    "attemptedAt": "2026-04-28T12:16:33.818Z",
+    "candidates": 1
+  },
+  "6645d34717f52cee7f990276": {
+    "title": "沒定性是種優勢",
+    "author": "Emilie Wapnick",
+    "attemptedAt": "2026-04-28T12:16:35.529Z",
+    "candidates": 1
+  },
+  "65cc25652789d12277609d26": {
+    "title": "男孩，鼴鼠，狐狸與馬",
+    "author": "Charlie Mackesy",
+    "attemptedAt": "2026-04-28T12:16:37.217Z",
+    "candidates": 3
+  },
+  "685a92b78a416b3b9b74a59c": {
+    "title": "系統之鬼",
+    "author": "Garrett Gee",
+    "attemptedAt": "2026-04-28T12:16:39.570Z",
+    "candidates": 1
+  },
+  "65805af4847ddf1dfedd5de6": {
+    "title": "見識",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:16:41.880Z",
+    "candidates": 1
+  },
+  "609a58db0a37513fca952e37": {
+    "title": "言語之碗",
+    "author": "김윤나",
+    "attemptedAt": "2026-04-28T12:16:43.704Z",
+    "candidates": 0
+  },
+  "608b38fcd9fc0273502b6b7b": {
+    "title": "貝佐斯傳",
+    "author": "Brad Stone",
+    "attemptedAt": "2026-04-28T12:16:45.524Z",
+    "candidates": 3
+  },
+  "6691e98028ff2cab5b4f9e1c": {
+    "title": "貝佐斯新傳",
+    "author": "Brad Stone",
+    "attemptedAt": "2026-04-28T12:16:47.239Z",
+    "candidates": 2
+  },
+  "669274bcb78284211426ed94": {
+    "title": "貝佐斯寫給股東的信",
+    "author": "Steve Anderson, Karen Anderson",
+    "attemptedAt": "2026-04-28T12:16:48.894Z",
+    "candidates": 0
+  },
+  "6505533f350d6940ea9517c3": {
+    "title": "亞馬遜2022",
+    "author": "田中道昭",
+    "attemptedAt": "2026-04-28T12:16:50.469Z",
+    "candidates": 0
+  },
+  "6691f336f1cbebc6aa38fb4e": {
+    "title": "亞馬遜貝佐斯的外星人思維法",
+    "author": "Cyril Bouquet, Jean-Louis Barsoux, Michael Wade",
+    "attemptedAt": "2026-04-28T12:16:52.197Z",
+    "candidates": 1
+  },
+  "6691f306f1cbebc6aa38fb4b": {
+    "title": "亞馬遜逆向工作法",
+    "author": "Colin Bryar, Bill Carr",
+    "attemptedAt": "2026-04-28T12:16:54.451Z",
+    "candidates": 0
+  },
+  "6691f29bf1cbebc6aa38fb48": {
+    "title": "亞馬遜會議",
+    "author": "佐藤將之",
+    "attemptedAt": "2026-04-28T12:16:56.835Z",
+    "candidates": 0
+  },
+  "6635d10139c68d5cafe111f0": {
+    "title": "亞當理論",
+    "author": "Welles J. Wilder",
+    "attemptedAt": "2026-04-28T12:17:07.213Z",
+    "candidates": 3
+  },
+  "63e336866611a0d314a13b1a": {
+    "title": "刷新未來",
+    "author": "Satya Nadella",
+    "attemptedAt": "2026-04-28T12:17:20.424Z",
+    "candidates": 1
+  },
+  "64b00f0c1a2e76f511675d8e": {
+    "title": "刻意練習",
+    "author": "Anders Ericsson, Robert Pool",
+    "attemptedAt": "2026-04-28T12:17:43.692Z",
+    "candidates": 1
+  },
+  "67f3c5236bca8f507652736c": {
+    "title": "卓越",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:17:46.246Z",
+    "candidates": 1
+  },
+  "662237e4d1bae552dd82d615": {
+    "title": "取材．執筆．推敲",
+    "author": "古賀史健",
+    "attemptedAt": "2026-04-28T12:17:57.743Z",
+    "candidates": 3
+  },
+  "60bd7f9ee9c202031fffbcea": {
+    "title": "受用一生的耶魯金融投資課",
+    "author": "陳志武",
+    "attemptedAt": "2026-04-28T12:18:10.951Z",
+    "candidates": 1
+  },
+  "68734e686846242eea21f9b9": {
+    "title": "周震宇的聲音魅力學",
+    "author": "周震宇",
+    "attemptedAt": "2026-04-28T12:18:24.159Z",
+    "candidates": 1
+  },
+  "660d0100b78cd325199d2879": {
+    "title": "呼吸",
+    "author": "姜峯楠",
+    "attemptedAt": "2026-04-28T12:18:37.366Z",
+    "candidates": 1
+  },
+  "6890c80e048c49695e13ddae": {
+    "title": "奇才",
+    "author": "Melissa A.Schilling",
+    "attemptedAt": "2026-04-28T12:18:50.574Z",
+    "candidates": 0
+  },
+  "65d43d07f6b5346ab48c307c": {
+    "title": "妳一生的預言",
+    "author": "Ted Chiang",
+    "attemptedAt": "2026-04-28T12:19:03.781Z",
+    "candidates": 2
+  },
+  "66d73198f7eb93822ac86427": {
+    "title": "始於極限",
+    "author": "上野千鶴子, 鈴木涼美",
+    "attemptedAt": "2026-04-28T12:19:16.988Z",
+    "candidates": 1
+  },
+  "689b4988dc017e1db3694cd3": {
+    "title": "孤獨，是一種能力",
+    "author": "Anthony Storr",
+    "attemptedAt": "2026-04-28T12:19:30.196Z",
+    "candidates": 2
+  },
+  "66d73081f7eb93822ac86419": {
+    "title": "定位",
+    "author": "Al Ries, Jack Trout",
+    "attemptedAt": "2026-04-28T12:19:43.404Z",
+    "candidates": 1
+  },
+  "6223186af5f19d27e927d990": {
+    "title": "幸運，你可以學會的能力",
+    "author": "Peter Hollins",
+    "attemptedAt": "2026-04-28T12:19:50.327Z",
+    "candidates": 0
+  },
+  "647dacd4ff24f9753fe1cbc0": {
+    "title": "底層邏輯",
+    "author": "劉潤",
+    "attemptedAt": "2026-04-28T12:19:52.785Z",
+    "candidates": 2
+  },
+  "654b146f6e74a12563f787a3": {
+    "title": "底層邏輯2",
+    "author": "劉潤",
+    "attemptedAt": "2026-04-28T12:19:54.518Z",
+    "candidates": 0
+  },
+  "66b306b6a352a0730838bfa8": {
+    "title": "彼得林區選股戰略",
+    "author": "Peter Lynch, John Rothchild",
+    "attemptedAt": "2026-04-28T12:19:56.978Z",
+    "candidates": 1
+  },
+  "64b6854d8fdafd152c4db2e9": {
+    "title": "忠言不逆耳",
+    "author": "陳瑋順",
+    "attemptedAt": "2026-04-28T12:20:00.897Z",
+    "candidates": 1
+  },
+  "63bac7cfe9419522e97345e7": {
+    "title": "怦然心動的人生整理魔法",
+    "author": "近藤麻理惠",
+    "attemptedAt": "2026-04-28T12:20:02.563Z",
+    "candidates": 1
+  },
+  "63c9f58dd6e4e128760506e9": {
+    "title": "怦然心動的工作整理魔法",
+    "author": "Marie Kondo, Scott Sonenshein",
+    "attemptedAt": "2026-04-28T12:20:04.272Z",
+    "candidates": 0
+  },
+  "60c0d3f46f1ea21225607ae9": {
+    "title": "房間裡最有智慧的人",
+    "author": "Thomas Gilovich, Lee Ross",
+    "attemptedAt": "2026-04-28T12:20:06.678Z",
+    "candidates": 1
+  },
+  "6572e7d0f900da1adde0a47f": {
+    "title": "拆掉思維裡的牆",
+    "author": "古典",
+    "attemptedAt": "2026-04-28T12:20:08.305Z",
+    "candidates": 2
+  },
+  "66c936bf9ca46d926375812a": {
+    "title": "拐點",
+    "author": "萬維鋼",
+    "attemptedAt": "2026-04-28T12:20:10.768Z",
+    "candidates": 1
+  },
+  "666c308db7994aa361b71465": {
+    "title": "拒絕混蛋守則",
+    "author": "Robert I. Sutton",
+    "attemptedAt": "2026-04-28T12:20:13.563Z",
+    "candidates": 0
+  },
+  "65c353f1bbdde3eb17ac5065": {
+    "title": "放棄吧！那些讓你疼痛不已的堅持",
+    "author": "石原加受子",
+    "attemptedAt": "2026-04-28T12:20:15.135Z",
+    "candidates": 0
+  },
+  "627b333c0879226d3e2846c4": {
+    "title": "放棄的魚，就是你選擇熊掌的代價",
+    "author": "路騁",
+    "attemptedAt": "2026-04-28T12:20:17.582Z",
+    "candidates": 1
+  },
+  "679ac58c330ec1c67ec1e555": {
+    "title": "明日，明日，又明日",
+    "author": "Gabrielle Zevin",
+    "attemptedAt": "2026-04-28T12:20:19.514Z",
+    "candidates": 2
+  },
+  "6799dae9832a330d259ec1ec": {
+    "title": "朋友這種幻想",
+    "author": "菅野仁",
+    "attemptedAt": "2026-04-28T12:20:21.800Z",
+    "candidates": 0
+  },
+  "6552084e3af01065de62cdf2": {
+    "title": "東大超人氣的人生思考課",
+    "author": "上田正仁",
+    "attemptedAt": "2026-04-28T12:20:23.352Z",
+    "candidates": 0
+  },
+  "65b78b50284192d8c1666bb9": {
+    "title": "東方之盾",
+    "author": "黃欽勇",
+    "attemptedAt": "2026-04-28T12:20:25.000Z",
+    "candidates": 1
+  },
+  "66992dc3ccf155858bf1b42c": {
+    "title": "欣賞式探詢的力量",
+    "author": "Diana Whitney Ph.D., Amanda Trosten-Bloom",
+    "attemptedAt": "2026-04-28T12:20:26.635Z",
+    "candidates": 0
+  },
+  "65d4297ea9aa10e312d32fd1": {
+    "title": "牧羊少年奇幻之旅",
+    "author": "Paulo Coelho",
+    "attemptedAt": "2026-04-28T12:20:28.985Z",
+    "candidates": 4
+  },
+  "68a29fd1537cefd11b4d974e": {
+    "title": "盲視效應",
+    "author": "Matt Johnson, Price Ghuman",
+    "attemptedAt": "2026-04-28T12:20:31.315Z",
+    "candidates": 0
+  },
+  "604dbe3283b3140754f2de81": {
+    "title": "盲點效應",
+    "author": "Kelly Boys",
+    "attemptedAt": "2026-04-28T12:20:33.683Z",
+    "candidates": 0
+  },
+  "66d735f4f7eb93822ac86455": {
+    "title": "知識內容寫作課",
+    "author": "鄭國威",
+    "attemptedAt": "2026-04-28T12:20:35.411Z",
+    "candidates": 0
+  },
+  "689b493adc017e1db3694cd0": {
+    "title": "知識的假象",
+    "author": "Steven Sloman, Philip Fernbach",
+    "attemptedAt": "2026-04-28T12:20:37.084Z",
+    "candidates": 1
+  },
+  "66248c4bb6e5610ec8728300": {
+    "title": "矽谷天王彼得．提爾從0到1的致勝思考",
+    "author": "Thomas Rappold",
+    "attemptedAt": "2026-04-28T12:20:38.642Z",
+    "candidates": 0
+  },
+  "6404a9c32f43ff40dd1bb408": {
+    "title": "矽谷思維",
+    "author": "Han",
+    "attemptedAt": "2026-04-28T12:20:40.275Z",
+    "candidates": 1
+  },
+  "651d1fafb9b1d9a4725f073d": {
+    "title": "矽谷為什麼",
+    "author": "詹益鑑, 謝凱婷",
+    "attemptedAt": "2026-04-28T12:20:41.908Z",
+    "candidates": 1
+  },
+  "6672a6f70ed906f896cc6707": {
+    "title": "矽谷最夯‧產品專案管理全書",
+    "author": "Marty Cagan",
+    "attemptedAt": "2026-04-28T12:20:44.325Z",
+    "candidates": 0
+  },
+  "6405be1754491b56de01c055": {
+    "title": "矽谷傳說臥底報告",
+    "author": "尼可Nicolle",
+    "attemptedAt": "2026-04-28T12:20:45.964Z",
+    "candidates": 1
+  },
+  "67093140b7a38723bc4ef490": {
+    "title": "矽谷簡報女王用數據說出好故事",
+    "author": "Nancy Duarte",
+    "attemptedAt": "2026-04-28T12:20:47.643Z",
+    "candidates": 1
+  },
+  "65a69c90c567864b139de78e": {
+    "title": "矽島的危與機",
+    "author": "黃欽勇, 黃逸平",
+    "attemptedAt": "2026-04-28T12:20:49.374Z",
+    "candidates": 1
+  },
+  "607525cdab9f8e187d21a7b8": {
+    "title": "社畜的財務自由計畫",
+    "author": "遊牧民",
+    "attemptedAt": "2026-04-28T12:20:51.156Z",
+    "candidates": 1
+  },
+  "6314152793975a469a150877": {
+    "title": "社會在走，歷史要懂",
+    "author": "呂捷",
+    "attemptedAt": "2026-04-28T12:20:52.766Z",
+    "candidates": 1
+  },
+  "68b55244a9f66afead8bcdfe": {
+    "title": "社會溝通",
+    "author": "鄭家鐘",
+    "attemptedAt": "2026-04-28T12:20:54.459Z",
+    "candidates": 0
+  },
+  "687ef6ca864f3809455350a3": {
+    "title": "股票作手回憶錄",
+    "author": "Edwin Lefèvre",
+    "attemptedAt": "2026-04-28T12:20:56.932Z",
+    "candidates": 3
+  },
+  "604db5c2ba7bceb1c31ef02c": {
+    "title": "花掉的錢都會自己流回來",
+    "author": "Mentalist DaiGo",
+    "attemptedAt": "2026-04-28T12:20:59.377Z",
+    "candidates": 1
+  },
+  "6745e2f7f0e8847b748c7a7a": {
+    "title": "虎媽的戰歌",
+    "author": "蔡美兒",
+    "attemptedAt": "2026-04-28T12:21:01.100Z",
+    "candidates": 1
+  },
+  "604dbacec5ecf3057d96ebf4": {
+    "title": "金正恩的外交遊戲",
+    "author": "牧野愛博",
+    "attemptedAt": "2026-04-28T12:21:02.670Z",
+    "candidates": 0
+  },
+  "6565da609b763afd77f44cd9": {
+    "title": "金字塔原理",
+    "author": "Barbara Minto",
+    "attemptedAt": "2026-04-28T12:21:05.204Z",
+    "candidates": 4
+  },
+  "679b1958e056037302b18373": {
+    "title": "金融世界的未來",
+    "author": "粟悅芊 Claire Su",
+    "attemptedAt": "2026-04-28T12:21:06.867Z",
+    "candidates": 0
+  },
+  "6279f4f7af1874fdb023f16f": {
+    "title": "金錢2.0",
+    "author": "佐藤航陽",
+    "attemptedAt": "2026-04-28T12:21:09.140Z",
+    "candidates": 0
+  },
+  "686e0f17461cd65935e73be6": {
+    "title": "金錢心理學",
+    "author": "Dan Ariely, Jeff Kreisler",
+    "attemptedAt": "2026-04-28T12:21:10.904Z",
+    "candidates": 2
+  },
+  "652e5c7281f996a48cc74102": {
+    "title": "長勝心態",
+    "author": "Cath Bishop",
+    "attemptedAt": "2026-04-28T12:21:13.185Z",
+    "candidates": 0
+  },
+  "677ce1b01005f360c1c45a3e": {
+    "title": "長期買進",
+    "author": "周冠男",
+    "attemptedAt": "2026-04-28T12:21:15.527Z",
+    "candidates": 1
+  },
+  "65c894c94f3c6f0734d51bfc": {
+    "title": "長線思維",
+    "author": "Dorie Clark",
+    "attemptedAt": "2026-04-28T12:21:17.904Z",
+    "candidates": 1
+  },
+  "65c782c9a10416fc4ee0f804": {
+    "title": "阿里巴巴用人術",
+    "author": "陳偉",
+    "attemptedAt": "2026-04-28T12:21:20.253Z",
+    "candidates": 1
+  },
+  "652ce0a5fdb0c303af88e9f6": {
+    "title": "阿里巴巴模式",
+    "author": "劉鷹, 項松林, 方若乃",
+    "attemptedAt": "2026-04-28T12:21:21.922Z",
+    "candidates": 1
+  },
+  "666832ea737c58b0ab9de0d2": {
+    "title": "信任邊際",
+    "author": "Lawrence A. Cunningham, Stephanie Cuba",
+    "attemptedAt": "2026-04-28T12:21:25.264Z",
+    "candidates": 1
+  },
+  "630d7ab6fffbb77eb01e9e93": {
+    "title": "勇敢小壞，不再辛苦當好人才自由",
+    "author": "鳥居MIKO",
+    "attemptedAt": "2026-04-28T12:21:26.879Z",
+    "candidates": 1
+  },
+  "67d2fcd4b97eccc175c017a4": {
+    "title": "勇敢與真實",
+    "author": "林靜宜",
+    "attemptedAt": "2026-04-28T12:21:28.556Z",
+    "candidates": 1
+  },
+  "64a3c8d66d92dcbd05ca87d0": {
+    "title": "勇闖大蘋果！紐約的受挫力養成課",
+    "author": "翁琬柔",
+    "attemptedAt": "2026-04-28T12:21:30.214Z",
+    "candidates": 2
+  },
+  "664cc2ad61f4e433a63add9c": {
+    "title": "勇闖天涯 翻轉人生",
+    "author": "王怡棻",
+    "attemptedAt": "2026-04-28T12:21:32.217Z",
+    "candidates": 1
+  },
+  "604dbabfc5ecf3057d96ebf2": {
+    "title": "南北韓",
+    "author": "金煉鐵",
+    "attemptedAt": "2026-04-28T12:21:33.853Z",
+    "candidates": 0
+  },
+  "6775eba2ef75407600fb4933": {
+    "title": "南瓜計畫",
+    "author": "Mike Michalowicz",
+    "attemptedAt": "2026-04-28T12:21:36.228Z",
+    "candidates": 3
+  },
+  "6201cfad2203cd244b4544f9": {
+    "title": "咻咻咻零浪費會議術",
+    "author": "橫田伊佐男",
+    "attemptedAt": "2026-04-28T12:21:37.820Z",
+    "candidates": 0
+  },
+  "66f04d3fea6a8e91cdddb9df": {
+    "title": "品牌的技術和藝術",
+    "author": "葉明桂",
+    "attemptedAt": "2026-04-28T12:21:39.482Z",
+    "candidates": 1
+  },
+  "62c43c49350a8569271e6596": {
+    "title": "哈佛╳史丹佛 成就超一流邏輯思維的33問",
+    "author": "狩野未希",
+    "attemptedAt": "2026-04-28T12:21:41.272Z",
+    "candidates": 1
+  },
+  "652e5be581f996a48cc740ff": {
+    "title": "哈佛商業評論推薦必讀AI趨勢",
+    "author": "哈佛商業評論(Harvard Business Review)",
+    "attemptedAt": "2026-04-28T12:21:43.078Z",
+    "candidates": 1
+  },
+  "64e5fdefa1894be430451b13": {
+    "title": "哈佛商業評論最有影響力的30篇文章",
+    "author": "Harvard Business Review",
+    "attemptedAt": "2026-04-28T12:21:45.141Z",
+    "candidates": 0
+  },
+  "62121d6233560234bc9b37f2": {
+    "title": "哈佛商學院的雙贏談判課",
+    "author": "Deepak Malhotra, Max H. Bazerman",
+    "attemptedAt": "2026-04-28T12:21:47.561Z",
+    "candidates": 1
+  },
+  "65850b0c9948f104e90d6f40": {
+    "title": "哈佛教你做好自我管理",
+    "author": "Clayton M. Christensen",
+    "attemptedAt": "2026-04-28T12:21:49.339Z",
+    "candidates": 1
+  },
+  "65fe63f845aa7b1f24ff1593": {
+    "title": "哈佛最受歡迎的快樂工作學",
+    "author": "Shawn Achor",
+    "attemptedAt": "2026-04-28T12:21:51.015Z",
+    "candidates": 2
+  },
+  "65f8f268f6f44edf73145773": {
+    "title": "哈佛最受歡迎的幸福練習課",
+    "author": "Daniel Gilbert",
+    "attemptedAt": "2026-04-28T12:21:53.350Z",
+    "candidates": 1
+  },
+  "60eab41be290c2d85bd90107": {
+    "title": "哈佛創意美學課",
+    "author": "David Edwards",
+    "attemptedAt": "2026-04-28T12:21:55.450Z",
+    "candidates": 0
+  },
+  "66d73395f7eb93822ac86437": {
+    "title": "客戶中心策略",
+    "author": "西口一希",
+    "attemptedAt": "2026-04-28T12:21:57.207Z",
+    "candidates": 0
+  },
+  "664cc06a61f4e433a63add8b": {
+    "title": "後巴菲特時代科技女股神",
+    "author": "陳偉航",
+    "attemptedAt": "2026-04-28T12:21:58.976Z",
+    "candidates": 2
+  },
+  "662dfab9057da510d3f4d0be": {
+    "title": "後疫情時代的關鍵趨勢",
+    "author": "Ivan Krastev",
+    "attemptedAt": "2026-04-28T12:22:01.401Z",
+    "candidates": 1
+  },
+  "62fdde8d6e069c08468b9628": {
+    "title": "後臉書時代",
+    "author": "Steven Levy",
+    "attemptedAt": "2026-04-28T12:22:03.303Z",
+    "candidates": 1
+  },
+  "687b5ea8d08fa3780d39b6b5": {
+    "title": "怎樣談科學",
+    "author": "Randy Olson",
+    "attemptedAt": "2026-04-28T12:22:05.073Z",
+    "candidates": 1
+  },
+  "689da5046d2c42ffb09a596e": {
+    "title": "思考外包的陷阱",
+    "author": "Vikram Mansharamani",
+    "attemptedAt": "2026-04-28T12:22:06.724Z",
+    "candidates": 1
+  },
+  "6667bd4cf3d5518d514362fe": {
+    "title": "思考的藝術",
+    "author": "Rolf Dobelli",
+    "attemptedAt": "2026-04-28T12:22:08.446Z",
+    "candidates": 2
+  },
+  "68b551e4a9f66afead8bcdf8": {
+    "title": "思考致富．最新實證版",
+    "author": "James Whittaker, The Napoleon Hill Foundation",
+    "attemptedAt": "2026-04-28T12:22:16.080Z",
+    "candidates": 0
+  },
+  "642aeb09c0e1521e1eeb0160": {
+    "title": "思維的良率",
+    "author": "彭建文",
+    "attemptedAt": "2026-04-28T12:22:18.492Z",
+    "candidates": 1
+  },
+  "647dad14ff24f9753fe1cbc2": {
+    "title": "思維的製程",
+    "author": "彭建文",
+    "attemptedAt": "2026-04-28T12:22:20.927Z",
+    "candidates": 0
+  },
+  "67d8eaad3a63c5140dfb973a": {
+    "title": "思維進階！",
+    "author": "李波",
+    "attemptedAt": "2026-04-28T12:22:24.332Z",
+    "candidates": 0
+  },
+  "604dbdd383b3140754f2de7e": {
+    "title": "思辨",
+    "author": "黃益中",
+    "attemptedAt": "2026-04-28T12:22:26.071Z",
+    "candidates": 1
+  },
+  "6885eb28b256addbb1ab5a0f": {
+    "title": "思辨決定你的未來",
+    "author": "朱家安, 林大為, 林斯諺, 周詠盛, 何宗興, 邱怡嘉, 洪偉, 張智皓, 黃頌竹, 葉多涵, 寧欣, 廖育廷, 賴天恆, 沃草烙哲學作者群",
+    "attemptedAt": "2026-04-28T12:22:28.358Z",
+    "candidates": 0
+  },
+  "671b73c1f989295404a304a1": {
+    "title": "思辨賽局",
+    "author": "Avinash Dixit, Barry J. Nalebuff",
+    "attemptedAt": "2026-04-28T12:22:30.765Z",
+    "candidates": 1
+  },
+  "67b5dbbf3f0a5f1e6ecfdef3": {
+    "title": "恆久卓越的修煉",
+    "author": "Jim Collins, Bill Lazier",
+    "attemptedAt": "2026-04-28T12:22:32.350Z",
+    "candidates": 0
+  },
+  "664464969aaa9d72a9c6ecfc": {
+    "title": "恆毅力",
+    "author": "Angela Duckworth",
+    "attemptedAt": "2026-04-28T12:22:34.235Z",
+    "candidates": 2
+  },
+  "664d8046fd83fadc9b89239b": {
+    "title": "恆毅力的七堂課",
+    "author": "Sean D. Young",
+    "attemptedAt": "2026-04-28T12:22:36.537Z",
+    "candidates": 0
+  },
+  "67870bb3d0953f8fb4325af4": {
+    "title": "扁平時代",
+    "author": "Kyle Chayka",
+    "attemptedAt": "2026-04-28T12:22:38.155Z",
+    "candidates": 1
+  },
+  "65c35578bbdde3eb17ac5071": {
+    "title": "是的，你就是想得太多",
+    "author": "愛喝可樂的金叔叔",
+    "attemptedAt": "2026-04-28T12:22:39.864Z",
+    "candidates": 2
+  },
+  "68de238e77d7643840f51bd9": {
+    "title": "柳林風聲",
+    "author": "Kenneth Grahame",
+    "attemptedAt": "2026-04-28T12:22:42.145Z",
+    "candidates": 4
+  },
+  "661101f6420eadaffc7a9d36": {
+    "title": "活出你的原廠設定",
+    "author": "蘇予昕",
+    "attemptedAt": "2026-04-28T12:22:44.477Z",
+    "candidates": 1
+  },
+  "662fd26528b3d0189ec95ab2": {
+    "title": "活出意義來",
+    "author": "Viktor E. Frankl",
+    "attemptedAt": "2026-04-28T12:22:46.269Z",
+    "candidates": 1
+  },
+  "661e12e6eec441d39f1cc4ba": {
+    "title": "活出覺醒",
+    "author": "Michael A. Singer",
+    "attemptedAt": "2026-04-28T12:22:48.695Z",
+    "candidates": 1
+  },
+  "664cc14d61f4e433a63add93": {
+    "title": "活著不是為了討好你，我想取悅的是自己",
+    "author": "西門君",
+    "attemptedAt": "2026-04-28T12:22:50.370Z",
+    "candidates": 1
+  },
+  "6668325e737c58b0ab9de0c9": {
+    "title": "流浪者之歌",
+    "author": "Hermann Hesse",
+    "attemptedAt": "2026-04-28T12:22:52.785Z",
+    "candidates": 3
+  },
+  "689b4652dc017e1db3694cc5": {
+    "title": "流量密碼",
+    "author": "Russell Brunson",
+    "attemptedAt": "2026-04-28T12:22:55.169Z",
+    "candidates": 0
+  },
+  "664205f8e6761612c582f6a1": {
+    "title": "為工作而活",
+    "author": "James Suzman",
+    "attemptedAt": "2026-04-28T12:22:56.975Z",
+    "candidates": 1
+  },
+  "64e8446dbf205e6c5ba5ef56": {
+    "title": "為什麼有錢人先吃最喜歡的菜？",
+    "author": "世野一成",
+    "attemptedAt": "2026-04-28T12:22:59.596Z",
+    "candidates": 0
+  },
+  "68a2a1b8537cefd11b4d9764": {
+    "title": "為什麼我們這樣想，那樣做？",
+    "author": "Angela Ahola",
+    "attemptedAt": "2026-04-28T12:23:06.593Z",
+    "candidates": 1
+  },
+  "681d650d33bc6b20732d2b7c": {
+    "title": "為什麼我們這樣對話，那樣生活？",
+    "author": "Charles Duhigg",
+    "attemptedAt": "2026-04-28T12:23:19.803Z",
+    "candidates": 2
+  },
+  "6691f391f1cbebc6aa38fb51": {
+    "title": "為什麼亞馬遜要開實體商店？",
+    "author": "奧谷孝司, 岩井琢磨",
+    "attemptedAt": "2026-04-28T12:23:28.581Z",
+    "candidates": 0
+  },
+  "666ff57f861a7c9b1239c074": {
+    "title": "為什麼是iPod？",
+    "author": "Steven Levy",
+    "attemptedAt": "2026-04-28T12:23:31.095Z",
+    "candidates": 0
+  },
+  "604db7c4e2337c1c304b2a36": {
+    "title": "為什麼要睡覺？",
+    "author": "Matthew Walker",
+    "attemptedAt": "2026-04-28T12:23:32.777Z",
+    "candidates": 3
+  },
+  "661e2ed70074a7f957b2ecfb": {
+    "title": "為什麼員工都是哈士奇，狼呢？",
+    "author": "盧希鵬",
+    "attemptedAt": "2026-04-28T12:23:34.451Z",
+    "candidates": 1
+  },
+  "673ab8e6fcda0076b6b5acbb": {
+    "title": "為什麼這樣工作會快、準、好",
+    "author": "Charles Duhigg",
+    "attemptedAt": "2026-04-28T12:23:36.827Z",
+    "candidates": 1
+  },
+  "681af8b7ef5d6acb28c029fa": {
+    "title": "為什麼對方總是聽不懂？",
+    "author": "今井睦美",
+    "attemptedAt": "2026-04-28T12:23:39.164Z",
+    "candidates": 1
+  },
+  "653cbfd98b82eeb4e04a59d7": {
+    "title": "為什麼優秀的人都有科學腦？",
+    "author": "유정식",
+    "attemptedAt": "2026-04-28T12:23:41.677Z",
+    "candidates": 0
+  },
+  "68b5512fa9f66afead8bcdf0": {
+    "title": "為自己工作的九個步驟",
+    "author": "Kary Oberbrunner",
+    "attemptedAt": "2026-04-28T12:23:43.332Z",
+    "candidates": 0
+  },
+  "6344f94b1f5da161605c4c8d": {
+    "title": "為自己再勇敢一次",
+    "author": "鄭雅慈",
+    "attemptedAt": "2026-04-28T12:23:45.029Z",
+    "candidates": 1
+  },
+  "666d359c10b4982295dce0a8": {
+    "title": "為何你不敢自在做自己？",
+    "author": "Lisa M. Schab",
+    "attemptedAt": "2026-04-28T12:23:47.414Z",
+    "candidates": 2
+  },
+  "64a62cdaa63008f638fca834": {
+    "title": "為何你容易失控發脾氣？",
+    "author": "Raychelle Cassada Lomann",
+    "attemptedAt": "2026-04-28T12:23:49.760Z",
+    "candidates": 0
+  },
+  "666d35d910b4982295dce0aa": {
+    "title": "為何你總是憂鬱不安？",
+    "author": "Lisa M. Schab",
+    "attemptedAt": "2026-04-28T12:23:51.504Z",
+    "candidates": 1
+  },
+  "6403633a3a3cef361620790d": {
+    "title": "為何會拿好人卡？",
+    "author": "張國洋（老僑）",
+    "attemptedAt": "2026-04-28T12:23:53.874Z",
+    "candidates": 2
+  },
+  "66584bf0b689afec06c5b0bd": {
+    "title": "為愛徬徨的勇氣",
+    "author": "岸見一郎",
+    "attemptedAt": "2026-04-28T12:23:56.224Z",
+    "candidates": 0
+  },
+  "663afd8749e412d1657175d7": {
+    "title": "疫後大未來",
+    "author": "Scott Galloway",
+    "attemptedAt": "2026-04-28T12:23:58.591Z",
+    "candidates": 2
+  },
+  "60eab49001c3d56326dc264c": {
+    "title": "看！情緒幹的好事",
+    "author": "Michael I. Bennett",
+    "attemptedAt": "2026-04-28T12:24:00.950Z",
+    "candidates": 1
+  },
+  "6661c71d5edabb5ea9d29a50": {
+    "title": "看人的本事",
+    "author": "盧文建",
+    "attemptedAt": "2026-04-28T12:24:03.291Z",
+    "candidates": 1
+  },
+  "689da5d46d2c42ffb09a5976": {
+    "title": "看不見的影響力",
+    "author": "Jonah Berger",
+    "attemptedAt": "2026-04-28T12:24:05.671Z",
+    "candidates": 1
+  },
+  "67b5dbe83f0a5f1e6ecfdef6": {
+    "title": "看出關鍵",
+    "author": "Amy E. Herman",
+    "attemptedAt": "2026-04-28T12:24:07.351Z",
+    "candidates": 0
+  },
+  "666d380610b4982295dce0ad": {
+    "title": "看穿假象、理智發聲，從問對問題開始",
+    "author": "M. Neil Browne, Stuart M. Keeley",
+    "attemptedAt": "2026-04-28T12:24:09.759Z",
+    "candidates": 1
+  },
+  "67ea7b8c352771a42ba1f666": {
+    "title": "看得見的高效思考",
+    "author": "劉奕酉",
+    "attemptedAt": "2026-04-28T12:24:11.463Z",
+    "candidates": 2
+  },
+  "618be9cabf83386510959f59": {
+    "title": "看懂好電影的快樂指南",
+    "author": "Edward Ross",
+    "attemptedAt": "2026-04-28T12:24:13.848Z",
+    "candidates": 2
+  },
+  "62fdde576e069c08468b9625": {
+    "title": "看懂科技賽局",
+    "author": "李學文, 王薇瑄",
+    "attemptedAt": "2026-04-28T12:24:15.664Z",
+    "candidates": 1
+  },
+  "61e16eaa47dd75256f977923": {
+    "title": "砍掉重練",
+    "author": "陳昭穎",
+    "attemptedAt": "2026-04-28T12:24:18.121Z",
+    "candidates": 1
+  },
+  "652f37579c25a902305af7dd": {
+    "title": "科技島鏈",
+    "author": "黃欽勇",
+    "attemptedAt": "2026-04-28T12:24:19.818Z",
+    "candidates": 2
+  },
+  "63eece693202920cddc7f83f": {
+    "title": "科技想要什麼",
+    "author": "Kevin Kelly",
+    "attemptedAt": "2026-04-28T12:24:22.195Z",
+    "candidates": 3
+  },
+  "687330c985f3b8615770c6a8": {
+    "title": "科技與大國崛起",
+    "author": "Jeffrey Ding",
+    "attemptedAt": "2026-04-28T12:24:24.553Z",
+    "candidates": 1
+  },
+  "64f1490509988d10f451546a": {
+    "title": "秒讚",
+    "author": "林桂枝",
+    "attemptedAt": "2026-04-28T12:24:26.216Z",
+    "candidates": 2
+  },
+  "677ce3031005f360c1c45a49": {
+    "title": "突圍思考",
+    "author": "조훈현",
+    "attemptedAt": "2026-04-28T12:24:28.575Z",
+    "candidates": 1
+  },
+  "679ac536330ec1c67ec1e552": {
+    "title": "美麗新世界",
+    "author": "Aldous Huxley",
+    "attemptedAt": "2026-04-28T12:24:31.030Z",
+    "candidates": 4
+  },
+  "604dbeb183b3140754f2de86": {
+    "title": "耶魯最受歡迎的金融通識課",
+    "author": "陳志武",
+    "attemptedAt": "2026-04-28T12:24:33.448Z",
+    "candidates": 1
+  },
+  "677e5d5f4582b674af2a87f4": {
+    "title": "致勝",
+    "author": "Jack Welch, Suzy Welch",
+    "attemptedAt": "2026-04-28T12:24:35.175Z",
+    "candidates": 1
+  },
+  "604dbae4c5ecf3057d96ebf8": {
+    "title": "致富心態",
+    "author": "Morgan Housel",
+    "attemptedAt": "2026-04-28T12:24:36.890Z",
+    "candidates": 1
+  },
+  "68ce5002206409bdd5708676": {
+    "title": "致富的心魔",
+    "author": "Andrew Wilkinson",
+    "attemptedAt": "2026-04-28T12:24:38.689Z",
+    "candidates": 2
+  },
+  "671a76e787cffe570ef23473": {
+    "title": "致富覺察",
+    "author": "郝旭烈",
+    "attemptedAt": "2026-04-28T12:24:41.141Z",
+    "candidates": 1
+  },
+  "6635d1e14da593769fa23c5e": {
+    "title": "要獨立老，不要孤獨老",
+    "author": "洪雪珍",
+    "attemptedAt": "2026-04-28T12:24:43.491Z",
+    "candidates": 1
+  },
+  "6890c6b3048c49695e13dda0": {
+    "title": "重口味心理學",
+    "author": "牧之",
+    "attemptedAt": "2026-04-28T12:24:45.201Z",
+    "candidates": 1
+  },
+  "67c71e5612144d0a53c1c9e8": {
+    "title": "重要事，明天做",
+    "author": "Mark Forster",
+    "attemptedAt": "2026-04-28T12:24:47.078Z",
+    "candidates": 1
+  },
+  "65abd3de9466afd9831a16a3": {
+    "title": "重啟人生",
+    "author": "Arthur C. Brooks",
+    "attemptedAt": "2026-04-28T12:24:49.415Z",
+    "candidates": 2
+  },
+  "679c18a46af1903f1d465aba": {
+    "title": "重點",
+    "author": "Steve Woodruff",
+    "attemptedAt": "2026-04-28T12:24:51.026Z",
+    "candidates": 0
+  },
+  "6890c796048c49695e13dda9": {
+    "title": "面對恐懼的勇氣",
+    "author": "Ruth Soukup",
+    "attemptedAt": "2026-04-28T12:24:53.467Z",
+    "candidates": 3
+  },
+  "60c0d32b6f1ea21225607ae1": {
+    "title": "面對情緒攻擊的勇氣",
+    "author": "水島廣子",
+    "attemptedAt": "2026-04-28T12:24:55.795Z",
+    "candidates": 0
+  },
+  "6635a9df3dbf89da4e40f0bf": {
+    "title": "韭菜的自我修養",
+    "author": "李笑來",
+    "attemptedAt": "2026-04-28T12:24:57.448Z",
+    "candidates": 1
+  },
+  "641a57209c387d6577eaf56b": {
+    "title": "風險之書",
+    "author": "peter bernstein",
+    "attemptedAt": "2026-04-28T12:24:59.920Z",
+    "candidates": 1
+  },
+  "65028214630c92587620c855": {
+    "title": "個人品牌",
+    "author": "何則文",
+    "attemptedAt": "2026-04-28T12:25:02.314Z",
+    "candidates": 0
+  },
+  "658fbf44adf4f22dfa680d6c": {
+    "title": "個人品牌獲利",
+    "author": "李洛克",
+    "attemptedAt": "2026-04-28T12:25:07.145Z",
+    "candidates": 1
+  },
+  "64d49da0fb0c1b477c490c61": {
+    "title": "個人無限公司",
+    "author": "moto",
+    "attemptedAt": "2026-04-28T12:25:09.506Z",
+    "candidates": 0
+  },
+  "662122c9ee3c8147961fda64": {
+    "title": "倫敦商學院教授的25堂MBA課",
+    "author": "Julian Birkinshaw, Ken Mark",
+    "attemptedAt": "2026-04-28T12:25:11.111Z",
+    "candidates": 0
+  },
+  "62034b6f363345770dce8564": {
+    "title": "剛剛好的不努力",
+    "author": "井上智介",
+    "attemptedAt": "2026-04-28T12:25:13.388Z",
+    "candidates": 0
+  },
+  "6436d6b3bb412b7612cc5e62": {
+    "title": "原力效應",
+    "author": "愛瑞克",
+    "attemptedAt": "2026-04-28T12:25:15.052Z",
+    "candidates": 1
+  },
+  "6773596a45bbc28ed89b518b": {
+    "title": "原子技巧",
+    "author": "Adaira Landry MD , Resa E. Lewiss MD",
+    "attemptedAt": "2026-04-28T12:25:16.723Z",
+    "candidates": 0
+  },
+  "64eb05e4f54f5e4a5518a2cf": {
+    "title": "原子時間",
+    "author": "Ryu Hanbin",
+    "attemptedAt": "2026-04-28T12:25:19.271Z",
+    "candidates": 0
+  },
+  "63c4cdc281dfb07edf0219ef": {
+    "title": "原子習慣",
+    "author": "James Clear",
+    "attemptedAt": "2026-04-28T12:25:20.939Z",
+    "candidates": 1
+  },
+  "6735de2837dad2c351f94049": {
+    "title": "原生家庭木馬快篩",
+    "author": "李欣頻",
+    "attemptedAt": "2026-04-28T12:25:22.788Z",
+    "candidates": 1
+  },
+  "67aaabd87ba94418fe04f4b4": {
+    "title": "原始碼",
+    "author": "Bill Gates",
+    "attemptedAt": "2026-04-28T12:25:25.177Z",
+    "candidates": 0
+  },
+  "66dc3a5882186fecc36e66be": {
+    "title": "原則",
+    "author": "Ray Dalio",
+    "attemptedAt": "2026-04-28T12:25:27.116Z",
+    "candidates": 2
+  },
+  "661e7a719e57c4685fdc376f": {
+    "title": "哪有工作不委屈，不工作你會更委屈",
+    "author": "洪雪珍",
+    "attemptedAt": "2026-04-28T12:25:28.835Z",
+    "candidates": 4
+  },
+  "690818aa55b6db98c6a32c55": {
+    "title": "哲學，為人生煩惱找答案",
+    "author": "황진규",
+    "attemptedAt": "2026-04-28T12:25:30.499Z",
+    "candidates": 0
+  },
+  "60c0d3586f1ea21225607ae2": {
+    "title": "哲學是職場上最有效的武器",
+    "author": "山口周",
+    "attemptedAt": "2026-04-28T12:25:32.843Z",
+    "candidates": 0
+  },
+  "6509324f305ca75f14b999bb": {
+    "title": "唐鳳的破框思考力",
+    "author": "唐鳳, 楊倩蓉",
+    "attemptedAt": "2026-04-28T12:25:34.639Z",
+    "candidates": 0
+  },
+  "66cdbac4df3d6768b2b4a4d1": {
+    "title": "娛樂至死",
+    "author": "Neil Postman",
+    "attemptedAt": "2026-04-28T12:25:36.985Z",
+    "candidates": 0
+  },
+  "657fac227edef605b9055c42": {
+    "title": "峰值體驗",
+    "author": "汪志謙, 朱海蓓",
+    "attemptedAt": "2026-04-28T12:25:38.676Z",
+    "candidates": 1
+  },
+  "67299349ed1bb3313e14f745": {
+    "title": "峰值體驗2",
+    "author": "汪志謙, 朱海蓓",
+    "attemptedAt": "2026-04-28T12:25:40.313Z",
+    "candidates": 0
+  },
+  "673ab849fcda0076b6b5acb5": {
+    "title": "師父",
+    "author": "Norm Brodsky, Bo Burlingham",
+    "attemptedAt": "2026-04-28T12:25:42.236Z",
+    "candidates": 1
+  },
+  "64b8c25d5e848ec18f3385ad": {
+    "title": "挺身而進",
+    "author": "Sheryl Sandberg",
+    "attemptedAt": "2026-04-28T12:25:43.917Z",
+    "candidates": 2
+  },
+  "66b0d75e2dac42b2f503f6b3": {
+    "title": "旁觀者",
+    "author": "Peter F. Drucker",
+    "attemptedAt": "2026-04-28T12:25:45.650Z",
+    "candidates": 1
+  },
+  "611d30a15da5a0164f9bbde5": {
+    "title": "時間都到哪裡去了？",
+    "author": "Steven Griffith",
+    "attemptedAt": "2026-04-28T12:25:47.378Z",
+    "candidates": 1
+  },
+  "66542ad6fa1de75e02bb4301": {
+    "title": "時勢",
+    "author": "小Lin",
+    "attemptedAt": "2026-04-28T12:25:49.014Z",
+    "candidates": 2
+  },
+  "65166aab2b724952bb653fda": {
+    "title": "書呆與阿宅",
+    "author": "Scott Hartley",
+    "attemptedAt": "2026-04-28T12:25:50.634Z",
+    "candidates": 1
+  },
+  "65cc22652789d12277609cfd": {
+    "title": "格局",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:25:52.178Z",
+    "candidates": 0
+  },
+  "67d50bf6f22cd1052d77aedc": {
+    "title": "泰山經濟學",
+    "author": "Will Page",
+    "attemptedAt": "2026-04-28T12:25:53.797Z",
+    "candidates": 1
+  },
+  "65b78bdb284192d8c1666bbd": {
+    "title": "浪潮之巔",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:25:55.810Z",
+    "candidates": 1
+  },
+  "65e57c03fbc0270ddcba56d7": {
+    "title": "消費社會學",
+    "author": "Peter Corrigan",
+    "attemptedAt": "2026-04-28T12:25:58.165Z",
+    "candidates": 0
+  },
+  "604dbe7f83b3140754f2de84": {
+    "title": "真希望，我25歲就懂這些事",
+    "author": "夏目俊希",
+    "attemptedAt": "2026-04-28T12:25:59.805Z",
+    "candidates": 0
+  },
+  "65f669fc4a67eac36072499a": {
+    "title": "真希望我20歲時修過這堂課",
+    "author": "中村聰一",
+    "attemptedAt": "2026-04-28T12:26:01.930Z",
+    "candidates": 0
+  },
+  "63c7580c2084fe93cec06ccb": {
+    "title": "真希望我20歲就懂的事",
+    "author": "Tina Seelig",
+    "attemptedAt": "2026-04-28T12:26:03.629Z",
+    "candidates": 3
+  },
+  "6645d48f1864d6000b504eb2": {
+    "title": "真菌微宇宙",
+    "author": "Merlin Sheldrake",
+    "attemptedAt": "2026-04-28T12:26:06.262Z",
+    "candidates": 2
+  },
+  "604db506ba7bceb1c31ef026": {
+    "title": "真確",
+    "author": "Hans Rosling",
+    "attemptedAt": "2026-04-28T12:26:07.949Z",
+    "candidates": 1
+  },
+  "6735de6137dad2c351f9404c": {
+    "title": "破框思維的技術",
+    "author": "Sheena Iyengar",
+    "attemptedAt": "2026-04-28T12:26:09.672Z",
+    "candidates": 1
+  },
+  "604db6bbe2337c1c304b2a2f": {
+    "title": "破框能力",
+    "author": "Herminia Ibarra",
+    "attemptedAt": "2026-04-28T12:26:12.032Z",
+    "candidates": 1
+  },
+  "652a608e82a48b488971fdc7": {
+    "title": "破擊假新聞",
+    "author": "蘇蘅, 陳百齡, 王淑美, 鄭宇君, 劉蕙苓",
+    "attemptedAt": "2026-04-28T12:26:14.488Z",
+    "candidates": 0
+  },
+  "6795cc90937210a4c440fbcd": {
+    "title": "神心態",
+    "author": "星涉",
+    "attemptedAt": "2026-04-28T12:26:16.042Z",
+    "candidates": 0
+  },
+  "65b78a5e284192d8c1666bb2": {
+    "title": "納瓦爾寶典",
+    "author": "Eric Jorgenson",
+    "attemptedAt": "2026-04-28T12:26:17.685Z",
+    "candidates": 1
+  },
+  "6777ea88a0609c0df831ec81": {
+    "title": "紙牌的秘密",
+    "author": "JOSTEIN GAARDER",
+    "attemptedAt": "2026-04-28T12:26:19.357Z",
+    "candidates": 0
+  },
+  "6795db468789e890adbed0ea": {
+    "title": "能自處，也能跟別人好好相處",
+    "author": "劉軒",
+    "attemptedAt": "2026-04-28T12:26:21.700Z",
+    "candidates": 2
+  },
+  "68a00be90814496a4f4b1fb4": {
+    "title": "財務自由實踐版",
+    "author": "Roger Ma, Jenn Roberts Ma",
+    "attemptedAt": "2026-04-28T12:26:24.074Z",
+    "candidates": 0
+  },
+  "6565da249b763afd77f44cd6": {
+    "title": "財富自由的整理鍊金術",
+    "author": "整理鍊金術師小印",
+    "attemptedAt": "2026-04-28T12:26:26.442Z",
+    "candidates": 2
+  },
+  "61e28ff0d39f68d832022c11": {
+    "title": "追不到夢想就創一個！",
+    "author": "鄭雅慈",
+    "attemptedAt": "2026-04-28T12:26:28.093Z",
+    "candidates": 0
+  },
+  "6513a09554601bef6c65e5a8": {
+    "title": "追劇商戰",
+    "author": "Dade Hayes, Dawn Chmielewski",
+    "attemptedAt": "2026-04-28T12:26:29.841Z",
+    "candidates": 2
+  },
+  "63f5af14aa9a9d1c1369cc04": {
+    "title": "逃避自由",
+    "author": "Erich Fromm",
+    "attemptedAt": "2026-04-28T12:26:31.959Z",
+    "candidates": 2
+  },
+  "604dbc9d83b3140754f2de71": {
+    "title": "逆向思維說話術",
+    "author": "林郁",
+    "attemptedAt": "2026-04-28T12:26:33.700Z",
+    "candidates": 0
+  },
+  "6487bd59cd71bf3c13bf3bbb": {
+    "title": "逆思維",
+    "author": "Adam Grant",
+    "attemptedAt": "2026-04-28T12:26:36.135Z",
+    "candidates": 2
+  },
+  "66d6cc7a5be1cb84e8c95cdc": {
+    "title": "逆習慣",
+    "author": "Luke Mathers",
+    "attemptedAt": "2026-04-28T12:26:37.823Z",
+    "candidates": 2
+  },
+  "6773586961c3b650e534d2fd": {
+    "title": "逆襲人生21個底層邏輯",
+    "author": "呂白",
+    "attemptedAt": "2026-04-28T12:26:39.462Z",
+    "candidates": 1
+  },
+  "66f04ce7ea6a8e91cdddb9dd": {
+    "title": "閃電擴張",
+    "author": "Reid Hoffman, Chris Yeh",
+    "attemptedAt": "2026-04-28T12:26:41.235Z",
+    "candidates": 1
+  },
+  "687ef619864f38094553509f": {
+    "title": "除了資本主義，我們有更好的方法解決當前的經濟危機嗎？",
+    "author": "Ulrike Herrmann",
+    "attemptedAt": "2026-04-28T12:26:43.249Z",
+    "candidates": 1
+  },
+  "65643ba67e561ccde9b3597c": {
+    "title": "馬斯克傳",
+    "author": "Walter Isaacson",
+    "attemptedAt": "2026-04-28T12:26:45.648Z",
+    "candidates": 1
+  },
+  "653cc148a027b07acbafd94b": {
+    "title": "馬雲：未來已來",
+    "author": "阿里巴巴集團",
+    "attemptedAt": "2026-04-28T12:26:47.518Z",
+    "candidates": 1
+  },
+  "66bb6849baadfae189cf8e9c": {
+    "title": "高手心態",
+    "author": "萬維鋼",
+    "attemptedAt": "2026-04-28T12:26:49.863Z",
+    "candidates": 2
+  },
+  "66e8de5e6b00525d84d0e234": {
+    "title": "高手決斷",
+    "author": "萬維鋼",
+    "attemptedAt": "2026-04-28T12:26:51.508Z",
+    "candidates": 1
+  },
+  "66c55bf9fa52264d2883d7b5": {
+    "title": "高手思維",
+    "author": "萬維鋼",
+    "attemptedAt": "2026-04-28T12:26:53.118Z",
+    "candidates": 1
+  },
+  "66b9c5d2b4c74a8fe111ecb5": {
+    "title": "高手相對論",
+    "author": "萬維鋼",
+    "attemptedAt": "2026-04-28T12:26:55.268Z",
+    "candidates": 1
+  },
+  "66c68ce47145a623c53a4431": {
+    "title": "高手量子力學",
+    "author": "萬維鋼",
+    "attemptedAt": "2026-04-28T12:26:56.917Z",
+    "candidates": 1
+  },
+  "66c0526ff206f31525fca580": {
+    "title": "高手學習",
+    "author": "萬維鋼",
+    "attemptedAt": "2026-04-28T12:26:59.298Z",
+    "candidates": 1
+  },
+  "66de86e9c196e8ccf2aaae10": {
+    "title": "高手賽局",
+    "author": "萬維鋼",
+    "attemptedAt": "2026-04-28T12:27:01.090Z",
+    "candidates": 0
+  },
+  "671b85372fe0f360132ac79b": {
+    "title": "高成長思維",
+    "author": "Reid Hoffman, June Cohen, Deron Triff",
+    "attemptedAt": "2026-04-28T12:27:03.027Z",
+    "candidates": 0
+  },
+  "67c6606bb7febf2f595a5b2c": {
+    "title": "高效原力",
+    "author": "Dr Ali Abdaal",
+    "attemptedAt": "2026-04-28T12:27:07.239Z",
+    "candidates": 0
+  },
+  "66e637e6e4ab1b315a21fa50": {
+    "title": "高效經理人手冊",
+    "author": "David Dodson",
+    "attemptedAt": "2026-04-28T12:27:10.216Z",
+    "candidates": 1
+  },
+  "68aefb8cc7cac76711c5e904": {
+    "title": "高效槓桿力",
+    "author": "Dan Heath",
+    "attemptedAt": "2026-04-28T12:27:12.380Z",
+    "candidates": 0
+  },
+  "65264bc1e27930538b900116": {
+    "title": "高敏感是種天賦3",
+    "author": "Ilse Sand",
+    "attemptedAt": "2026-04-28T12:27:14.635Z",
+    "candidates": 0
+  },
+  "671119e9fcdd4c26c4ff21a4": {
+    "title": "高產出的本事",
+    "author": "劉奕酉",
+    "attemptedAt": "2026-04-28T12:27:16.363Z",
+    "candidates": 1
+  },
+  "663afc6949e412d1657175d5": {
+    "title": "高勝率創新",
+    "author": "Safi Bahcall",
+    "attemptedAt": "2026-04-28T12:27:18.785Z",
+    "candidates": 1
+  },
+  "62ef1bc5a4e691869019eda5": {
+    "title": "高勝算決策",
+    "author": "Annie Duke",
+    "attemptedAt": "2026-04-28T12:27:20.473Z",
+    "candidates": 2
+  },
+  "66557af3ff6764860c205e49": {
+    "title": "高勝算決策2",
+    "author": "Annie Duke",
+    "attemptedAt": "2026-04-28T12:27:22.183Z",
+    "candidates": 1
+  },
+  "68b55327a9f66afead8bce08": {
+    "title": "高勝算的本事",
+    "author": "劉奕酉",
+    "attemptedAt": "2026-04-28T12:27:23.869Z",
+    "candidates": 1
+  },
+  "65ae449aaab491004caf9731": {
+    "title": "高績效心智",
+    "author": "Morten T. Hansen",
+    "attemptedAt": "2026-04-28T12:27:25.742Z",
+    "candidates": 2
+  },
+  "6799dc27832a330d259ec1f1": {
+    "title": "假裝不緊張就贏一半",
+    "author": "內藤誼人",
+    "attemptedAt": "2026-04-28T12:27:27.375Z",
+    "candidates": 0
+  },
+  "66d73635f7eb93822ac86458": {
+    "title": "假說思考",
+    "author": "內田和成",
+    "attemptedAt": "2026-04-28T12:27:28.934Z",
+    "candidates": 0
+  },
+  "660d00c7b78cd325199d2876": {
+    "title": "做一個簡單的好人",
+    "author": "許峰源",
+    "attemptedAt": "2026-04-28T12:27:30.530Z",
+    "candidates": 1
+  },
+  "65b117538910ebef95757ef2": {
+    "title": "做人要好心，不是好欺負",
+    "author": "緒方俊雄",
+    "attemptedAt": "2026-04-28T12:27:32.317Z",
+    "candidates": 0
+  },
+  "64a81ed468142909478601fc": {
+    "title": "做自己的生命設計師",
+    "author": "Bill Burnett, Dave Evans",
+    "attemptedAt": "2026-04-28T12:27:34.331Z",
+    "candidates": 1
+  },
+  "670688af8ec22b862eb76eb5": {
+    "title": "做書的人",
+    "author": "陳雨汝",
+    "attemptedAt": "2026-04-28T12:27:36.026Z",
+    "candidates": 1
+  },
+  "604dbd2083b3140754f2de77": {
+    "title": "做情緒的最高主宰",
+    "author": "王光波",
+    "attemptedAt": "2026-04-28T12:27:37.675Z",
+    "candidates": 1
+  },
+  "674d1cd91a74cf2bcba8b0e3": {
+    "title": "做最好的自己",
+    "author": "李開復",
+    "attemptedAt": "2026-04-28T12:27:39.373Z",
+    "candidates": 1
+  },
+  "6890c7d6048c49695e13ddab": {
+    "title": "停止拖延的情緒行為動力學",
+    "author": "Peter Hollins",
+    "attemptedAt": "2026-04-28T12:27:45.634Z",
+    "candidates": 1
+  },
+  "66d72ae2f7eb93822ac86416": {
+    "title": "停損的勝算",
+    "author": "Annie Duke",
+    "attemptedAt": "2026-04-28T12:27:47.440Z",
+    "candidates": 1
+  },
+  "68a2a015537cefd11b4d9751": {
+    "title": "偽科學檢驗站",
+    "author": "林慶順",
+    "attemptedAt": "2026-04-28T12:27:49.297Z",
+    "candidates": 1
+  },
+  "66a5d8e44aaffdc1c8dafe59": {
+    "title": "動機迷思",
+    "author": "Jeff Haden",
+    "attemptedAt": "2026-04-28T12:27:51.669Z",
+    "candidates": 0
+  },
+  "6805172662dcda4d2f870f3d": {
+    "title": "區塊鏈的衝擊",
+    "author": "ビットバンク株式会社, 『ブロックチェーンの衝撃』編集委員会",
+    "attemptedAt": "2026-04-28T12:27:53.952Z",
+    "candidates": 0
+  },
+  "6808f66c139c3e2f7bd9e445": {
+    "title": "區塊鏈社會學",
+    "author": "高重建",
+    "attemptedAt": "2026-04-28T12:27:56.432Z",
+    "candidates": 2
+  },
+  "679b1330f296ae995309458f": {
+    "title": "區塊鏈革命",
+    "author": "Don Tapscott, Alex Tapscott",
+    "attemptedAt": "2026-04-28T12:27:58.105Z",
+    "candidates": 1
+  },
+  "679c18057c946d29b4a7cd71": {
+    "title": "區塊鏈NFT與Web3實務應用",
+    "author": "李昇暾, 詹智安",
+    "attemptedAt": "2026-04-28T12:28:00.359Z",
+    "candidates": 1
+  },
+  "66d730c4f7eb93822ac8641b": {
+    "title": "商業思維 BUSINESS THINKING",
+    "author": "游舒帆",
+    "attemptedAt": "2026-04-28T12:28:02.835Z",
+    "candidates": 2
+  },
+  "6572e35f563133f4ab060ad6": {
+    "title": "商業洞察力",
+    "author": "劉潤",
+    "attemptedAt": "2026-04-28T12:28:04.505Z",
+    "candidates": 1
+  },
+  "6735deea37dad2c351f9404f": {
+    "title": "商業書10倍高效閱讀法",
+    "author": "羽田康祐　k_bird",
+    "attemptedAt": "2026-04-28T12:28:06.314Z",
+    "candidates": 1
+  },
+  "662e47dd0b3f789e062ae543": {
+    "title": "商業模式大全",
+    "author": "根來龍之",
+    "attemptedAt": "2026-04-28T12:28:08.660Z",
+    "candidates": 0
+  },
+  "66b30668a352a0730838bfa5": {
+    "title": "商業模式轉型",
+    "author": "Patrick Van Der Pijl, Justin Lokitz, Roland Wijnen",
+    "attemptedAt": "2026-04-28T12:28:11.098Z",
+    "candidates": 0
+  },
+  "652e5d6781f996a48cc74107": {
+    "title": "商業簡史",
+    "author": "劉潤",
+    "attemptedAt": "2026-04-28T12:28:14.053Z",
+    "candidates": 1
+  },
+  "669de8251c245948746c5070": {
+    "title": "商學院沒教的30堂創業課",
+    "author": "曾國棟",
+    "attemptedAt": "2026-04-28T12:28:15.963Z",
+    "candidates": 1
+  },
+  "66dedba2b282f2c26cbfca50": {
+    "title": "啓發",
+    "author": "羅振宇",
+    "attemptedAt": "2026-04-28T12:28:18.226Z",
+    "candidates": 0
+  },
+  "6052bdf5eda9d9b6a116f746": {
+    "title": "國際觀的第一本書",
+    "author": "劉必榮",
+    "attemptedAt": "2026-04-28T12:28:20.576Z",
+    "candidates": 1
+  },
+  "68aefbfac7cac76711c5e907": {
+    "title": "執行長，請問什麼是工作？",
+    "author": "高東真",
+    "attemptedAt": "2026-04-28T12:28:22.221Z",
+    "candidates": 1
+  },
+  "66c414cbd7b09515b7e0c99f": {
+    "title": "執行長日記",
+    "author": "Steven Bartlett",
+    "attemptedAt": "2026-04-28T12:28:23.937Z",
+    "candidates": 1
+  },
+  "6868cd6ff3e85c7e83308d11": {
+    "title": "執行長學習手記",
+    "author": "David Novak, Lari Bishop",
+    "attemptedAt": "2026-04-28T12:28:25.714Z",
+    "candidates": 0
+  },
+  "666c34ddac4af4797431d888": {
+    "title": "堅持不懈",
+    "author": "John C. Bogle",
+    "attemptedAt": "2026-04-28T12:28:28.085Z",
+    "candidates": 1
+  },
+  "671df4807bb9af955d1de5ec": {
+    "title": "將平凡的事做得不平凡",
+    "author": "羅振宇",
+    "attemptedAt": "2026-04-28T12:28:29.725Z",
+    "candidates": 1
+  },
+  "67401647047425d526238138": {
+    "title": "專家機密",
+    "author": "Russell Brunson",
+    "attemptedAt": "2026-04-28T12:28:31.480Z",
+    "candidates": 2
+  },
+  "64ef2b896791365199c8842c": {
+    "title": "專案管理",
+    "author": "郝旭烈",
+    "attemptedAt": "2026-04-28T12:28:33.209Z",
+    "candidates": 1
+  },
+  "6577ea705ab7ab7764ab6e96": {
+    "title": "常勝者的策略",
+    "author": "松田久一",
+    "attemptedAt": "2026-04-28T12:28:34.811Z",
+    "candidates": 0
+  },
+  "679af0f22a64f9295a5a329a": {
+    "title": "常勝思考",
+    "author": "大川隆法",
+    "attemptedAt": "2026-04-28T12:28:36.476Z",
+    "candidates": 4
+  },
+  "609a57770a37513fca952e2a": {
+    "title": "康乃爾最經典的思考邏輯課",
+    "author": "Thomas Gilovich",
+    "attemptedAt": "2026-04-28T12:28:38.100Z",
+    "candidates": 1
+  },
+  "6748a31733b2fd08631ce04f": {
+    "title": "張忠謀自傳：上冊",
+    "author": "張忠謀",
+    "attemptedAt": "2026-04-28T12:28:39.870Z",
+    "candidates": 1
+  },
+  "6748a33533b2fd08631ce051": {
+    "title": "張忠謀自傳：下冊",
+    "author": "張忠謀",
+    "attemptedAt": "2026-04-28T12:28:41.556Z",
+    "candidates": 1
+  },
+  "6053780810e446525183753b": {
+    "title": "從0.1秒的微表情洞察心思:看透臉部無法克制的微表情心理學",
+    "author": "林慧茹",
+    "attemptedAt": "2026-04-28T12:28:43.126Z",
+    "candidates": 0
+  },
+  "6267d4543f10bb7c3f78b489": {
+    "title": "從0到1",
+    "author": "Peter Thiel, Blake Masters",
+    "attemptedAt": "2026-04-28T12:28:44.966Z",
+    "candidates": 1
+  },
+  "64be1b2c9fcde35827f2cf2a": {
+    "title": "從1%的選擇開始，去做你真正渴望的事",
+    "author": "Allyson Lewis",
+    "attemptedAt": "2026-04-28T12:28:47.308Z",
+    "candidates": 1
+  },
+  "664aaf4e34f0e71365b02849": {
+    "title": "從今天開始，請用左手吃飯",
+    "author": "Rohit Bhargava",
+    "attemptedAt": "2026-04-28T12:28:49.538Z",
+    "candidates": 0
+  },
+  "6144249d255794211fde501e": {
+    "title": "從此不再壓力山大",
+    "author": "蘇益賢",
+    "attemptedAt": "2026-04-28T12:28:51.165Z",
+    "candidates": 1
+  },
+  "682d7e9baa3ee96b5afbd8cd": {
+    "title": "從邊緣到核心",
+    "author": "史欽泰, 陳添枝, 吳淑敏",
+    "attemptedAt": "2026-04-28T12:28:53.119Z",
+    "candidates": 1
+  },
+  "642bc9bd5c70a2b0959f9dbb": {
+    "title": "從A到A+",
+    "author": "Jim Collins",
+    "attemptedAt": "2026-04-28T12:28:54.750Z",
+    "candidates": 0
+  },
+  "688cbf1e58e4da4d67ab0152": {
+    "title": "情緒致勝",
+    "author": "David DeSteno",
+    "attemptedAt": "2026-04-28T12:28:57.042Z",
+    "candidates": 1
+  },
+  "67f669362e8f2f15028c2eca": {
+    "title": "情緒價值",
+    "author": "蔡鈺",
+    "attemptedAt": "2026-04-28T12:28:59.374Z",
+    "candidates": 1
+  },
+  "682d203e6cbce705210446dc": {
+    "title": "情緒賽局",
+    "author": "Eyal Winter",
+    "attemptedAt": "2026-04-28T12:29:03.374Z",
+    "candidates": 0
+  },
+  "63a80942ef681afd487a28af": {
+    "title": "情緒靈敏力",
+    "author": "Susan David",
+    "attemptedAt": "2026-04-28T12:29:05.237Z",
+    "candidates": 1
+  },
+  "64d624b904fa007cdc7e0b74": {
+    "title": "排名詭計",
+    "author": "PÉTER ÉRDI",
+    "attemptedAt": "2026-04-28T12:29:06.903Z",
+    "candidates": 1
+  },
+  "60bd75feab385ebdf4b8ab5f": {
+    "title": "掠食者思考",
+    "author": "Dave Trott",
+    "attemptedAt": "2026-04-28T12:29:13.147Z",
+    "candidates": 1
+  },
+  "668a50501cfe8968fe041fee": {
+    "title": "接單人生",
+    "author": "Alexandrea J. Ravenelle",
+    "attemptedAt": "2026-04-28T12:29:15.711Z",
+    "candidates": 1
+  },
+  "67833b1dbaaa9ef586429e5f": {
+    "title": "控制邊緣",
+    "author": "Mustafa Suleyman , Michael Bhaskar",
+    "attemptedAt": "2026-04-28T12:29:17.996Z",
+    "candidates": 1
+  },
+  "65c787a7a10416fc4ee0f812": {
+    "title": "控場力",
+    "author": "三枝孝臣",
+    "attemptedAt": "2026-04-28T12:29:20.238Z",
+    "candidates": 0
+  },
+  "6777ea33a0609c0df831ec7e": {
+    "title": "推力",
+    "author": "Richard H. Thaler, Cass R. Sunstein",
+    "attemptedAt": "2026-04-28T12:29:22.567Z",
+    "candidates": 1
+  },
+  "666832b7737c58b0ab9de0cf": {
+    "title": "教練",
+    "author": "Eric Schmidt, Jonathan Rosenberg, Alan Eagle",
+    "attemptedAt": "2026-04-28T12:29:24.961Z",
+    "candidates": 2
+  },
+  "66dc3b2d82186fecc36e66c9": {
+    "title": "教學的技術",
+    "author": "王永福",
+    "attemptedAt": "2026-04-28T12:29:27.380Z",
+    "candidates": 4
+  },
+  "62677ad6188b7ccefbc792f6": {
+    "title": "斜槓的50道難題",
+    "author": "安納金, 愛瑞克, 黃常德",
+    "attemptedAt": "2026-04-28T12:29:29.802Z",
+    "candidates": 1
+  },
+  "604db52bba7bceb1c31ef028": {
+    "title": "斜槓青年",
+    "author": "Susan Kuang",
+    "attemptedAt": "2026-04-28T12:29:31.438Z",
+    "candidates": 2
+  },
+  "61593f3060105d26fd81bbee": {
+    "title": "斜槓青年實踐版",
+    "author": "Susan Kuang",
+    "attemptedAt": "2026-04-28T12:29:33.872Z",
+    "candidates": 1
+  },
+  "604db5ddba7bceb1c31ef02e": {
+    "title": "斜槓時代的高效閱讀法",
+    "author": "山口周",
+    "attemptedAt": "2026-04-28T12:29:36.204Z",
+    "candidates": 0
+  },
+  "64ecc98c2ac0f45c85629cd0": {
+    "title": "斜槓族的13個原子習慣",
+    "author": "王俊凱, Anderson, 小薇, Joè, 喬王",
+    "attemptedAt": "2026-04-28T12:29:38.631Z",
+    "candidates": 0
+  },
+  "66759b08b5edb371bfab8365": {
+    "title": "梅迪奇效應",
+    "author": "Frans Johansson",
+    "attemptedAt": "2026-04-28T12:29:40.190Z",
+    "candidates": 0
+  },
+  "66584ace518e424f02810d5a": {
+    "title": "欲望分子多巴胺",
+    "author": "Daniel Z. Lieberman, Michael E. Long",
+    "attemptedAt": "2026-04-28T12:29:42.542Z",
+    "candidates": 1
+  },
+  "675fd4b7c0568b2966091182": {
+    "title": "深刻認識一個人",
+    "author": "David Brooks",
+    "attemptedAt": "2026-04-28T12:29:44.884Z",
+    "candidates": 1
+  },
+  "613db9827e072b63c95e9a10": {
+    "title": "深度工作力",
+    "author": "Cal Newport",
+    "attemptedAt": "2026-04-28T12:29:46.583Z",
+    "candidates": 2
+  },
+  "65cce02791f4f08bacdfda8d": {
+    "title": "深度思維",
+    "author": "葉修",
+    "attemptedAt": "2026-04-28T12:29:48.559Z",
+    "candidates": 0
+  },
+  "64ecb6f0967ee96cc5554987": {
+    "title": "深度數位大掃除",
+    "author": "Cal Newport",
+    "attemptedAt": "2026-04-28T12:29:50.173Z",
+    "candidates": 0
+  },
+  "668f6d69f733b4d5ff7c3cee": {
+    "title": "深度學習力",
+    "author": "Cal Newport",
+    "attemptedAt": "2026-04-28T12:29:51.843Z",
+    "candidates": 1
+  },
+  "667c3b188d8dea1e9957a635": {
+    "title": "深度職場力",
+    "author": "Cal Newport",
+    "attemptedAt": "2026-04-28T12:29:54.183Z",
+    "candidates": 0
+  },
+  "67a4bda48ae64795f34bfbbe": {
+    "title": "深奧的簡潔",
+    "author": "John Gribbin",
+    "attemptedAt": "2026-04-28T12:29:55.895Z",
+    "candidates": 1
+  },
+  "665c4ffe812b7f52bd2dec2a": {
+    "title": "混亂的中程",
+    "author": "Scott Belsky",
+    "attemptedAt": "2026-04-28T12:29:57.546Z",
+    "candidates": 1
+  },
+  "68734e246846242eea21f9b6": {
+    "title": "清單革命",
+    "author": "Atul Gawande",
+    "attemptedAt": "2026-04-28T12:29:59.202Z",
+    "candidates": 0
+  },
+  "6067e633c9a3eb4e1ffaeee7": {
+    "title": "現代草民哲學讀本",
+    "author": "沃草烙哲學作者群",
+    "attemptedAt": "2026-04-28T12:30:01.135Z",
+    "candidates": 0
+  },
+  "6794466db2bd9462e71f29e2": {
+    "title": "現在的工作方式還能持續多久？",
+    "author": "本田直之, 四角大輔",
+    "attemptedAt": "2026-04-28T12:30:05.339Z",
+    "candidates": 0
+  },
+  "683da3bab354667a69947597": {
+    "title": "理科工作術",
+    "author": "井下田久幸",
+    "attemptedAt": "2026-04-28T12:30:08.564Z",
+    "candidates": 1
+  },
+  "6680139b3ec77d663ecd560e": {
+    "title": "理財零基礎",
+    "author": "田口智隆",
+    "attemptedAt": "2026-04-28T12:30:10.822Z",
+    "candidates": 0
+  },
+  "65d6d2e7385f88d7175f282e": {
+    "title": "甜與權力",
+    "author": "Sidney W. Mintz",
+    "attemptedAt": "2026-04-28T12:30:12.416Z",
+    "candidates": 0
+  },
+  "60c05b8819503a07e419e69f": {
+    "title": "異常流行幻象與群眾瘋狂",
+    "author": "Charles Mackay",
+    "attemptedAt": "2026-04-28T12:30:14.806Z",
+    "candidates": 1
+  },
+  "6710fff7b5078e507a434da2": {
+    "title": "異數",
+    "author": "Malcolm Gladwell",
+    "attemptedAt": "2026-04-28T12:30:16.500Z",
+    "candidates": 1
+  },
+  "64f1a5206df2a7ab4deb2ff8": {
+    "title": "異類矽谷",
+    "author": "鱸魚",
+    "attemptedAt": "2026-04-28T12:30:18.162Z",
+    "candidates": 1
+  },
+  "66bf0075921e3c1581444455": {
+    "title": "第一次工作就該懂",
+    "author": "Reid Hoffman, Ben Casnocha",
+    "attemptedAt": "2026-04-28T12:30:20.042Z",
+    "candidates": 1
+  },
+  "611d30e05da5a0164f9bbde8": {
+    "title": "第七感",
+    "author": "Daniel J. Siegel",
+    "attemptedAt": "2026-04-28T12:30:21.689Z",
+    "candidates": 1
+  },
+  "625b93883d15246f9bf9e823": {
+    "title": "第二印象",
+    "author": "內藤誼人",
+    "attemptedAt": "2026-04-28T12:30:23.590Z",
+    "candidates": 0
+  },
+  "6608dc865553a34210266ef9": {
+    "title": "第八個習慣",
+    "author": "Stephen R. Covey",
+    "attemptedAt": "2026-04-28T12:30:25.433Z",
+    "candidates": 0
+  },
+  "664aaf9e34f0e71365b0284c": {
+    "title": "細心體貼的人最受歡迎，而且諸事順遂",
+    "author": "松澤萬紀",
+    "attemptedAt": "2026-04-28T12:30:27.718Z",
+    "candidates": 0
+  },
+  "680b1e19bc678360e4b34c65": {
+    "title": "細胞之歌",
+    "author": "Siddhartha Mukherjee",
+    "attemptedAt": "2026-04-28T12:30:29.451Z",
+    "candidates": 1
+  },
+  "674d2394aacc7ff99d4f6572": {
+    "title": "終局思維",
+    "author": "Shane Parrish",
+    "attemptedAt": "2026-04-28T12:30:31.144Z",
+    "candidates": 1
+  },
+  "653cbf9b8b82eeb4e04a59d4": {
+    "title": "終於，我可以舒服的怕生",
+    "author": "午堂登紀雄",
+    "attemptedAt": "2026-04-28T12:30:33.530Z",
+    "candidates": 1
+  },
+  "604db58eba7bceb1c31ef02a": {
+    "title": "終結平庸",
+    "author": "Todd Rose",
+    "attemptedAt": "2026-04-28T12:30:35.217Z",
+    "candidates": 1
+  },
+  "64f5431455c3657b98c7407b": {
+    "title": "終結拖延，擺脫焦慮，無論誰都給你高評價的「時間控」",
+    "author": "Phoebe Gavin",
+    "attemptedAt": "2026-04-28T12:30:37.613Z",
+    "candidates": 1
+  },
+  "6603b1e7a5d6f136e3d4410d": {
+    "title": "習慣力",
+    "author": "Wendy Wood",
+    "attemptedAt": "2026-04-28T12:30:39.413Z",
+    "candidates": 1
+  },
+  "66110282420eadaffc7a9d3b": {
+    "title": "莫斯科紳士",
+    "author": "Amor Towles",
+    "attemptedAt": "2026-04-28T12:30:41.101Z",
+    "candidates": 2
+  },
+  "661e2e970074a7f957b2ecf9": {
+    "title": "被支持的力量",
+    "author": "許峰源",
+    "attemptedAt": "2026-04-28T12:30:42.770Z",
+    "candidates": 1
+  },
+  "604db8e7e2337c1c304b2a41": {
+    "title": "被討厭的勇氣 二部曲完結篇",
+    "author": "岸見一郎",
+    "attemptedAt": "2026-04-28T12:30:44.459Z",
+    "candidates": 2
+  },
+  "685eb6cd17095d5677ae3aa2": {
+    "title": "被財神爺喜歡到怕的方法",
+    "author": "心理諮商師masa",
+    "attemptedAt": "2026-04-28T12:30:46.069Z",
+    "candidates": 0
+  },
+  "653d174c0bb73f49805916a5": {
+    "title": "被壟斷的心智",
+    "author": "Franklin Foer",
+    "attemptedAt": "2026-04-28T12:30:47.799Z",
+    "candidates": 1
+  },
+  "65608ad9a160c626889da745": {
+    "title": "設計思考改造世界",
+    "author": "Tim Brown",
+    "attemptedAt": "2026-04-28T12:30:49.583Z",
+    "candidates": 1
+  },
+  "6795dabc8789e890adbed0e5": {
+    "title": "設限，才有好關係",
+    "author": "Nedra Glover Tawwab",
+    "attemptedAt": "2026-04-28T12:30:51.471Z",
+    "candidates": 1
+  },
+  "6775ee27ef75407600fb4939": {
+    "title": "軟技能",
+    "author": "劉潤, 李笑來, 萬維綱, 吳軍, 劉擎, 薛兆豐",
+    "attemptedAt": "2026-04-28T12:30:53.229Z",
+    "candidates": 0
+  },
+  "653f641fce4160807d65243b": {
+    "title": "軟能力",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:30:55.467Z",
+    "candidates": 1
+  },
+  "65f13b21a365bf43ee14dd24": {
+    "title": "這一天過得很充實",
+    "author": "Laura Vanderkam",
+    "attemptedAt": "2026-04-28T12:30:57.237Z",
+    "candidates": 1
+  },
+  "670480aabc5c3f111f44a88b": {
+    "title": "這一生，你想留下什麼？",
+    "author": "John L. Hennessy",
+    "attemptedAt": "2026-04-28T12:30:59.504Z",
+    "candidates": 1
+  },
+  "65fc003769e8b4fff373f8f3": {
+    "title": "這世界，是留給膽子大的人",
+    "author": "洪雪珍",
+    "attemptedAt": "2026-04-28T12:31:01.956Z",
+    "candidates": 3
+  },
+  "60628d0151575b72ba757b9c": {
+    "title": "這個世界沒欠你",
+    "author": "慧超",
+    "attemptedAt": "2026-04-28T12:31:04.505Z",
+    "candidates": 1
+  },
+  "652bf76bc75d270daf3ff9fb": {
+    "title": "這個世界運作的真相",
+    "author": "Vaclav Smil",
+    "attemptedAt": "2026-04-28T12:31:07.079Z",
+    "candidates": 1
+  },
+  "689da4c86d2c42ffb09a596b": {
+    "title": "這個世界爛透了，我們動手做個好的吧！",
+    "author": "Jean Case",
+    "attemptedAt": "2026-04-28T12:31:08.788Z",
+    "candidates": 0
+  },
+  "6271f8295c568406e3e8284a": {
+    "title": "這麼做，就對了！",
+    "author": "Randall Munroe",
+    "attemptedAt": "2026-04-28T12:31:10.490Z",
+    "candidates": 2
+  },
+  "664ab0ba34f0e71365b02852": {
+    "title": "這樣帶人，廢材也能變人才！",
+    "author": "池本克之",
+    "attemptedAt": "2026-04-28T12:31:12.041Z",
+    "candidates": 1
+  },
+  "66c7fde051ab06ab3e04b435": {
+    "title": "這輩子，只能平庸過日子？",
+    "author": "Chad E. Cooper",
+    "attemptedAt": "2026-04-28T12:31:14.387Z",
+    "candidates": 0
+  },
+  "65fd6b304152ca2b8f0bccd5": {
+    "title": "通往財富自由之路",
+    "author": "李笑來",
+    "attemptedAt": "2026-04-28T12:31:16.110Z",
+    "candidates": 1
+  },
+  "66e00c5e8f0adc47d6441210": {
+    "title": "連結",
+    "author": "Yuval Noah Harari",
+    "attemptedAt": "2026-04-28T12:31:17.850Z",
+    "candidates": 1
+  },
+  "66840f9af0c7a018f03060f7": {
+    "title": "陰翳禮讚",
+    "author": "谷崎潤一郎",
+    "attemptedAt": "2026-04-28T12:31:19.478Z",
+    "candidates": 4
+  },
+  "6548967a23bec1787df606bc": {
+    "title": "雪球",
+    "author": "Alice Schroeder",
+    "attemptedAt": "2026-04-28T12:31:21.351Z",
+    "candidates": 1
+  },
+  "66759ae6b5edb371bfab8362": {
+    "title": "雪球速讀法",
+    "author": "宇都出雅巳",
+    "attemptedAt": "2026-04-28T12:31:22.975Z",
+    "candidates": 0
+  },
+  "664cbfc161f4e433a63add85": {
+    "title": "頂尖人士這樣解決問題",
+    "author": "流川美加",
+    "attemptedAt": "2026-04-28T12:31:25.379Z",
+    "candidates": 1
+  },
+  "64f2daa38f9ec18d15b004d7": {
+    "title": "頂尖業務有九成靠劇本",
+    "author": "加賀田裕之",
+    "attemptedAt": "2026-04-28T12:31:27.779Z",
+    "candidates": 1
+  },
+  "674a7bf68dab1e580353283f": {
+    "title": "麥可喬丹傳",
+    "author": "Roland Lazenby",
+    "attemptedAt": "2026-04-28T12:31:29.458Z",
+    "candidates": 1
+  },
+  "6635d13139c68d5cafe111f3": {
+    "title": "麥肯錫主管意見回饋術",
+    "author": "服部周作",
+    "attemptedAt": "2026-04-28T12:31:31.127Z",
+    "candidates": 1
+  },
+  "6721192890febd07e793eb81": {
+    "title": "麥肯錫認證的執行長思維",
+    "author": "Carolyn Dewar, Scott Keller, Vikram Malhotra",
+    "attemptedAt": "2026-04-28T12:31:32.889Z",
+    "candidates": 1
+  },
+  "65c35466bbdde3eb17ac5068": {
+    "title": "最好的管理是相互成就",
+    "author": "吉田素文",
+    "attemptedAt": "2026-04-28T12:31:34.458Z",
+    "candidates": 0
+  },
+  "66e3857ee39dbff8dfe64c8f": {
+    "title": "最有生產力的一年",
+    "author": "Chris Bailey",
+    "attemptedAt": "2026-04-28T12:31:36.175Z",
+    "candidates": 1
+  },
+  "67b56f6c6f06348246de6741": {
+    "title": "最佳狀態",
+    "author": "Daniel Goleman, Cary Cherniss",
+    "attemptedAt": "2026-04-28T12:31:38.558Z",
+    "candidates": 0
+  },
+  "678b60685fd31b4cc76fa508": {
+    "title": "最後一次相遇，我們只談喜悅",
+    "author": "The Dalai Lama, Desmond Tutu, Douglas Abrams",
+    "attemptedAt": "2026-04-28T12:31:40.345Z",
+    "candidates": 2
+  },
+  "689b49c4dc017e1db3694cd6": {
+    "title": "最高生產力工作法",
+    "author": "Will Declair, Bao Dinh, Jérôme Dumont",
+    "attemptedAt": "2026-04-28T12:31:42.851Z",
+    "candidates": 2
+  },
+  "67d8eb093a63c5140dfb973d": {
+    "title": "最高附加價值創造法",
+    "author": "田尻 望",
+    "attemptedAt": "2026-04-28T12:31:44.519Z",
+    "candidates": 1
+  },
+  "6260ff39470a52e87378397b": {
+    "title": "最高喝水法",
+    "author": "陳君潔",
+    "attemptedAt": "2026-04-28T12:31:46.179Z",
+    "candidates": 1
+  },
+  "6117a59b395e98b5f24b6ce7": {
+    "title": "最強大腦學習法",
+    "author": "Benedict Carey",
+    "attemptedAt": "2026-04-28T12:31:47.822Z",
+    "candidates": 1
+  },
+  "65c737e54ad92a147d392782": {
+    "title": "最強習慣養成",
+    "author": "吉井 雅之",
+    "attemptedAt": "2026-04-28T12:31:49.481Z",
+    "candidates": 1
+  },
+  "63d9c838074996532c54cb69": {
+    "title": "最強創意思考課",
+    "author": "橫田幸信",
+    "attemptedAt": "2026-04-28T12:31:51.238Z",
+    "candidates": 1
+  },
+  "663b8f4c2d956860ed0ddfd2": {
+    "title": "創建之道",
+    "author": "Tony Fadell",
+    "attemptedAt": "2026-04-28T12:31:53.587Z",
+    "candidates": 1
+  },
+  "62679534f19c30a297c2f338": {
+    "title": "創造與漫想",
+    "author": "Jeff Bezos",
+    "attemptedAt": "2026-04-28T12:31:56.082Z",
+    "candidates": 1
+  },
+  "665c5085812b7f52bd2dec2e": {
+    "title": "創意自信帶來力量",
+    "author": "David Kelley, Tom Kelley",
+    "attemptedAt": "2026-04-28T12:31:58.403Z",
+    "candidates": 1
+  },
+  "67110054b5078e507a434da5": {
+    "title": "創意從何而來",
+    "author": "Steven Johnson",
+    "attemptedAt": "2026-04-28T12:32:00.160Z",
+    "candidates": 1
+  },
+  "664d80abfd83fadc9b89239e": {
+    "title": "創意提問力",
+    "author": "Hal Gregersen",
+    "attemptedAt": "2026-04-28T12:32:01.813Z",
+    "candidates": 1
+  },
+  "6669b240636f3b4b4abf5b2c": {
+    "title": "創意黏力學",
+    "author": "Dan Heath, Chip Heath",
+    "attemptedAt": "2026-04-28T12:32:03.488Z",
+    "candidates": 1
+  },
+  "658fbeefadf4f22dfa680d6a": {
+    "title": "創新的兩難",
+    "author": "Clayton M. Christensen",
+    "attemptedAt": "2026-04-28T12:32:05.282Z",
+    "candidates": 0
+  },
+  "653b76228e8e5b08535ec860": {
+    "title": "創新創業密碼",
+    "author": "施振榮",
+    "attemptedAt": "2026-04-28T12:32:06.978Z",
+    "candidates": 0
+  },
+  "651e77c59966b741f16cec86": {
+    "title": "創業這條路",
+    "author": "Michael E. Gerber",
+    "attemptedAt": "2026-04-28T12:32:08.639Z",
+    "candidates": 1
+  },
+  "670ddd0f3bcf7654d600f6cd": {
+    "title": "創運思維",
+    "author": "김도윤",
+    "attemptedAt": "2026-04-28T12:32:10.256Z",
+    "candidates": 0
+  },
+  "66add52f8a4afa2ae1ea7f0b": {
+    "title": "勝算",
+    "author": "劉潤",
+    "attemptedAt": "2026-04-28T12:32:11.894Z",
+    "candidates": 1
+  },
+  "68843b71931ffdeb5e4d6614": {
+    "title": "富士坑",
+    "author": "Lawrence Tabak",
+    "attemptedAt": "2026-04-28T12:32:13.615Z",
+    "candidates": 0
+  },
+  "62bd5918d063206b98510a10": {
+    "title": "富小孩與窮小孩",
+    "author": "郝旭烈",
+    "attemptedAt": "2026-04-28T12:32:15.366Z",
+    "candidates": 2
+  },
+  "6592a18924fdcd1e4ceac6e2": {
+    "title": "富小孩與窮小孩2",
+    "author": "郝旭烈",
+    "attemptedAt": "2026-04-28T12:32:17.751Z",
+    "candidates": 1
+  },
+  "66398681434dea53d013c84e": {
+    "title": "富小孩與窮小孩3",
+    "author": "郝旭烈",
+    "attemptedAt": "2026-04-28T12:32:19.631Z",
+    "candidates": 0
+  },
+  "66bf0217921e3c1581444457": {
+    "title": "富足",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:32:21.261Z",
+    "candidates": 0
+  },
+  "64c60313eacd6aff1a3edbe5": {
+    "title": "富爸爸，窮爸爸",
+    "author": "Robert T. Kiyosaki",
+    "attemptedAt": "2026-04-28T12:32:22.964Z",
+    "candidates": 2
+  },
+  "66c938e39ca46d9263758134": {
+    "title": "尋找創意甜蜜點",
+    "author": "Allen Gannett",
+    "attemptedAt": "2026-04-28T12:32:24.663Z",
+    "candidates": 0
+  },
+  "6734684c48b24f47be706e44": {
+    "title": "尋找創新典範3.0",
+    "author": "吳思華",
+    "attemptedAt": "2026-04-28T12:32:26.391Z",
+    "candidates": 2
+  },
+  "64d6e0e2a97a601bd148031b": {
+    "title": "就怕平庸成為你人生的注解",
+    "author": "歐陽立中",
+    "attemptedAt": "2026-04-28T12:32:28.100Z",
+    "candidates": 1
+  },
+  "689be3f523f392f6970dbb19": {
+    "title": "復盤寫作術",
+    "author": "朱騏",
+    "attemptedAt": "2026-04-28T12:32:29.778Z",
+    "candidates": 1
+  },
+  "6499444367b5829249a88864": {
+    "title": "掌握市場週期",
+    "author": "Howard Marks",
+    "attemptedAt": "2026-04-28T12:32:31.484Z",
+    "candidates": 0
+  },
+  "64be575904d7c32f1e89c28f": {
+    "title": "提姆．庫克",
+    "author": "Leander Kahney",
+    "attemptedAt": "2026-04-28T12:32:33.192Z",
+    "candidates": 1
+  },
+  "6687e7e54d05eb2084357a59": {
+    "title": "提問力，決定你的財富潛力",
+    "author": "朱楚文",
+    "attemptedAt": "2026-04-28T12:32:34.901Z",
+    "candidates": 3
+  },
+  "664ab02c34f0e71365b0284f": {
+    "title": "敢要就是你的",
+    "author": "Linda Byars Swindling",
+    "attemptedAt": "2026-04-28T12:32:36.538Z",
+    "candidates": 1
+  },
+  "663b091149e412d1657175dd": {
+    "title": "普林斯頓最熱門的電腦通識課",
+    "author": "Brian W. Kernighan",
+    "attemptedAt": "2026-04-28T12:32:38.225Z",
+    "candidates": 2
+  },
+  "664d82ab4b63bb46300937b2": {
+    "title": "普通人的財富自由之道",
+    "author": "John Lee Dumas",
+    "attemptedAt": "2026-04-28T12:32:40.008Z",
+    "candidates": 0
+  },
+  "647dad54ff24f9753fe1cbc5": {
+    "title": "晶片戰爭",
+    "author": "Chris Miller",
+    "attemptedAt": "2026-04-28T12:32:42.346Z",
+    "candidates": 1
+  },
+  "68a00ca80814496a4f4b1fbb": {
+    "title": "智力革命",
+    "author": "David Adam",
+    "attemptedAt": "2026-04-28T12:32:43.984Z",
+    "candidates": 1
+  },
+  "683da40eb354667a6994759a": {
+    "title": "智慧協作時代",
+    "author": "Thomas H. Davenport, Steven M. Miller",
+    "attemptedAt": "2026-04-28T12:32:45.684Z",
+    "candidates": 0
+  },
+  "64a6e60075061657b4fe8513": {
+    "title": "智慧型手機知識碎片化時代的「閱讀力」最新技術大全",
+    "author": "佐々木俊尚",
+    "attemptedAt": "2026-04-28T12:32:47.650Z",
+    "candidates": 0
+  },
+  "65801b1c7edef605b9055c46": {
+    "title": "智聯網．新思維",
+    "author": "彭昭",
+    "attemptedAt": "2026-04-28T12:32:49.280Z",
+    "candidates": 0
+  },
+  "64b37c52d96b3a8a020ffbf1": {
+    "title": "智識份子",
+    "author": "萬維鋼（同人于野）",
+    "attemptedAt": "2026-04-28T12:32:51.018Z",
+    "candidates": 0
+  },
+  "687f42570b7b6b6ccd2088a4": {
+    "title": "無人地球",
+    "author": "Darrell Bricker, John Ibbitson",
+    "attemptedAt": "2026-04-28T12:32:52.723Z",
+    "candidates": 1
+  },
+  "6748301c02a03ce1a2527df6": {
+    "title": "無所不在的演化",
+    "author": "Matt Ridley",
+    "attemptedAt": "2026-04-28T12:32:54.400Z",
+    "candidates": 0
+  },
+  "64a98df9e65c9b7c479e7cb5": {
+    "title": "無限賽局",
+    "author": "Simon Sinek",
+    "attemptedAt": "2026-04-28T12:32:56.119Z",
+    "candidates": 1
+  },
+  "61e622101f06dd1bbf53abab": {
+    "title": "無意識的力量",
+    "author": "梯谷幸司",
+    "attemptedAt": "2026-04-28T12:32:57.836Z",
+    "candidates": 1
+  },
+  "6587d724e3857d0b8fbe5393": {
+    "title": "無腦理財術，小資大翻身！",
+    "author": "施昇輝",
+    "attemptedAt": "2026-04-28T12:32:59.503Z",
+    "candidates": 2
+  },
+  "6888b91df44d1dde9752c955": {
+    "title": "無路之路",
+    "author": "Paul Millerd",
+    "attemptedAt": "2026-04-28T12:33:01.833Z",
+    "candidates": 1
+  },
+  "677e5de54582b674af2a87f8": {
+    "title": "猶太商人筆記本的祕密",
+    "author": "Mark Tomioka",
+    "attemptedAt": "2026-04-28T12:33:03.455Z",
+    "candidates": 0
+  },
+  "662dfa36057da510d3f4d0b8": {
+    "title": "等人提拔，不如自己拿梯子往上爬",
+    "author": "林宜璟",
+    "attemptedAt": "2026-04-28T12:33:05.831Z",
+    "candidates": 1
+  },
+  "66d7346df7eb93822ac86443": {
+    "title": "策略思考",
+    "author": "Greg Githens",
+    "attemptedAt": "2026-04-28T12:33:07.466Z",
+    "candidates": 1
+  },
+  "672c586a3d15c5594fd74bf1": {
+    "title": "策略思考",
+    "author": "御立尚資",
+    "attemptedAt": "2026-04-28T12:33:09.121Z",
+    "candidates": 0
+  },
+  "660d124ed804466fffebfdf6": {
+    "title": "策略圖解",
+    "author": "松田久一",
+    "attemptedAt": "2026-04-28T12:33:10.738Z",
+    "candidates": 0
+  },
+  "65ddd2dcf7ea1775a7eaa6d7": {
+    "title": "結構洞",
+    "author": "盧希鵬",
+    "attemptedAt": "2026-04-28T12:33:12.512Z",
+    "candidates": 1
+  },
+  "65264b6b54223915cafcdcd7": {
+    "title": "給力",
+    "author": "Patty McCord",
+    "attemptedAt": "2026-04-28T12:33:18.383Z",
+    "candidates": 1
+  },
+  "6628cd8df2ba8980aba938ae": {
+    "title": "給予",
+    "author": "Adam Grant",
+    "attemptedAt": "2026-04-28T12:33:20.918Z",
+    "candidates": 3
+  },
+  "67f4c5f36b1519ca76ce383e": {
+    "title": "給台灣的情書",
+    "author": "張瀞仁",
+    "attemptedAt": "2026-04-28T12:33:22.569Z",
+    "candidates": 0
+  },
+  "661e65cd47c7480affdd2abf": {
+    "title": "給你10萬，你怎麼做到10億？",
+    "author": "李笑來",
+    "attemptedAt": "2026-04-28T12:33:24.738Z",
+    "candidates": 1
+  },
+  "6795a830afbc5ec4101bac5f": {
+    "title": "給沒有夢想的人！邊走邊想職涯探險指南",
+    "author": "Fiona（糖霜與西裝）",
+    "attemptedAt": "2026-04-28T12:33:26.510Z",
+    "candidates": 3
+  },
+  "66fa4ca1b5a99125afbaec93": {
+    "title": "統計操控的真相與謊言",
+    "author": "Darrell Huff",
+    "attemptedAt": "2026-04-28T12:33:28.141Z",
+    "candidates": 1
+  },
+  "660d1290d804466fffebfdf9": {
+    "title": "菁英力",
+    "author": "陳嫦芬",
+    "attemptedAt": "2026-04-28T12:33:30.474Z",
+    "candidates": 1
+  },
+  "66a4a5c71392412616d83b0e": {
+    "title": "華爾街操盤手給年輕人的15堂理財課",
+    "author": "闕又上",
+    "attemptedAt": "2026-04-28T12:33:32.163Z",
+    "candidates": 3
+  },
+  "680b1ddbbc678360e4b34c62": {
+    "title": "象與騎象人",
+    "author": "Jonathan Haidt",
+    "attemptedAt": "2026-04-28T12:33:33.829Z",
+    "candidates": 2
+  },
+  "670d1d54723f047810e2854d": {
+    "title": "費米推論",
+    "author": "高松智史",
+    "attemptedAt": "2026-04-28T12:33:35.581Z",
+    "candidates": 0
+  },
+  "665c4f81812b7f52bd2dec24": {
+    "title": "費曼的6堂Easy物理課",
+    "author": "Richard P. Feynman",
+    "attemptedAt": "2026-04-28T12:33:37.389Z",
+    "candidates": 3
+  },
+  "665695e83bf99d328768b65d": {
+    "title": "費曼學習法，我這樣考上清華",
+    "author": "張增強（寫書哥）",
+    "attemptedAt": "2026-04-28T12:33:39.253Z",
+    "candidates": 1
+  },
+  "66759b7ab5edb371bfab8367": {
+    "title": "趁年輕，一定要打破的100條人生準則",
+    "author": "Richard Templar",
+    "attemptedAt": "2026-04-28T12:33:41.488Z",
+    "candidates": 0
+  },
+  "690817b97cb9c9210190f3cf": {
+    "title": "超乎常理的款待",
+    "author": "Will Guidara",
+    "attemptedAt": "2026-04-28T12:33:43.821Z",
+    "candidates": 1
+  },
+  "67fcebae2db749bc1cab952e": {
+    "title": "超級思維",
+    "author": "Gabriel Weinberg, Lauren McCann",
+    "attemptedAt": "2026-04-28T12:33:46.226Z",
+    "candidates": 1
+  },
+  "663986c3434dea53d013c851": {
+    "title": "超級粉絲",
+    "author": "Pat Flynn",
+    "attemptedAt": "2026-04-28T12:33:48.580Z",
+    "candidates": 2
+  },
+  "658beed37723320c6dbe6c30": {
+    "title": "超級智能時代",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:33:50.264Z",
+    "candidates": 1
+  },
+  "679444d31cdb8121ed1022b9": {
+    "title": "超常規SUPER NORMAL",
+    "author": "주언규",
+    "attemptedAt": "2026-04-28T12:33:51.838Z",
+    "candidates": 0
+  },
+  "670f7c42a16e446f1c6c6f92": {
+    "title": "超速學習",
+    "author": "Scott H. Young",
+    "attemptedAt": "2026-04-28T12:33:53.529Z",
+    "candidates": 1
+  },
+  "6775ebddef75407600fb4936": {
+    "title": "超智慧",
+    "author": "Nick Bostrom",
+    "attemptedAt": "2026-04-28T12:33:55.883Z",
+    "candidates": 2
+  },
+  "689da5506d2c42ffb09a5971": {
+    "title": "超越直覺",
+    "author": "Duncan J. Watts",
+    "attemptedAt": "2026-04-28T12:33:57.604Z",
+    "candidates": 2
+  },
+  "652e5db181f996a48cc7410a": {
+    "title": "超越AI的思考架構",
+    "author": "Kenneth Cukier, Viktor Mayer-Schönberger, Francis de Véricourt",
+    "attemptedAt": "2026-04-28T12:33:59.282Z",
+    "candidates": 3
+  },
+  "689da58b6d2c42ffb09a5974": {
+    "title": "超維度思考",
+    "author": "湯毅虹 Ziya Tong",
+    "attemptedAt": "2026-04-28T12:34:01.951Z",
+    "candidates": 1
+  },
+  "66b71921677b3b6c30eaeead": {
+    "title": "超簡單經濟學",
+    "author": "Thomas Sowell",
+    "attemptedAt": "2026-04-28T12:34:03.721Z",
+    "candidates": 1
+  },
+  "652e5b7e81f996a48cc740fc": {
+    "title": "越工作越自由",
+    "author": "Emily Liu",
+    "attemptedAt": "2026-04-28T12:34:05.468Z",
+    "candidates": 2
+  },
+  "64e976e0f7d17400959d02b5": {
+    "title": "週末改造計畫",
+    "author": "Katrina Onstad",
+    "attemptedAt": "2026-04-28T12:34:07.759Z",
+    "candidates": 0
+  },
+  "67401619047425d526238136": {
+    "title": "進化的力量",
+    "author": "劉潤",
+    "attemptedAt": "2026-04-28T12:34:09.708Z",
+    "candidates": 2
+  },
+  "680765b136ad10131aa40c4c": {
+    "title": "進化的力量2",
+    "author": "劉潤",
+    "attemptedAt": "2026-04-28T12:34:13.566Z",
+    "candidates": 1
+  },
+  "67111a9bfcdd4c26c4ff21a7": {
+    "title": "進步一點點，人生就會不一樣",
+    "author": "洪蘭",
+    "attemptedAt": "2026-04-28T12:34:17.523Z",
+    "candidates": 3
+  },
+  "660226a4d56d5ef05bacfb31": {
+    "title": "量化行銷時代【二部曲】",
+    "author": "Janet Driscoll Miller, Julia Lim",
+    "attemptedAt": "2026-04-28T12:34:19.377Z",
+    "candidates": 0
+  },
+  "6608dcb25553a34210266efc": {
+    "title": "量化行銷時代【首部曲】",
+    "author": "Mark Jeffery",
+    "attemptedAt": "2026-04-28T12:34:21.915Z",
+    "candidates": 1
+  },
+  "689b46f5dc017e1db3694cca": {
+    "title": "鈎引行銷",
+    "author": "Brendan Kane",
+    "attemptedAt": "2026-04-28T12:34:23.530Z",
+    "candidates": 0
+  },
+  "604db8aae2337c1c304b2a3c": {
+    "title": "開口就是一齣好戲",
+    "author": "Michael Port",
+    "attemptedAt": "2026-04-28T12:34:25.913Z",
+    "candidates": 1
+  },
+  "66557b91ff6764860c205e4c": {
+    "title": "開口就說對話",
+    "author": "Patterson, Kerry/ Grenny, Joseph/ McMillan, Ron/ Switzler, Al",
+    "attemptedAt": "2026-04-28T12:34:27.612Z",
+    "candidates": 1
+  },
+  "62b306a885980879315f51e1": {
+    "title": "開始Podcast",
+    "author": "Kristen Meinzer",
+    "attemptedAt": "2026-04-28T12:34:29.304Z",
+    "candidates": 1
+  },
+  "68340bf405d9e13f88bf0714": {
+    "title": "雲端封建時代",
+    "author": "Yanis Varoufakis",
+    "attemptedAt": "2026-04-28T12:34:30.990Z",
+    "candidates": 1
+  },
+  "6635d17439c68d5cafe111f6": {
+    "title": "順著大腦習性，懶人也有高績效",
+    "author": "菅原道仁",
+    "attemptedAt": "2026-04-28T12:34:32.796Z",
+    "candidates": 0
+  },
+  "67944db9a754b28004402141": {
+    "title": "黃仁勳傳",
+    "author": "Stephen Witt",
+    "attemptedAt": "2026-04-28T12:34:34.524Z",
+    "candidates": 1
+  },
+  "65c895b40060d4c2ad8a5ea3": {
+    "title": "黑天鵝語錄",
+    "author": "Nassim Nicholas Taleb",
+    "attemptedAt": "2026-04-28T12:34:36.923Z",
+    "candidates": 1
+  },
+  "6890c6ea048c49695e13dda3": {
+    "title": "黑心理",
+    "author": "趙鵬程",
+    "attemptedAt": "2026-04-28T12:34:38.603Z",
+    "candidates": 2
+  },
+  "66b718d1677b3b6c30eaeeab": {
+    "title": "黑色優勢",
+    "author": "Sheelah Kolhatkar",
+    "attemptedAt": "2026-04-28T12:34:40.946Z",
+    "candidates": 1
+  },
+  "63f1ac2a4baed2ece0a1c51e": {
+    "title": "黑馬思維",
+    "author": "Todd Rose, Ogi Ogas",
+    "attemptedAt": "2026-04-28T12:34:42.689Z",
+    "candidates": 0
+  },
+  "6603b1b3a5d6f136e3d4410a": {
+    "title": "黑鑽定律",
+    "author": "정주영",
+    "attemptedAt": "2026-04-28T12:34:44.284Z",
+    "candidates": 0
+  },
+  "66c9c13e9701492a7aa63478": {
+    "title": "亂，但是更好",
+    "author": "Tim Harford",
+    "attemptedAt": "2026-04-28T12:34:45.923Z",
+    "candidates": 1
+  },
+  "609a582f0a37513fca952e32": {
+    "title": "奧卡姆剃刀原理",
+    "author": "司馬庫斯",
+    "attemptedAt": "2026-04-28T12:34:47.556Z",
+    "candidates": 0
+  },
+  "67c65ee6b7febf2f595a5b29": {
+    "title": "奧特曼傳",
+    "author": "周恒星",
+    "attemptedAt": "2026-04-28T12:34:49.190Z",
+    "candidates": 1
+  },
+  "685946961523e66a3f88247a": {
+    "title": "奧特曼與OpenAI的誕生",
+    "author": "Keach Hagey",
+    "attemptedAt": "2026-04-28T12:34:51.605Z",
+    "candidates": 2
+  },
+  "67f62f5514a2ec0bb66ca0b2": {
+    "title": "幹得漂亮",
+    "author": "脫不花",
+    "attemptedAt": "2026-04-28T12:34:53.246Z",
+    "candidates": 0
+  },
+  "67aaa6ff7ba94418fe04f4b2": {
+    "title": "微交談",
+    "author": "戴愫",
+    "attemptedAt": "2026-04-28T12:34:54.885Z",
+    "candidates": 1
+  },
+  "6628cdfff2ba8980aba938b1": {
+    "title": "微信傳奇張小龍",
+    "author": "劉志則",
+    "attemptedAt": "2026-04-28T12:34:56.511Z",
+    "candidates": 1
+  },
+  "65b244b686a5405f6df8ef71": {
+    "title": "微差力",
+    "author": "安田正",
+    "attemptedAt": "2026-04-28T12:34:58.070Z",
+    "candidates": 0
+  },
+  "62d411477a8e60602a193b42": {
+    "title": "微軟的窗戶",
+    "author": "張學文",
+    "attemptedAt": "2026-04-28T12:34:59.709Z",
+    "candidates": 1
+  },
+  "66247a553ecdd9064354abb8": {
+    "title": "微軟商學院",
+    "author": "蔡恩全",
+    "attemptedAt": "2026-04-28T12:35:01.255Z",
+    "candidates": 0
+  },
+  "6724c1157d8a9fbd9a08fa1c": {
+    "title": "愛的藝術",
+    "author": "Erich Fromm",
+    "attemptedAt": "2026-04-28T12:35:02.937Z",
+    "candidates": 2
+  },
+  "66305d28a601ebc15d3607f2": {
+    "title": "搞定！",
+    "author": "David Allen",
+    "attemptedAt": "2026-04-28T12:35:04.968Z",
+    "candidates": 3
+  },
+  "661155ae8c68119978001c0b": {
+    "title": "新‧企業參謀",
+    "author": "大前研一",
+    "attemptedAt": "2026-04-28T12:35:06.623Z",
+    "candidates": 2
+  },
+  "626942cac727c64d362757f5": {
+    "title": "新媒體判讀力",
+    "author": "「科學新聞解剖室」作者群, 黃俊儒",
+    "attemptedAt": "2026-04-28T12:35:08.380Z",
+    "candidates": 1
+  },
+  "6528dbabff08b1e4097859bf": {
+    "title": "新絕對成交",
+    "author": "Roger Dawson",
+    "attemptedAt": "2026-04-28T12:35:10.693Z",
+    "candidates": 0
+  },
+  "622319be4e1fc903153d5737": {
+    "title": "會走路的翻譯機，神級英文學習攻略本",
+    "author": "浩爾（簡德浩）",
+    "attemptedAt": "2026-04-28T12:35:12.999Z",
+    "candidates": 0
+  },
+  "671b849d2fe0f360132ac796": {
+    "title": "會問問題，才會帶人",
+    "author": "Chris Clarke-Epstein",
+    "attemptedAt": "2026-04-28T12:35:15.423Z",
+    "candidates": 1
+  },
+  "6672a59e0ed906f896cc6701": {
+    "title": "會說才會贏",
+    "author": "Peter Guber",
+    "attemptedAt": "2026-04-28T12:35:17.074Z",
+    "candidates": 1
+  },
+  "68fe00f5f613930d677a7fd0": {
+    "title": "極限銷售",
+    "author": "謝文憲, 劉子寧",
+    "attemptedAt": "2026-04-28T12:35:18.867Z",
+    "candidates": 2
+  },
+  "6688ba8a8584a13afa9586cc": {
+    "title": "極限賽局",
+    "author": "謝文憲",
+    "attemptedAt": "2026-04-28T12:35:20.492Z",
+    "candidates": 2
+  },
+  "68b55278a9f66afead8bce01": {
+    "title": "極簡心理學",
+    "author": "月半彎",
+    "attemptedAt": "2026-04-28T12:35:22.380Z",
+    "candidates": 0
+  },
+  "66dc3afa82186fecc36e66c6": {
+    "title": "極簡商業課",
+    "author": "Donald Miller",
+    "attemptedAt": "2026-04-28T12:35:24.110Z",
+    "candidates": 0
+  },
+  "66c34423fab784180ac0c7fb": {
+    "title": "極簡創業家",
+    "author": "Sahil Lavingia",
+    "attemptedAt": "2026-04-28T12:35:25.742Z",
+    "candidates": 0
+  },
+  "625b8c2f36b84725e5604de0": {
+    "title": "極簡實用記憶",
+    "author": "I.C. Robledo",
+    "attemptedAt": "2026-04-28T12:35:27.368Z",
+    "candidates": 1
+  },
+  "62621d382d4d5d39eecb4ce6": {
+    "title": "溝通力決定你的影響力",
+    "author": "蔭山洋介",
+    "attemptedAt": "2026-04-28T12:35:28.982Z",
+    "candidates": 0
+  },
+  "668924847a1ee583195b7034": {
+    "title": "溝通的方法",
+    "author": "脫不花",
+    "attemptedAt": "2026-04-28T12:35:30.589Z",
+    "candidates": 1
+  },
+  "65f94006be3ac55a68c26b38": {
+    "title": "當和尚遇到鑽石",
+    "author": "Geshe Michael Roach",
+    "attemptedAt": "2026-04-28T12:35:32.327Z",
+    "candidates": 2
+  },
+  "664aaefd34f0e71365b02846": {
+    "title": "當客戶說不",
+    "author": "Tom Hopkins, Ben Katt",
+    "attemptedAt": "2026-04-28T12:35:34.073Z",
+    "candidates": 1
+  },
+  "66b71857677b3b6c30eaeea6": {
+    "title": "萬物簡史（上）",
+    "author": "Bill Bryson",
+    "attemptedAt": "2026-04-28T12:35:35.742Z",
+    "candidates": 0
+  },
+  "66b71826677b3b6c30eaeea4": {
+    "title": "萬物簡史（下）",
+    "author": "Bill Bryson",
+    "attemptedAt": "2026-04-28T12:35:37.393Z",
+    "candidates": 0
+  },
+  "66a0e74c0089510062cdb2b0": {
+    "title": "萬萬沒想到",
+    "author": "萬維鋼",
+    "attemptedAt": "2026-04-28T12:35:39.086Z",
+    "candidates": 1
+  },
+  "65cc23002789d12277609d06": {
+    "title": "經營之心",
+    "author": "Kazuo Inamori",
+    "attemptedAt": "2026-04-28T12:35:40.890Z",
+    "candidates": 0
+  },
+  "6501196ee684bf1c541850a2": {
+    "title": "經營戰略4.0圖鑑",
+    "author": "田中道昭",
+    "attemptedAt": "2026-04-28T12:35:42.520Z",
+    "candidates": 1
+  },
+  "60faa8757051cc356b2ee452": {
+    "title": "腦力全開",
+    "author": "Jim Kwik",
+    "attemptedAt": "2026-04-28T12:35:44.194Z",
+    "candidates": 1
+  },
+  "608feadf01131d844df9cfd3": {
+    "title": "補上一堂國際關係課",
+    "author": "楊永明",
+    "attemptedAt": "2026-04-28T12:35:45.874Z",
+    "candidates": 1
+  },
+  "6727a514ee9c782c5d88b8ee": {
+    "title": "解局思考",
+    "author": "高松智史",
+    "attemptedAt": "2026-04-28T12:35:47.452Z",
+    "candidates": 0
+  },
+  "65cc24c82789d12277609d1d": {
+    "title": "解決問題的人",
+    "author": "Danny Warshay",
+    "attemptedAt": "2026-04-28T12:35:49.092Z",
+    "candidates": 1
+  },
+  "653d178a0bb73f49805916a8": {
+    "title": "解讀者",
+    "author": "黃國珍",
+    "attemptedAt": "2026-04-28T12:35:50.747Z",
+    "candidates": 2
+  },
+  "67cdb17cd8f37f8447b672a5": {
+    "title": "資本主義沒告訴你的23件事",
+    "author": "張夏準",
+    "attemptedAt": "2026-04-28T12:35:52.423Z",
+    "candidates": 1
+  },
+  "65d429b2a9aa10e312d32fd3": {
+    "title": "資訊大歷史",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:35:54.212Z",
+    "candidates": 1
+  },
+  "62c68e86aaa6cd25b3e82ec1": {
+    "title": "賈伯斯傳",
+    "author": "Walter Isaacson",
+    "attemptedAt": "2026-04-28T12:35:55.908Z",
+    "candidates": 1
+  },
+  "6555b28a97c2f346f67c18f5": {
+    "title": "跟日商經理學上班",
+    "author": "宮本友美子",
+    "attemptedAt": "2026-04-28T12:35:57.504Z",
+    "candidates": 0
+  },
+  "63d9270f54edd025c8525712": {
+    "title": "跟著名偵探柯南學邏輯思考",
+    "author": "上野豪",
+    "attemptedAt": "2026-04-28T12:35:59.096Z",
+    "candidates": 0
+  },
+  "6661c5e75edabb5ea9d29a4a": {
+    "title": "跟著柴鼠減加乘",
+    "author": "柴鼠兄弟",
+    "attemptedAt": "2026-04-28T12:36:01.643Z",
+    "candidates": 2
+  },
+  "607525ddab9f8e187d21a7ba": {
+    "title": "跟著柴鼠學FQ，做自己的提款機",
+    "author": "柴鼠兄弟",
+    "attemptedAt": "2026-04-28T12:36:03.431Z",
+    "candidates": 1
+  },
+  "609a57860a37513fca952e2c": {
+    "title": "跟TED學表達，讓世界記住你",
+    "author": "Carmine Gallo",
+    "attemptedAt": "2026-04-28T12:36:05.081Z",
+    "candidates": 1
+  },
+  "604db9afe2337c1c304b2a48": {
+    "title": "跟TED學說故事，感動全世界",
+    "author": "Carmine Gallo",
+    "attemptedAt": "2026-04-28T12:36:06.755Z",
+    "candidates": 1
+  },
+  "642aeaaac0e1521e1eeb015d": {
+    "title": "跨能致勝",
+    "author": "David Epstein",
+    "attemptedAt": "2026-04-28T12:36:08.416Z",
+    "candidates": 1
+  },
+  "666c318bb7994aa361b71471": {
+    "title": "跨越鴻溝",
+    "author": "Geoffrey A. Moore",
+    "attemptedAt": "2026-04-28T12:36:10.071Z",
+    "candidates": 0
+  },
+  "662dfa80057da510d3f4d0bb": {
+    "title": "運氣是可以鍛鍊的",
+    "author": "田坂廣志",
+    "attemptedAt": "2026-04-28T12:36:11.822Z",
+    "candidates": 0
+  },
+  "671242f70cb71e27494ff683": {
+    "title": "過度努力",
+    "author": "周慕姿",
+    "attemptedAt": "2026-04-28T12:36:14.174Z",
+    "candidates": 1
+  },
+  "6667bdb2f3d5518d51436304": {
+    "title": "過得還不錯的一年",
+    "author": "Gretchen Rubin",
+    "attemptedAt": "2026-04-28T12:36:16.215Z",
+    "candidates": 2
+  },
+  "640c7b09a2657d056bc84325": {
+    "title": "零阻力改變",
+    "author": "Katy Milkman",
+    "attemptedAt": "2026-04-28T12:36:17.913Z",
+    "candidates": 1
+  },
+  "66d534864596369f6c89c86b": {
+    "title": "零偏見決斷法",
+    "author": "Chip Heath, Dan Heath",
+    "attemptedAt": "2026-04-28T12:36:19.687Z",
+    "candidates": 1
+  },
+  "63be8514ce61aa74e2b4c9db": {
+    "title": "零基礎的佛系理財術",
+    "author": "施昇輝",
+    "attemptedAt": "2026-04-28T12:36:21.517Z",
+    "candidates": 1
+  },
+  "604dbad6c5ecf3057d96ebf6": {
+    "title": "零規則",
+    "author": "Reed Hastings",
+    "attemptedAt": "2026-04-28T12:36:23.268Z",
+    "candidates": 2
+  },
+  "653a1b7677c32d32487b3aae": {
+    "title": "零錯誤",
+    "author": "邱強",
+    "attemptedAt": "2026-04-28T12:36:25.075Z",
+    "candidates": 1
+  },
+  "65435059c1198ce6868fbc59": {
+    "title": "零錯誤決策",
+    "author": "邱強",
+    "attemptedAt": "2026-04-28T12:36:26.887Z",
+    "candidates": 1
+  },
+  "679c17b17c946d29b4a7cd6e": {
+    "title": "預見未來自我",
+    "author": "Benjamin Hardy",
+    "attemptedAt": "2026-04-28T12:36:28.506Z",
+    "candidates": 1
+  },
+  "664cbf6761f4e433a63add82": {
+    "title": "像冠軍一樣思考",
+    "author": "Bill Beswick",
+    "attemptedAt": "2026-04-28T12:36:30.174Z",
+    "candidates": 1
+  },
+  "687b5e67d08fa3780d39b6b2": {
+    "title": "像哲學家一樣思考",
+    "author": "Anne Rooney",
+    "attemptedAt": "2026-04-28T12:36:32.602Z",
+    "candidates": 1
+  },
+  "63e1afc35ffaea3ebb7771ff": {
+    "title": "僧人心態",
+    "author": "Jay Shetty",
+    "attemptedAt": "2026-04-28T12:36:34.367Z",
+    "candidates": 1
+  },
+  "666c30bbb7994aa361b71468": {
+    "title": "僧侶與謎語",
+    "author": "Randy Komisar",
+    "attemptedAt": "2026-04-28T12:36:36.079Z",
+    "candidates": 1
+  },
+  "66102e36299aa31c43a9a0df": {
+    "title": "劃出善良底線，好相處，更能獨處",
+    "author": "午堂登紀雄",
+    "attemptedAt": "2026-04-28T12:36:37.885Z",
+    "candidates": 0
+  },
+  "66c939849ca46d926375813a": {
+    "title": "匱乏經濟學",
+    "author": "Sendhil Mullainathan, Eldar Shafir",
+    "attemptedAt": "2026-04-28T12:36:39.609Z",
+    "candidates": 2
+  },
+  "653f722abb9685540f19262d": {
+    "title": "圖解大人的人脈學",
+    "author": "吳睿政",
+    "attemptedAt": "2026-04-28T12:36:41.334Z",
+    "candidates": 1
+  },
+  "6611550e8c68119978001c08": {
+    "title": "圖解商業模式2.0",
+    "author": "近藤哲朗",
+    "attemptedAt": "2026-04-28T12:36:43.006Z",
+    "candidates": 2
+  },
+  "6501c0e0e3436ee363d60e6e": {
+    "title": "圖解GAFA科技4大巨頭",
+    "author": "田中道昭",
+    "attemptedAt": "2026-04-28T12:36:44.669Z",
+    "candidates": 1
+  },
+  "661682e3140ab0badbbe2110": {
+    "title": "圖像思考",
+    "author": "Temple Grandin",
+    "attemptedAt": "2026-04-28T12:36:46.479Z",
+    "candidates": 2
+  },
+  "679ac69d330ec1c67ec1e55a": {
+    "title": "境界",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:36:48.289Z",
+    "candidates": 1
+  },
+  "66970bc53320f8818eebf589": {
+    "title": "實戰圖解麥肯錫金字塔原理",
+    "author": "郭力",
+    "attemptedAt": "2026-04-28T12:36:50.103Z",
+    "candidates": 1
+  },
+  "604dbce983b3140754f2de74": {
+    "title": "對付難搞魔人的不內傷心理學",
+    "author": "齊藤勇",
+    "attemptedAt": "2026-04-28T12:36:51.844Z",
+    "candidates": 1
+  },
+  "60e57a900cd7a29549d41ad8": {
+    "title": "對抗PM2.5的食踐術",
+    "author": "招名威",
+    "attemptedAt": "2026-04-28T12:36:53.549Z",
+    "candidates": 1
+  },
+  "655c3aff66f53b4dcded7839": {
+    "title": "態度",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:36:55.206Z",
+    "candidates": 0
+  },
+  "678b14ff9154ea356aafaf00": {
+    "title": "慢速工作力",
+    "author": "Cal Newport",
+    "attemptedAt": "2026-04-28T12:36:57.588Z",
+    "candidates": 0
+  },
+  "68a2a089537cefd11b4d9757": {
+    "title": "慢慢致富",
+    "author": "Jonathan Clements",
+    "attemptedAt": "2026-04-28T12:36:59.254Z",
+    "candidates": 1
+  },
+  "65f52481e6c25a178a49ebbe": {
+    "title": "慣性討好",
+    "author": "蘇絢慧",
+    "attemptedAt": "2026-04-28T12:37:00.913Z",
+    "candidates": 0
+  },
+  "642aea07c0e1521e1eeb0157": {
+    "title": "暢玩一人公司",
+    "author": "于為暢",
+    "attemptedAt": "2026-04-28T12:37:02.684Z",
+    "candidates": 1
+  },
+  "609d2afd0e6cfc100875ce29": {
+    "title": "槍炮、病菌與鋼鐵",
+    "author": "Jared Diamond",
+    "attemptedAt": "2026-04-28T12:37:04.340Z",
+    "candidates": 1
+  },
+  "66c93a099ca46d9263758140": {
+    "title": "演算法下的行銷優勢",
+    "author": "Christian Madsbjerg",
+    "attemptedAt": "2026-04-28T12:37:06.213Z",
+    "candidates": 1
+  },
+  "68b567d4c0b8516b60af6b3b": {
+    "title": "漫步華爾街",
+    "author": "Burton G. Malkiel",
+    "attemptedAt": "2026-04-28T12:37:08.660Z",
+    "candidates": 4
+  },
+  "638ef411ec5c01343679e394": {
+    "title": "漫步華爾街的10條投資金律",
+    "author": "Burton G. Malkiel",
+    "attemptedAt": "2026-04-28T12:37:10.542Z",
+    "candidates": 1
+  },
+  "65efb41453420000489ead6b": {
+    "title": "瘋潮行銷",
+    "author": "Jonah Berger",
+    "attemptedAt": "2026-04-28T12:37:12.259Z",
+    "candidates": 2
+  },
+  "66b71899677b3b6c30eaeea8": {
+    "title": "種福",
+    "author": "許峰源",
+    "attemptedAt": "2026-04-28T12:37:14.737Z",
+    "candidates": 0
+  },
+  "604db8c6e2337c1c304b2a3e": {
+    "title": "管理你的每一天",
+    "author": "Jocelyn K Glei",
+    "attemptedAt": "2026-04-28T12:37:16.488Z",
+    "candidates": 1
+  },
+  "65d2b0e9bee85c42ceb49e3b": {
+    "title": "管理你的每個潛能",
+    "author": "Jocelyn K Glei",
+    "attemptedAt": "2026-04-28T12:37:18.133Z",
+    "candidates": 0
+  },
+  "66911f168e072e11ecff268b": {
+    "title": "管理學，最強商業邏輯養成",
+    "author": "三谷宏治",
+    "attemptedAt": "2026-04-28T12:37:19.859Z",
+    "candidates": 2
+  },
+  "661102d8420eadaffc7a9d3e": {
+    "title": "精進思維",
+    "author": "采銅",
+    "attemptedAt": "2026-04-28T12:37:21.551Z",
+    "candidates": 0
+  },
+  "66d6b2e827b0a806dfd6376a": {
+    "title": "精準企劃",
+    "author": "양은우",
+    "attemptedAt": "2026-04-28T12:37:23.460Z",
+    "candidates": 0
+  },
+  "65ec18c7592e602ff050c019": {
+    "title": "精準努力，我不想死於一事無成",
+    "author": "劉媛媛",
+    "attemptedAt": "2026-04-28T12:37:25.128Z",
+    "candidates": 1
+  },
+  "687539fd02acdb44ada112fb": {
+    "title": "精準決策",
+    "author": "Max H. Bazerman, Don A. Moore",
+    "attemptedAt": "2026-04-28T12:37:26.819Z",
+    "candidates": 1
+  },
+  "655ed2f03cd17941950c9752": {
+    "title": "精準訂價",
+    "author": "Hermann Simon",
+    "attemptedAt": "2026-04-28T12:37:28.487Z",
+    "candidates": 0
+  },
+  "65af50511d29f4618980f588": {
+    "title": "精準提問",
+    "author": "洪震宇",
+    "attemptedAt": "2026-04-28T12:37:30.170Z",
+    "candidates": 0
+  },
+  "61e24d880e7b2ccf4e1c2b1e": {
+    "title": "精準解答",
+    "author": "劉傑輝",
+    "attemptedAt": "2026-04-28T12:37:32.625Z",
+    "candidates": 2
+  },
+  "61849ae8de1380b1740cf026": {
+    "title": "精準學習",
+    "author": "成甲",
+    "attemptedAt": "2026-04-28T12:37:34.246Z",
+    "candidates": 1
+  },
+  "6661c6e45edabb5ea9d29a4d": {
+    "title": "網路行銷究極攻略",
+    "author": "Russell Brunson",
+    "attemptedAt": "2026-04-28T12:37:35.789Z",
+    "candidates": 0
+  },
+  "68a72a8ea47cea8974843e8c": {
+    "title": "網路創業聖經",
+    "author": "Amy Porterfield",
+    "attemptedAt": "2026-04-28T12:37:37.362Z",
+    "candidates": 0
+  },
+  "625bce4b4a11877f44b0f83f": {
+    "title": "臺灣史上最有梗的臺灣史",
+    "author": "黃震南",
+    "attemptedAt": "2026-04-28T12:37:39.002Z",
+    "candidates": 1
+  },
+  "649674ea214d0d0c81de4799": {
+    "title": "與成功有約",
+    "author": "Stephen R. Covey, Sean Covey",
+    "attemptedAt": "2026-04-28T12:37:40.731Z",
+    "candidates": 4
+  },
+  "6496752c214d0d0c81de479c": {
+    "title": "與成功有約祕密版",
+    "author": "Stephen R. Covey",
+    "attemptedAt": "2026-04-28T12:37:43.171Z",
+    "candidates": 2
+  },
+  "652e5ca881f996a48cc74105": {
+    "title": "與成功有約最後一堂課",
+    "author": "Stephen R. Covey, Cynthia Covey Haller",
+    "attemptedAt": "2026-04-28T12:37:44.896Z",
+    "candidates": 0
+  },
+  "65fa8afd008492f146f57331": {
+    "title": "與幸福有約",
+    "author": "Stephen R. Covey",
+    "attemptedAt": "2026-04-28T12:37:46.605Z",
+    "candidates": 2
+  },
+  "66c9373f9ca46d926375812c": {
+    "title": "與惡魔有約",
+    "author": "施宇宸",
+    "attemptedAt": "2026-04-28T12:37:48.368Z",
+    "candidates": 0
+  },
+  "688cbe5358e4da4d67ab014d": {
+    "title": "與焦慮和解",
+    "author": "Alice Boyes",
+    "attemptedAt": "2026-04-28T12:37:49.984Z",
+    "candidates": 1
+  },
+  "65fc609cb5d8f241f63d35f1": {
+    "title": "與領導有約",
+    "author": "Stephen R. Covey",
+    "attemptedAt": "2026-04-28T12:37:51.701Z",
+    "candidates": 3
+  },
+  "657facb57edef605b9055c45": {
+    "title": "蒙格之道",
+    "author": "Charles T. Munger",
+    "attemptedAt": "2026-04-28T12:37:53.532Z",
+    "candidates": 2
+  },
+  "67811b54a6c2ca6faba6cedc": {
+    "title": "蒙格智慧",
+    "author": "Charles T. Munger",
+    "attemptedAt": "2026-04-28T12:37:55.246Z",
+    "candidates": 1
+  },
+  "604dbb53c5ecf3057d96ebfb": {
+    "title": "蒼藍鴿醫師告訴你",
+    "author": "吳其穎",
+    "attemptedAt": "2026-04-28T12:37:56.993Z",
+    "candidates": 2
+  },
+  "6605135a4ac3a2167af7c8b6": {
+    "title": "認知紅利",
+    "author": "盧希鵬",
+    "attemptedAt": "2026-04-28T12:37:58.654Z",
+    "candidates": 0
+  },
+  "66e1b9ce7584bc566af71466": {
+    "title": "認知破局",
+    "author": "張琦",
+    "attemptedAt": "2026-04-28T12:38:00.346Z",
+    "candidates": 1
+  },
+  "6555b2cb97c2f346f67c18f8": {
+    "title": "認真的你，有好好休息嗎？",
+    "author": "黃天豪",
+    "attemptedAt": "2026-04-28T12:38:02.082Z",
+    "candidates": 1
+  },
+  "67496a7e60ba5912abb00db0": {
+    "title": "誘因設計",
+    "author": "Uri Gneezy",
+    "attemptedAt": "2026-04-28T12:38:04.064Z",
+    "candidates": 2
+  },
+  "6808f5b0139c3e2f7bd9e442": {
+    "title": "誤信",
+    "author": "Dan Ariely",
+    "attemptedAt": "2026-04-28T12:38:06.112Z",
+    "candidates": 2
+  },
+  "60bd7fcee9c202031fffbcec": {
+    "title": "說理 I",
+    "author": "Jay Heinrichs",
+    "attemptedAt": "2026-04-28T12:38:07.766Z",
+    "candidates": 0
+  },
+  "68a00d3d0814496a4f4b1fbe": {
+    "title": "說話零失誤，跟誰都好聊",
+    "author": "Kim Zoller, Kerry Preston",
+    "attemptedAt": "2026-04-28T12:38:09.392Z",
+    "candidates": 1
+  },
+  "604dbd5b83b3140754f2de7a": {
+    "title": "輕鬆駕馭意志力",
+    "author": "Kelly McGonigal",
+    "attemptedAt": "2026-04-28T12:38:11.236Z",
+    "candidates": 2
+  },
+  "60c0d3c96f1ea21225607ae6": {
+    "title": "輕鬆駕馭壓力",
+    "author": "Kelly McGonigal",
+    "attemptedAt": "2026-04-28T12:38:12.964Z",
+    "candidates": 1
+  },
+  "66110241420eadaffc7a9d38": {
+    "title": "遠離！傷人傷己的情緒風暴",
+    "author": "水島廣子",
+    "attemptedAt": "2026-04-28T12:38:14.722Z",
+    "candidates": 0
+  },
+  "66022b45d56d5ef05bacfb34": {
+    "title": "領導力腦科學",
+    "author": "Nikolaos Dimitriadis, Alexandros Psychogios",
+    "attemptedAt": "2026-04-28T12:38:16.427Z",
+    "candidates": 1
+  },
+  "67a718bcd0fe1c8c23bc97bb": {
+    "title": "領導自己的人生",
+    "author": "盛治仁",
+    "attemptedAt": "2026-04-28T12:38:20.156Z",
+    "candidates": 1
+  },
+  "68b550a6a9f66afead8bcded": {
+    "title": "領導者的說話之道",
+    "author": "Kevin Murray",
+    "attemptedAt": "2026-04-28T12:38:23.253Z",
+    "candidates": 0
+  },
+  "66d73557f7eb93822ac8644c": {
+    "title": "價值，從視野開始",
+    "author": "Mizuno Manabu, Yamaguchi Shu",
+    "attemptedAt": "2026-04-28T12:38:25.086Z",
+    "candidates": 0
+  },
+  "6890c85a048c49695e13ddb0": {
+    "title": "厲害的人，都懂這些心理學",
+    "author": "內藤誼人",
+    "attemptedAt": "2026-04-28T12:38:26.768Z",
+    "candidates": 0
+  },
+  "66c939d19ca46d926375813d": {
+    "title": "增強你的意志力",
+    "author": "Roy F. Baumeister, John Tierney",
+    "attemptedAt": "2026-04-28T12:38:28.686Z",
+    "candidates": 1
+  },
+  "66910c501f634a00b74f8b8c": {
+    "title": "寫作風格的意識",
+    "author": "Steven Pinker",
+    "attemptedAt": "2026-04-28T12:38:30.372Z",
+    "candidates": 3
+  },
+  "67388f75fa1ab812713a4f25": {
+    "title": "寫作課",
+    "author": "陳雪",
+    "attemptedAt": "2026-04-28T12:38:31.996Z",
+    "candidates": 1
+  },
+  "63f191df1fb56a82820f5f28": {
+    "title": "寫給中學生看的AI課",
+    "author": "蔡宗翰",
+    "attemptedAt": "2026-04-28T12:38:33.739Z",
+    "candidates": 2
+  },
+  "67388faafa1ab812713a4f28": {
+    "title": "廣告教父的自白",
+    "author": "David Ogilvy",
+    "attemptedAt": "2026-04-28T12:38:35.381Z",
+    "candidates": 1
+  },
+  "68a2a17d537cefd11b4d9761": {
+    "title": "彈性習慣",
+    "author": "Stephen Guise",
+    "attemptedAt": "2026-04-28T12:38:37.081Z",
+    "candidates": 0
+  },
+  "66d73438f7eb93822ac86440": {
+    "title": "影響力",
+    "author": "Robert B. Cialdini",
+    "attemptedAt": "2026-04-28T12:38:38.726Z",
+    "candidates": 2
+  },
+  "663afbe149e412d1657175d2": {
+    "title": "影響有影響力的人",
+    "author": "丁菱娟",
+    "attemptedAt": "2026-04-28T12:38:40.436Z",
+    "candidates": 1
+  },
+  "60c0d4676f1ea21225607aec": {
+    "title": "影響身邊的每一個人",
+    "author": "Jocelyn K. Glei",
+    "attemptedAt": "2026-04-28T12:38:42.362Z",
+    "candidates": 0
+  },
+  "60534c23a348a9069e323b5c": {
+    "title": "德國情報員教你一生必學的溝通技巧",
+    "author": "Leo Martin",
+    "attemptedAt": "2026-04-28T12:38:44.042Z",
+    "candidates": 1
+  },
+  "64b3f199ba86e52b6478a7dc": {
+    "title": "數字公民",
+    "author": "Andrew C. A. Elliott",
+    "attemptedAt": "2026-04-28T12:38:45.664Z",
+    "candidates": 0
+  },
+  "6836c0bc46a309360b624304": {
+    "title": "數位帝國",
+    "author": "Anu Bradford",
+    "attemptedAt": "2026-04-28T12:38:48.060Z",
+    "candidates": 1
+  },
+  "678b601f5fd31b4cc76fa505": {
+    "title": "數值化之鬼",
+    "author": "安藤廣大",
+    "attemptedAt": "2026-04-28T12:38:50.368Z",
+    "candidates": 0
+  },
+  "65b3a6dc763dc8ed698f4938": {
+    "title": "數學通識講義",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:38:52.047Z",
+    "candidates": 1
+  },
+  "65d43e047398715bc5a8534b": {
+    "title": "數據、謊言與真相",
+    "author": "Seth Stephens-Davidowitz",
+    "attemptedAt": "2026-04-28T12:38:53.824Z",
+    "candidates": 0
+  },
+  "671b84452fe0f360132ac793": {
+    "title": "數據為王",
+    "author": "王俊人 CJ Wang",
+    "attemptedAt": "2026-04-28T12:38:55.447Z",
+    "candidates": 0
+  },
+  "65f5538ad44c37156a16c68c": {
+    "title": "潛富",
+    "author": "Joseph Murphy",
+    "attemptedAt": "2026-04-28T12:38:57.134Z",
+    "candidates": 1
+  },
+  "6908190055b6db98c6a32c58": {
+    "title": "熱門議題背後的科學",
+    "author": "BBC MAGAZINES LIMITED",
+    "attemptedAt": "2026-04-28T12:38:58.849Z",
+    "candidates": 0
+  },
+  "6565d9e59b763afd77f44cd3": {
+    "title": "稻盛和夫",
+    "author": "Kazuo Inamori",
+    "attemptedAt": "2026-04-28T12:39:00.642Z",
+    "candidates": 1
+  },
+  "679ac44e330ec1c67ec1e54f": {
+    "title": "稻盛和夫的思考之道",
+    "author": "Kazuo Inamori",
+    "attemptedAt": "2026-04-28T12:39:02.294Z",
+    "candidates": 1
+  },
+  "665c4ea2812b7f52bd2dec18": {
+    "title": "穀倉效應2",
+    "author": "Gillian Tett",
+    "attemptedAt": "2026-04-28T12:39:03.942Z",
+    "candidates": 0
+  },
+  "6580636c847ddf1dfedd5dff": {
+    "title": "窮人的經濟學",
+    "author": "Abhijit V. Banerjee, Esther Duflo",
+    "attemptedAt": "2026-04-28T12:39:05.611Z",
+    "candidates": 1
+  },
+  "65fc17fb026f3100d3b4a945": {
+    "title": "窮忙，是你不懂梳理人生",
+    "author": "小川叔",
+    "attemptedAt": "2026-04-28T12:39:07.282Z",
+    "candidates": 1
+  },
+  "621b525c3b1ef16cfcb26a0a": {
+    "title": "窮忙世代的翻身準則",
+    "author": "艾兒莎（Elsa）",
+    "attemptedAt": "2026-04-28T12:39:09.041Z",
+    "candidates": 1
+  },
+  "620bbf45460e897eef6c7ac3": {
+    "title": "窮查理的普通常識",
+    "author": "Charles T. Munger",
+    "attemptedAt": "2026-04-28T12:39:10.769Z",
+    "candidates": 3
+  },
+  "625ed8069a577920018bdf57": {
+    "title": "線上線下完美結合的攻心行銷36法則",
+    "author": "尤軍麗",
+    "attemptedAt": "2026-04-28T12:39:12.700Z",
+    "candidates": 1
+  },
+  "66f38ff11b3f4dc8cf702e31": {
+    "title": "編輯七力",
+    "author": "康文炳",
+    "attemptedAt": "2026-04-28T12:39:14.473Z",
+    "candidates": 1
+  },
+  "6102e859e76cfc3ebca5348b": {
+    "title": "練習自在面對衝突",
+    "author": "R.W. Burke",
+    "attemptedAt": "2026-04-28T12:39:16.049Z",
+    "candidates": 0
+  },
+  "62bc5d4871631ce2bedcf2d7": {
+    "title": "練習的心境",
+    "author": "Thomas M. Sterner",
+    "attemptedAt": "2026-04-28T12:39:17.755Z",
+    "candidates": 1
+  },
+  "65cc22c62789d12277609d03": {
+    "title": "複利思維",
+    "author": "王智遠",
+    "attemptedAt": "2026-04-28T12:39:19.519Z",
+    "candidates": 2
+  },
+  "609a59240a37513fca952e39": {
+    "title": "複雜問題的策略思考&分析",
+    "author": "Arnaud Chevallier",
+    "attemptedAt": "2026-04-28T12:39:21.192Z",
+    "candidates": 1
+  },
+  "60628d5251575b72ba757b9f": {
+    "title": "複雜應變力",
+    "author": "Stephanie Borgert",
+    "attemptedAt": "2026-04-28T12:39:22.829Z",
+    "candidates": 1
+  },
+  "64a4caeaa391ac053afedeab": {
+    "title": "誰都可能呼攏你，但是數學不會",
+    "author": "黃光文",
+    "attemptedAt": "2026-04-28T12:39:24.506Z",
+    "candidates": 2
+  },
+  "60e39dd786aab87b268c9059": {
+    "title": "誰會說故事，誰就是贏家",
+    "author": "Kindra Hall",
+    "attemptedAt": "2026-04-28T12:39:26.213Z",
+    "candidates": 1
+  },
+  "68318738ce00372157b04468": {
+    "title": "誰說理組才吃香!",
+    "author": "研路同行",
+    "attemptedAt": "2026-04-28T12:39:28.492Z",
+    "candidates": 0
+  },
+  "664cc0b961f4e433a63add8e": {
+    "title": "誰說輪胎不能是方形？",
+    "author": "Edward de Bono",
+    "attemptedAt": "2026-04-28T12:39:30.222Z",
+    "candidates": 1
+  },
+  "62677a73188b7ccefbc792ef": {
+    "title": "誰讓你總是先說好",
+    "author": "玉川真里",
+    "attemptedAt": "2026-04-28T12:39:31.880Z",
+    "candidates": 0
+  },
+  "6795a9eeafbc5ec4101bac62": {
+    "title": "請把焦慮當愛人",
+    "author": "思小妞",
+    "attemptedAt": "2026-04-28T12:39:33.558Z",
+    "candidates": 1
+  },
+  "65ed4d0c1e242603ec030505": {
+    "title": "請問侯文詠",
+    "author": "侯文詠",
+    "attemptedAt": "2026-04-28T12:39:35.331Z",
+    "candidates": 1
+  },
+  "66c6d16090d7c25fda23d290": {
+    "title": "請問CEO，你可以有點人性嗎？",
+    "author": "黃麗燕",
+    "attemptedAt": "2026-04-28T12:39:37.063Z",
+    "candidates": 2
+  },
+  "6711010db5078e507a434da7": {
+    "title": "論點思考",
+    "author": "內田和成",
+    "attemptedAt": "2026-04-28T12:39:38.694Z",
+    "candidates": 0
+  },
+  "64a0d14a77f8b53c84daf5b5": {
+    "title": "踏實感的練習",
+    "author": "Brad Stulberg",
+    "attemptedAt": "2026-04-28T12:39:40.373Z",
+    "candidates": 1
+  },
+  "6777cd88117032c8c1cd2bdb": {
+    "title": "輝達之道",
+    "author": "金泰（Tae Kim）",
+    "attemptedAt": "2026-04-28T12:39:42.064Z",
+    "candidates": 1
+  },
+  "68a29f9a537cefd11b4d974b": {
+    "title": "適腦學習",
+    "author": "Daniel G. Amen",
+    "attemptedAt": "2026-04-28T12:39:43.738Z",
+    "candidates": 0
+  },
+  "6735df2437dad2c351f94051": {
+    "title": "閱讀的方法",
+    "author": "羅振宇",
+    "attemptedAt": "2026-04-28T12:39:45.361Z",
+    "candidates": 1
+  },
+  "658fbe7aadf4f22dfa680d69": {
+    "title": "閱讀與寫作通識講義",
+    "author": "吳軍",
+    "attemptedAt": "2026-04-28T12:39:47.001Z",
+    "candidates": 2
+  },
+  "604dbefb83b3140754f2de89": {
+    "title": "駕馭不適圈",
+    "author": "Farrah Storr",
+    "attemptedAt": "2026-04-28T12:39:48.565Z",
+    "candidates": 0
+  },
+  "66dc3a3282186fecc36e66bc": {
+    "title": "器識",
+    "author": "商業周刊",
+    "attemptedAt": "2026-04-28T12:39:50.180Z",
+    "candidates": 2
+  },
+  "66d731fef7eb93822ac8642d": {
+    "title": "學 品牌",
+    "author": "葉明桂",
+    "attemptedAt": "2026-04-28T12:39:52.031Z",
+    "candidates": 0
+  },
+  "6667bc5af3d5518d514362f8": {
+    "title": "學以自用",
+    "author": "Tom Vanderbilt",
+    "attemptedAt": "2026-04-28T12:39:53.653Z",
+    "candidates": 1
+  },
+  "64ba7ef0300719eaa1e21726": {
+    "title": "學得更好",
+    "author": "Ulrich Boser",
+    "attemptedAt": "2026-04-28T12:39:55.896Z",
+    "candidates": 0
+  },
+  "68a00c2b0814496a4f4b1fb6": {
+    "title": "學著，好好分",
+    "author": "孫中興",
+    "attemptedAt": "2026-04-28T12:39:58.955Z",
+    "candidates": 1
+  },
+  "6795a513afbc5ec4101bac5c": {
+    "title": "學著，好好愛",
+    "author": "孫中興",
+    "attemptedAt": "2026-04-28T12:40:00.606Z",
+    "candidates": 2
+  },
+  "68a2a0d6537cefd11b4d975a": {
+    "title": "學會「曼陀羅計畫表」， 你想要的都得到",
+    "author": "原田隆史, 柴山健太郎",
+    "attemptedAt": "2026-04-28T12:40:02.343Z",
+    "candidates": 2
+  },
+  "61e118d6ecbc8aab5c696116": {
+    "title": "操弄第一印象的說話引導術",
+    "author": "岸正龍",
+    "attemptedAt": "2026-04-28T12:40:04.087Z",
+    "candidates": 1
+  },
+  "62028eba698464697907140e": {
+    "title": "操控人性弱點の說服心理學",
+    "author": "神岡真司",
+    "attemptedAt": "2026-04-28T12:40:05.933Z",
+    "candidates": 0
+  },
+  "60628cab51575b72ba757b99": {
+    "title": "操控阿德勒幸福說服術，無論誰都會喜歡你",
+    "author": "藤由達藏",
+    "attemptedAt": "2026-04-28T12:40:07.669Z",
+    "candidates": 1
+  },
+  "630adffb55953febf16daf60": {
+    "title": "整理力，決定你的生命自由度",
+    "author": "DaiGo",
+    "attemptedAt": "2026-04-28T12:40:09.328Z",
+    "candidates": 1
+  },
+  "677359d345bbc28ed89b5191": {
+    "title": "機制化之神",
+    "author": "安藤廣大",
+    "attemptedAt": "2026-04-28T12:40:10.968Z",
+    "candidates": 1
+  },
+  "665c4ed1812b7f52bd2dec1b": {
+    "title": "機緣力",
+    "author": "Christian Busch",
+    "attemptedAt": "2026-04-28T12:40:12.580Z",
+    "candidates": 1
+  },
+  "6736278c7be4744785a13b74": {
+    "title": "橡皮擦計畫",
+    "author": "Michael Lewis",
+    "attemptedAt": "2026-04-28T12:40:14.268Z",
+    "candidates": 1
+  },
+  "660187bf49f4f9ff30ce3b5e": {
+    "title": "橫向思考",
+    "author": "Paul Sloane",
+    "attemptedAt": "2026-04-28T12:40:16.371Z",
+    "candidates": 0
+  },
+  "6667d800f3d5518d5143630c": {
+    "title": "獨角獸創業聖經",
+    "author": "Ali Tamaseb",
+    "attemptedAt": "2026-04-28T12:40:17.942Z",
+    "candidates": 0
+  },
+  "6672a6800ed906f896cc6704": {
+    "title": "獨角獸與牠的產地",
+    "author": "Dan Lyons",
+    "attemptedAt": "2026-04-28T12:40:19.547Z",
+    "candidates": 0
+  },
+  "666d355010b4982295dce0a5": {
+    "title": "積善",
+    "author": "許峰源",
+    "attemptedAt": "2026-04-28T12:40:21.221Z",
+    "candidates": 2
+  },
+  "6912ccf66757860310863c73": {
+    "title": "親密恐懼",
+    "author": "周慕姿",
+    "attemptedAt": "2026-04-28T12:40:22.963Z",
+    "candidates": 1
+  },
+  "65506f33d9d6800540a28e26": {
+    "title": "親愛的別怕，勇敢說yes",
+    "author": "鄒開蓮, 盧智芳",
+    "attemptedAt": "2026-04-28T12:40:24.920Z",
+    "candidates": 2
+  },
+  "66022b89d56d5ef05bacfb37": {
+    "title": "選擇，不只是選擇",
+    "author": "Eric J. Johnson",
+    "attemptedAt": "2026-04-28T12:40:26.633Z",
+    "candidates": 1
+  },
+  "608b38b6d9fc0273502b6b78": {
+    "title": "鋼鐵人馬斯克",
+    "author": "Ashlee Vance",
+    "attemptedAt": "2026-04-28T12:40:28.401Z",
+    "candidates": 2
+  },
+  "604dbb9283b3140754f2de68": {
+    "title": "錢買不到的東西",
+    "author": "Michael J. Sandel",
+    "attemptedAt": "2026-04-28T12:40:30.063Z",
+    "candidates": 2
+  },
+  "6603b3a4a5d6f136e3d44117": {
+    "title": "隨經濟",
+    "author": "盧希鵬",
+    "attemptedAt": "2026-04-28T12:40:32.031Z",
+    "candidates": 1
+  },
+  "666c3523ac4af4797431d88a": {
+    "title": "隨機騙局",
+    "author": "Nassim Nicholas Taleb",
+    "attemptedAt": "2026-04-28T12:40:34.358Z",
+    "candidates": 0
+  },
+  "6773599d45bbc28ed89b518e": {
+    "title": "頭腦好的人說話前思考的事",
+    "author": "安達裕哉",
+    "attemptedAt": "2026-04-28T12:40:35.965Z",
+    "candidates": 0
+  },
+  "642aea60c0e1521e1eeb015a": {
+    "title": "駭客思維",
+    "author": "Joseph M. Reagle Jr.",
+    "attemptedAt": "2026-04-28T12:40:37.702Z",
+    "candidates": 2
+  },
+  "66c935b19ca46d9263758128": {
+    "title": "優秀的綿羊",
+    "author": "William Deresiewicz",
+    "attemptedAt": "2026-04-28T12:40:39.342Z",
+    "candidates": 1
+  },
+  "6710c09f45a72948433eca68": {
+    "title": "優勢思維",
+    "author": "Grace（李冠萱）",
+    "attemptedAt": "2026-04-28T12:40:40.983Z",
+    "candidates": 1
+  },
+  "65b3a630763dc8ed698f4933": {
+    "title": "獲利世代",
+    "author": "Alexander Osterwalder",
+    "attemptedAt": "2026-04-28T12:40:42.939Z",
+    "candidates": 1
+  },
+  "658e37d591bc030526f8d7bf": {
+    "title": "獲利優先",
+    "author": "Mike Michalowicz",
+    "attemptedAt": "2026-04-28T12:40:44.603Z",
+    "candidates": 1
+  },
+  "66162a018a5abb00234f1d8c": {
+    "title": "禪與摩托車維修的藝術",
+    "author": "Robert M. Pirsig",
+    "attemptedAt": "2026-04-28T12:40:46.240Z",
+    "candidates": 1
+  },
+  "65b78b07284192d8c1666bb7": {
+    "title": "總裁獅子心",
+    "author": "嚴長壽",
+    "attemptedAt": "2026-04-28T12:40:47.909Z",
+    "candidates": 3
+  },
+  "65cc21eb2789d12277609cfb": {
+    "title": "聯盟世代",
+    "author": "Reid Hoffman",
+    "attemptedAt": "2026-04-28T12:40:49.776Z",
+    "candidates": 1
+  },
+  "65cc239d2789d12277609d0c": {
+    "title": "聰明簡潔的溝通",
+    "author": "Jim VandeHei, Mike Allen, Roy Schwartz",
+    "attemptedAt": "2026-04-28T12:40:51.443Z",
+    "candidates": 1
+  },
+  "64f68d992126082ca9bd9807": {
+    "title": "聲入Spotify",
+    "author": "Sven Carlsson, Jonas Leijonhufvud",
+    "attemptedAt": "2026-04-28T12:40:53.241Z",
+    "candidates": 1
+  },
+  "64faecf77d64b0049292055d": {
+    "title": "膽大無畏",
+    "author": "Peter H. Diamandis, Steven Kotler",
+    "attemptedAt": "2026-04-28T12:40:54.958Z",
+    "candidates": 2
+  },
+  "677ce2611005f360c1c45a43": {
+    "title": "賺錢，也賺幸福",
+    "author": "Michael LeBoeuf",
+    "attemptedAt": "2026-04-28T12:40:56.686Z",
+    "candidates": 0
+  },
+  "641133f02c5b567437172dfd": {
+    "title": "賽局思考練習簿",
+    "author": "逢澤明",
+    "attemptedAt": "2026-04-28T12:40:58.381Z",
+    "candidates": 1
+  },
+  "68734efa6846242eea21f9bf": {
+    "title": "賽局理論",
+    "author": "徐文",
+    "attemptedAt": "2026-04-28T12:41:00.197Z",
+    "candidates": 1
+  },
+  "66a5cda6d23b2f59d2402d08": {
+    "title": "隱性潛能",
+    "author": "Adam Grant",
+    "attemptedAt": "2026-04-28T12:41:01.823Z",
+    "candidates": 1
+  },
+  "64ccfcaeeb14e62bcd7481ae": {
+    "title": "隱性優勢",
+    "author": "Laura Huang",
+    "attemptedAt": "2026-04-28T12:41:03.578Z",
+    "candidates": 1
+  },
+  "6667bd7ff3d5518d51436301": {
+    "title": "點子都是偷來的",
+    "author": "Austin Kleon",
+    "attemptedAt": "2026-04-28T12:41:05.272Z",
+    "candidates": 1
+  },
+  "658ad1f229640416323dc25c": {
+    "title": "斷捨離",
+    "author": "山下英子",
+    "attemptedAt": "2026-04-28T12:41:07.014Z",
+    "candidates": 1
+  },
+  "65967c5a4834061f2c14716f": {
+    "title": "斷鏈之後",
+    "author": "黃欽勇",
+    "attemptedAt": "2026-04-28T12:41:08.590Z",
+    "candidates": 0
+  },
+  "609a58a90a37513fca952e35": {
+    "title": "簡單說",
+    "author": "犬塚壯志",
+    "attemptedAt": "2026-04-28T12:41:10.960Z",
+    "candidates": 1
+  },
+  "65f777ec52f802576ab0774c": {
+    "title": "簡報女王的故事力！矽谷最有說服力的不敗簡報聖經",
+    "author": "Nancy Duarte",
+    "attemptedAt": "2026-04-28T12:41:13.329Z",
+    "candidates": 2
+  },
+  "61d68ab472e19a3725388d85": {
+    "title": "職場如此殘忍，你要無可取代",
+    "author": "趙穎",
+    "attemptedAt": "2026-04-28T12:41:15.126Z",
+    "candidates": 1
+  },
+  "6836c14646a309360b62430a": {
+    "title": "職場神獸養成記",
+    "author": "白慧蘭",
+    "attemptedAt": "2026-04-28T12:41:16.751Z",
+    "candidates": 1
+  },
+  "664eb50f74ede3ddf606cfa9": {
+    "title": "職場就是競技場",
+    "author": "Richard Templar",
+    "attemptedAt": "2026-04-28T12:41:18.548Z",
+    "candidates": 1
+  },
+  "627659dbc39b620e324a95fd": {
+    "title": "謬誤與真相",
+    "author": "Thomas Sowell",
+    "attemptedAt": "2026-04-28T12:41:20.216Z",
+    "candidates": 2
+  },
+  "6172156d840e2cd5089b2192": {
+    "title": "雙贏談判",
+    "author": "Deepak Malhotra",
+    "attemptedAt": "2026-04-28T12:41:21.933Z",
+    "candidates": 1
+  },
+  "688cbdef58e4da4d67ab014a": {
+    "title": "雜訊",
+    "author": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein",
+    "attemptedAt": "2026-04-28T12:41:24.006Z",
+    "candidates": 2
+  },
+  "6799dbae832a330d259ec1ef": {
+    "title": "懶人圖解簡報術",
+    "author": "林長揚",
+    "attemptedAt": "2026-04-28T12:41:25.886Z",
+    "candidates": 0
+  },
+  "64c66ed09bb88302137ad4a5": {
+    "title": "懶經濟",
+    "author": "紀坪",
+    "attemptedAt": "2026-04-28T12:41:27.545Z",
+    "candidates": 2
+  },
+  "65c96308d037344a5c28ee2b": {
+    "title": "鏡子練習",
+    "author": "Louise L. Hay",
+    "attemptedAt": "2026-04-28T12:41:29.251Z",
+    "candidates": 1
+  },
+  "66110321420eadaffc7a9d41": {
+    "title": "關於人生的7項財務思考",
+    "author": "謝劍平",
+    "attemptedAt": "2026-04-28T12:41:30.954Z",
+    "candidates": 2
+  },
+  "60f79c31e5291afbba3c3c6d": {
+    "title": "關鍵七秒，決定你的價值",
+    "author": "Catherine Molloy",
+    "attemptedAt": "2026-04-28T12:41:32.705Z",
+    "candidates": 1
+  },
+  "666c3467ac4af4797431d882": {
+    "title": "顛倒思考題",
+    "author": "Paul Arden",
+    "attemptedAt": "2026-04-28T12:41:34.399Z",
+    "candidates": 1
+  },
+  "66b71778677b3b6c30eaee9f": {
+    "title": "蘇東坡傳",
+    "author": "林語堂",
+    "attemptedAt": "2026-04-28T12:41:36.088Z",
+    "candidates": 5
+  },
+  "62ab51aad89b8f2fef68352a": {
+    "title": "蘋果教父賈伯斯給年輕人的25堂課",
+    "author": "趙濤",
+    "attemptedAt": "2026-04-28T12:41:37.761Z",
+    "candidates": 2
+  },
+  "68734ea26846242eea21f9bc": {
+    "title": "蘋果進行式",
+    "author": "Tripp Mickle",
+    "attemptedAt": "2026-04-28T12:41:39.521Z",
+    "candidates": 2
+  },
+  "60f7dd221dd4cb66086d6674": {
+    "title": "覺察力",
+    "author": "Max H. Bazerman",
+    "attemptedAt": "2026-04-28T12:41:41.176Z",
+    "candidates": 1
+  },
+  "682fdfb1abc6fab1d867e12a": {
+    "title": "覺醒中年",
+    "author": "James Hollis",
+    "attemptedAt": "2026-04-28T12:41:42.861Z",
+    "candidates": 1
+  },
+  "63eb59e1a1dc9f59b6edc436": {
+    "title": "覺醒的你",
+    "author": "Michael A. Singer",
+    "attemptedAt": "2026-04-28T12:41:44.472Z",
+    "candidates": 1
+  },
+  "657316f67b2601a3b2ef2a5c": {
+    "title": "贏在邏輯思考力",
+    "author": "郝旭烈",
+    "attemptedAt": "2026-04-28T12:41:46.337Z",
+    "candidates": 1
+  },
+  "6727097c28ebea57e247060b": {
+    "title": "騰訊傳",
+    "author": "吳曉波",
+    "attemptedAt": "2026-04-28T12:41:48.034Z",
+    "candidates": 1
+  },
+  "658e2f2491bc030526f8d791": {
+    "title": "躍遷",
+    "author": "古典",
+    "attemptedAt": "2026-04-28T12:41:49.723Z",
+    "candidates": 1
+  },
+  "65c7874ea10416fc4ee0f80f": {
+    "title": "躍競思維",
+    "author": "Howard Yu",
+    "attemptedAt": "2026-04-28T12:41:51.432Z",
+    "candidates": 0
+  },
+  "66c68d1a7145a623c53a4434": {
+    "title": "顧客價值行銷",
+    "author": "小馬宋",
+    "attemptedAt": "2026-04-28T12:41:53.053Z",
+    "candidates": 1
+  },
+  "682edcddc1a3461cdc92da9d": {
+    "title": "權力的48法則",
+    "author": "Robert Greene, Joost Elffers",
+    "attemptedAt": "2026-04-28T12:41:54.726Z",
+    "candidates": 1
+  },
+  "64d4e418a25de55f2be1f768": {
+    "title": "歡迎來到志祺七七！不搞笑、談時事，資訊設計原來很可以",
+    "author": "張志祺, 林欣婕",
+    "attemptedAt": "2026-04-28T12:41:56.419Z",
+    "candidates": 2
+  },
+  "618beac476b4ebfbcc65ba09": {
+    "title": "歡樂邏輯養成班，超有料！",
+    "author": "仲島瞳",
+    "attemptedAt": "2026-04-28T12:41:57.976Z",
+    "candidates": 0
+  },
+  "68a2a14c537cefd11b4d975f": {
+    "title": "聽懂暗示，回話暖心的聰明接話術",
+    "author": "山口拓朗",
+    "attemptedAt": "2026-04-28T12:41:59.643Z",
+    "candidates": 2
+  },
+  "65fe634a45aa7b1f24ff158d": {
+    "title": "讀歷史，我可以學會什麼？",
+    "author": "Will Durant, Ariel Durant",
+    "attemptedAt": "2026-04-28T12:42:01.311Z",
+    "candidates": 0
+  },
+  "657882e45cb062239e2bb5d0": {
+    "title": "讀懂一本書",
+    "author": "樊登",
+    "attemptedAt": "2026-04-28T12:42:03.525Z",
+    "candidates": 1
+  },
+  "6808f573139c3e2f7bd9e440": {
+    "title": "變量",
+    "author": "何帆",
+    "attemptedAt": "2026-04-28T12:42:05.249Z",
+    "candidates": 1
+  },
+  "658ad19e29640416323dc25a": {
+    "title": "驚人習慣力",
+    "author": "Stephen Guise",
+    "attemptedAt": "2026-04-28T12:42:07.152Z",
+    "candidates": 1
+  },
+  "66c938959ca46d9263758131": {
+    "title": "讓「少」變成「巧」",
+    "author": "Scott Sonenshein",
+    "attemptedAt": "2026-04-28T12:42:09.488Z",
+    "candidates": 1
+  },
+  "61d67d98cfcfa74ea46fa393": {
+    "title": "讓人3秒窩心、10分鐘信賴的50個說話技巧",
+    "author": "小西美穗",
+    "attemptedAt": "2026-04-28T12:42:11.208Z",
+    "candidates": 2
+  },
+  "66d734a5f7eb93822ac86446": {
+    "title": "讓人一搜尋就找到你",
+    "author": "Jemmy Ko",
+    "attemptedAt": "2026-04-28T12:42:12.854Z",
+    "candidates": 1
+  },
+  "66d6b36027b0a806dfd6376d": {
+    "title": "讓大眾小眾都買單的單一顧客分析法",
+    "author": "西口一希",
+    "attemptedAt": "2026-04-28T12:42:14.648Z",
+    "candidates": 1
+  },
+  "6606a4c003ebd4336863fc11": {
+    "title": "讓天賦自由",
+    "author": "Ken Robinson, Lou Aronica",
+    "attemptedAt": "2026-04-28T12:42:16.292Z",
+    "candidates": 1
+  },
+  "6826c3c25863a950f53f1ea3": {
+    "title": "讓你一下筆就能變現",
+    "author": "Jemmy Ko",
+    "attemptedAt": "2026-04-28T12:42:17.943Z",
+    "candidates": 2
+  },
+  "65bddea806daa604bb4f05f0": {
+    "title": "讓愛自己變成好習慣",
+    "author": "Kamal Ravikant",
+    "attemptedAt": "2026-04-28T12:42:19.711Z",
+    "candidates": 1
+  },
+  "65c787e2a10416fc4ee0f814": {
+    "title": "觀念一轉彎，業績翻兩番！",
+    "author": "吳家德",
+    "attemptedAt": "2026-04-28T12:42:21.464Z",
+    "candidates": 2
+  },
+  "672dc8a9857290331a31bca4": {
+    "title": "AI 2.0時代的新商業思維",
+    "author": "張榮貴",
+    "attemptedAt": "2026-04-28T12:42:23.151Z",
+    "candidates": 2
+  },
+  "6645d43d1864d6000b504eaf": {
+    "title": "AI世界的底層邏輯與生存法則",
+    "author": "程世嘉",
+    "attemptedAt": "2026-04-28T12:42:24.840Z",
+    "candidates": 1
+  },
+  "64f953e0fb9d085c080e8c09": {
+    "title": "AI未來賽局",
+    "author": "Amy Webb",
+    "attemptedAt": "2026-04-28T12:42:26.705Z",
+    "candidates": 1
+  },
+  "687b5ee7d08fa3780d39b6b8": {
+    "title": "AI行銷學",
+    "author": "Rasmus Houlind, Colin Shearer",
+    "attemptedAt": "2026-04-28T12:42:28.365Z",
+    "candidates": 1
+  },
+  "66cd8f3a09edaf0562492eb6": {
+    "title": "AI的它時代，臺灣企業的大機遇",
+    "author": "林之晨, 蔡祈岩",
+    "attemptedAt": "2026-04-28T12:42:30.079Z",
+    "candidates": 2
+  },
+  "6697929f4e7234c2d67af516": {
+    "title": "AI科學家李飛飛的視界之旅",
+    "author": "李飛飛",
+    "attemptedAt": "2026-04-28T12:42:31.784Z",
+    "candidates": 1
+  },
+  "66d802a0fbf149b6fe9a635b": {
+    "title": "AI啟蒙時代",
+    "author": "Reid Hoffman",
+    "attemptedAt": "2026-04-28T12:42:33.415Z",
+    "candidates": 1
+  },
+  "650118e6e684bf1c541850a0": {
+    "title": "AI新世界",
+    "author": "李開復",
+    "attemptedAt": "2026-04-28T12:42:35.144Z",
+    "candidates": 1
+  },
+  "61e8be30581a95498744cf32": {
+    "title": "AI經濟的策略思維",
+    "author": "Ajay Agrawal, Joshua Gans, Avi Goldfarb",
+    "attemptedAt": "2026-04-28T12:42:36.794Z",
+    "candidates": 1
+  },
+  "6812034a180d8f0497342da7": {
+    "title": "AI賦能新學力",
+    "author": "Salman Khan",
+    "attemptedAt": "2026-04-28T12:42:38.445Z",
+    "candidates": 0
+  },
+  "6788fe2d55eba0da31a229f0": {
+    "title": "AI霸主",
+    "author": "Parmy Olson",
+    "attemptedAt": "2026-04-28T12:42:40.171Z",
+    "candidates": 1
+  },
+  "6691f3c9f1cbebc6aa38fb54": {
+    "title": "Amazon故事公關行銷學",
+    "author": "小西美沙緒",
+    "attemptedAt": "2026-04-28T12:42:41.741Z",
+    "candidates": 0
+  },
+  "66dc3b7e82186fecc36e66cc": {
+    "title": "AQ逆境商數",
+    "author": "Carl Naughton",
+    "attemptedAt": "2026-04-28T12:42:43.482Z",
+    "candidates": 1
+  },
+  "65c783eaa10416fc4ee0f807": {
+    "title": "B型選擇",
+    "author": "王維玲",
+    "attemptedAt": "2026-04-28T12:42:45.120Z",
+    "candidates": 1
+  },
+  "66d731cdf7eb93822ac8642a": {
+    "title": "BCG思考入門課",
+    "author": "高松智史",
+    "attemptedAt": "2026-04-28T12:42:47.001Z",
+    "candidates": 0
+  },
+  "66d73363f7eb93822ac86435": {
+    "title": "BCG破解轉型的兩難",
+    "author": "徐瑞廷",
+    "attemptedAt": "2026-04-28T12:42:48.727Z",
+    "candidates": 0
+  },
+  "65f66a594a67eac36072499d": {
+    "title": "BCG問題解決力",
+    "author": "徐瑞廷",
+    "attemptedAt": "2026-04-28T12:42:50.402Z",
+    "candidates": 2
+  },
+  "660d12ded804466fffebfdfb": {
+    "title": "C2B逆商業時代",
+    "author": "盧希鵬",
+    "attemptedAt": "2026-04-28T12:42:52.051Z",
+    "candidates": 1
+  },
+  "666c3128b7994aa361b7146e": {
+    "title": "CEO要你知道的事",
+    "author": "Ram Charan",
+    "attemptedAt": "2026-04-28T12:42:53.734Z",
+    "candidates": 0
+  },
+  "66de86a3c196e8ccf2aaae0e": {
+    "title": "CHANGING！轉型地圖",
+    "author": "Sandy Su（蘇盈如）",
+    "attemptedAt": "2026-04-28T12:42:55.457Z",
+    "candidates": 2
+  },
+  "62c68e50aaa6cd25b3e82ebe": {
+    "title": "DAY ONE 精神",
+    "author": "大師輕鬆讀股份有限公司",
+    "attemptedAt": "2026-04-28T12:42:57.446Z",
+    "candidates": 0
+  },
+  "65d43e997398715bc5a85351": {
+    "title": "FBI談判協商術",
+    "author": "Chris Voss, Tahl Raz",
+    "attemptedAt": "2026-04-28T12:42:59.216Z",
+    "candidates": 2
+  },
+  "6291deacfabf1074dd1bcc84": {
+    "title": "Google、臉書、微軟專家教你的66堂科技趨勢必修課",
+    "author": "Neel Mehta, Parth Detroja, Aditya Agashe",
+    "attemptedAt": "2026-04-28T12:43:01.339Z",
+    "candidates": 2
+  },
+  "66e403aa4f633c80d6288296": {
+    "title": "Google地圖革命",
+    "author": "BILL KILDAY",
+    "attemptedAt": "2026-04-28T12:43:02.969Z",
+    "candidates": 1
+  },
+  "66dc34a982186fecc36e66b6": {
+    "title": "Google超級用人學",
+    "author": "Laszlo Bock",
+    "attemptedAt": "2026-04-28T12:43:04.762Z",
+    "candidates": 2
+  },
+  "64e03a7a6a0b143649114488": {
+    "title": "Google模式",
+    "author": "Schmidt, Eric/ Rosenberg, Jonathan/ Eagle, Alan (CON)/ Page, Larry (FRW)",
+    "attemptedAt": "2026-04-28T12:43:06.869Z",
+    "candidates": 2
+  },
+  "6663bc24325da86ea0945e08": {
+    "title": "Headspace冥想正念手冊",
+    "author": "Andy Puddicombe",
+    "attemptedAt": "2026-04-28T12:43:08.653Z",
+    "candidates": 1
+  },
+  "63a808e3ef681afd487a28ac": {
+    "title": "OKR",
+    "author": "John Doerr",
+    "attemptedAt": "2026-04-28T12:43:10.342Z",
+    "candidates": 1
+  },
+  "6204714dce07ba23d67d9544": {
+    "title": "OTPR敏捷工作法",
+    "author": "游舒帆",
+    "attemptedAt": "2026-04-28T12:43:11.976Z",
+    "candidates": 1
+  },
+  "673ab893fcda0076b6b5acb8": {
+    "title": "Power！",
+    "author": "Jeffrey Pfeffer",
+    "attemptedAt": "2026-04-28T12:43:13.611Z",
+    "candidates": 5
+  },
+  "608feaac01131d844df9cfcf": {
+    "title": "Power錕的大人學",
+    "author": "李錫錕",
+    "attemptedAt": "2026-04-28T12:43:15.290Z",
+    "candidates": 0
+  },
+  "6224c8fd7b8de37615a88878": {
+    "title": "Power錕是這樣煉成的",
+    "author": "李錫錕",
+    "attemptedAt": "2026-04-28T12:43:17.172Z",
+    "candidates": 1
+  },
+  "679c1aeb756faa4bbc08a0cd": {
+    "title": "Read Write Own",
+    "author": "Chris Dixon",
+    "attemptedAt": "2026-04-28T12:43:25.048Z",
+    "candidates": 5
+  },
+  "65b3a784763dc8ed698f493b": {
+    "title": "SEO白話文",
+    "author": "邱韜誠 Frank Chiu",
+    "attemptedAt": "2026-04-28T12:43:27.528Z",
+    "candidates": 0
+  },
+  "624ad125ed79b2094e4c930b": {
+    "title": "TED人氣講者這樣做搶戲投影片",
+    "author": "Akash Karia",
+    "attemptedAt": "2026-04-28T12:43:29.190Z",
+    "candidates": 1
+  },
+  "679b19cd5745ea3e136985fe": {
+    "title": "WEB3 趨勢大解讀",
+    "author": "伊藤穰一",
+    "attemptedAt": "2026-04-28T12:43:31.593Z",
+    "candidates": 3
+  },
+  "67cff2188c50f175e78ecb27": {
+    "title": "WEB3新商機",
+    "author": "Alex Tapscott",
+    "attemptedAt": "2026-04-28T12:43:34.044Z",
+    "candidates": 2
+  }
+}

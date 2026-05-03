@@ -1,0 +1,44 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Local environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# OS/editor noise
+.DS_Store
+*.swp
+*.swo
+
+# Runtime logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Temporary inbox state
+imports/new-book-inbox/*
+!imports/new-book-inbox/.gitkeep
+
+# Generated Obsidian export; regenerate with `npm run refresh:knowledge`
+imports/monster-knowledge-obsidian/
+
+# Generated publication/retry reports and caches
+imports/knotes-publication-retry/
+imports/knotes-publication-metadata/query-cache.json
+imports/knotes-publication-metadata/ai-review.jsonl
+imports/*missing*.json
+imports/*proposal*.json
+imports/*proposals*.json
+imports/*safe*.json
+imports/*unsafe*.json
+imports/*unresolved*.json
+imports/*all-records*.json
+imports/*groups*.json

@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --monster-blue: #1f63d8;
+  --signal-cyan: #49d6e5;
+  --midnight-ink: #0b1020;
+  --graphite-navy: #121a2b;
+  --mist-white: #f4f7fb;
+  --steel-gray: #9aa6bc;
+  --alert-orange: #ff8a3d;
+  --font-ui: "Inter", "Geist", "SF Pro Text", "Segoe UI", sans-serif;
+  --font-sans-tc: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-serif-tc: "Noto Serif TC", "Source Han Serif TC", "Songti TC", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans-tc), var(--font-ui), sans-serif;
+  background: var(--midnight-ink);
+  color: var(--mist-white);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif-tc), Georgia, serif;
+  font-weight: 600;
+}
+
+input,
+button,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(73, 214, 229, 0.3);
+  color: white;
+}
+
+.container-shell {
+  @apply mx-auto max-w-7xl px-6 lg:px-10;
+}
